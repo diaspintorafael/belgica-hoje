@@ -1,12 +1,12 @@
 name: Notícias
 
 on:
-  # Horário desligado até o primeiro teste manual correr bem. Para ligar, tirar os "#":
   # 7 vezes por dia, hora da Bélgica no inverno (UTC+1): 07:30 09:30 11:30 13:30 16:00 18:30 21:00
-  # schedule:
-  #   - cron: "30 6,8,10,12 * * *"
-  #   - cron: "0 15,20 * * *"
-  #   - cron: "30 17 * * *"
+  # (no verão, UTC+2, tudo fica uma hora mais tarde). O GitHub pode atrasar uns minutos.
+  schedule:
+    - cron: "30 6,8,10,12 * * *"
+    - cron: "0 15,20 * * *"
+    - cron: "30 17 * * *"
   workflow_dispatch:
     inputs:
       publicar:

@@ -34,7 +34,7 @@ if (modo === "preparar") {
 } else if (modo === "publicar") {
   const p = ler(PENDENTE, null);
   if (!p) { console.log("Nada pendente."); process.exit(0); }
-  const { publicarNoInstagram } = await import("./publicar.js");
+  const { publicarNoInstagram, renovarToken } = await import("./publicar.js");
   const base = process.env.IMAGENS_URL?.replace(/\/$/, "");
   if (!base) throw new Error("Falta IMAGENS_URL (endereço público da pasta do repositório).");
   const legenda = `${p.titulo}\n\n${p.texto}\n\nFonte: ${p.fonte}\n\n#belgica #bruxelas #noticias #portuguesesnabelgica #brasileirosnabelgica`;
@@ -44,6 +44,7 @@ if (modo === "preparar") {
   gravar(PUBLICADAS, publicadas.slice(-500));
   rmSync(PENDENTE);
   console.log(`Publicada: ${p.titulo}`);
+  await renovarToken();
 } else {
   console.error("Uso: node src/correr.js preparar|publicar");
   process.exit(1);

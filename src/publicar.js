@@ -36,3 +36,17 @@ export async function publicarNoInstagram({ imagemUrl, legenda }) {
   const { id: post } = await chamar(`${id}/media_publish`, { creation_id });
   return post;
 }
+
+// Renova o token do Instagram Login (dura 60 dias e só renova depois de 24 h de idade).
+// Corre depois de cada publicação; não mostra o token, só os dias que faltam.
+export async function renovarToken() {
+  const t = (process.env.IG_TOKEN || "").replace(/[\s"']+/g, "");
+  if (!t.startsWith("IG")) { console.log("Token sem prazo de 60 dias: nada a renovar."); return; }
+  const u = new URL("https://graph.instagram.com/refresh_access_token");
+  u.searchParams.set("grant_type", "ig_refresh_token");
+  u.searchParams.set("access_token", t);
+  const j = await fetch(u, { signal: AbortSignal.timeout(30_000) }).then((r) => r.json()).catch((e) => ({ error: { message: e.message } }));
+  if (j.error) { console.log(`Renovação do token: ${j.error.message}`); return; }
+  const dias = Math.round((j.expires_in || 0) / 86400);
+  console.log(`Token renovado: válido por mais ${dias} dias${j.access_token === t ? " (mesmo token)" : " (a Meta devolveu um token novo: atualizar o segredo IG_TOKEN)"}.`);
+}

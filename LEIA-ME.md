@@ -12,12 +12,13 @@ Página de Instagram automática: notícias da Bélgica em português neutro, pa
 ## Pausar
 Criar a variável `PAUSA` = `1` no repositório (Settings → Variables), ou desativar o workflow.
 
-## Falta para arrancar
-- Conta de Instagram profissional @belgicahoje (não precisa de página de Facebook: usa a "Instagram API with Instagram Login").
-- Segredos no repositório: `CLAUDE_CODE_OAUTH_TOKEN` (gerado com `claude setup-token`), `IG_USER_ID`, `IG_TOKEN`.
+## Ligações (a funcionar desde 07/12/2026)
+- App da Meta "Bélgica Hoje" (ID 3094760117531166), no portfólio de empresa "Bélgica Hoje", com a @belgicahoje como Instagram Tester.
+- ID da conta de Instagram: 17841459215665610 (está no workflow; não é segredo).
+- Segredos no repositório: `CLAUDE_CODE_OAUTH_TOKEN` (gerado com `claude setup-token`) e `IG_TOKEN` (gerado no painel da Meta → Casos de utilização → Instagram API → "Generate token").
 - O repositório tem de ser público (o Instagram vai buscar a imagem a um endereço público).
+- Primeiro post: 07/12/2026, run 7.
 
-## Por testar
-- `src/escrever.js` e `src/publicar.js` ainda não correram: faltam o token do Claude (o `claude` do terminal não tem sessão iniciada) e a conta de Instagram.
-- O tipo de letra do cartão no servidor (Linux) pode ser diferente do do Windows; confirmar no primeiro cartão.
+## A vigiar
+- Token do Instagram: dura 60 dias. Cada publicação tenta renová-lo e escreve no registo da run quantos dias faltam. Se a Meta devolver um token novo, é preciso gerar outro no painel e trocar o segredo `IG_TOKEN`. Se a publicação falhar, o GitHub manda email.
 - Os horários do workflow estão em UTC para a hora de inverno; no verão saem uma hora mais tarde.
