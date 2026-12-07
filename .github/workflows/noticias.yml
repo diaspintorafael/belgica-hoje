@@ -29,6 +29,14 @@ jobs:
         with:
           node-version: 22
       - run: npm install -g @anthropic-ai/claude-code
+      - name: Verificar o token do Claude (sem o mostrar)
+        run: |
+          t="$CLAUDE_CODE_OAUTH_TOKEN"
+          echo "comprimento: ${#t}"
+          case "$t" in sk-ant-oat*) echo "começa bem";; *) echo "não começa por sk-ant-oat";; esac
+          if printf '%s' "$t" | LC_ALL=C grep -q '[^ -~]'; then echo "tem caracteres estranhos (pontos de máscara?)"; else echo "só caracteres normais"; fi
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       - name: Escolher, reescrever e gerar o cartão
         run: node src/correr.js preparar
         env:
