@@ -56,13 +56,17 @@ if (modo === "preparar") {
   const base = process.env.IMAGENS_URL?.replace(/\/$/, "");
   const media = process.env.MEDIA_URL?.replace(/\/$/, "");
   if (!base) throw new Error("Falta IMAGENS_URL (endereço público da pasta do repositório).");
-  const legenda = `${p.titulo}
-
-${p.texto}
-
-Fonte: ${p.fonte}
-
-#belgica #bruxelas #noticias #portuguesesnabelgica #brasileirosnabelgica`;
+  // Legenda: notícia, fonte, uma linha com as palavras que as pessoas pesquisam e hashtags.
+  // Sem "tu" nem "você", para soar bem a portugueses e a brasileiros.
+  const semAcentos = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const tagCategoria = p.categoria ? ` #${semAcentos(p.categoria)}` : "";
+  const legenda = [
+    p.titulo,
+    p.texto,
+    `Fonte: ${p.fonte}`,
+    "Notícias da Bélgica e de Bruxelas em português, várias vezes por dia: @belgicahoje",
+    `#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior${tagCategoria}`,
+  ].join("\n\n");
   let post = null, tipo = "imagem";
   if (p.reel && media) {
     try {
