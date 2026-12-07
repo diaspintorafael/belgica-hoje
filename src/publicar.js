@@ -1,11 +1,15 @@
-// Publica uma imagem no Instagram pela API oficial da Meta ("Instagram API with Instagram Login"):
-// basta uma conta profissional, sem página de Facebook. O token é o do login do Instagram.
-const GRAPH = "https://graph.instagram.com";
+// Publica uma imagem no Instagram pela API oficial da Meta.
+// O token do Instagram Login começa por "IGAA" e usa graph.instagram.com;
+// um token de utilizador de sistema (Facebook) começa por "EAA" e usa graph.facebook.com.
+function graph() {
+  const t = (process.env.IG_TOKEN || "").trim();
+  return t.startsWith("EAA") ? "https://graph.facebook.com/v23.0" : "https://graph.instagram.com";
+}
 
 async function chamar(caminho, params) {
-  const r = await fetch(`${GRAPH}/${caminho}`, {
+  const r = await fetch(`${graph()}/${caminho}`, {
     method: "POST",
-    body: new URLSearchParams({ ...params, access_token: process.env.IG_TOKEN }),
+    body: new URLSearchParams({ ...params, access_token: process.env.IG_TOKEN.replace(/[\s"']+/g, "") }),
     signal: AbortSignal.timeout(60_000),
   });
   const j = await r.json();
@@ -27,6 +31,8 @@ export async function publicarNoInstagram({ imagemUrl, legenda }) {
   if (!id || !process.env.IG_TOKEN) throw new Error("Faltam IG_USER_ID e IG_TOKEN.");
   await esperarImagem(imagemUrl);
   const { id: creation_id } = await chamar(`${id}/media`, { image_url: imagemUrl, caption: legenda });
+  // O Instagram precisa de uns segundos para processar a imagem antes de publicar.
+  await new Promise((ok) => setTimeout(ok, 10_000));
   const { id: post } = await chamar(`${id}/media_publish`, { creation_id });
   return post;
 }

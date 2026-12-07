@@ -56,7 +56,7 @@ jobs:
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.publicar }}
         run: node src/correr.js publicar
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID: "17841459215665610" # @belgicahoje (não é segredo)
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IMAGENS_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
       - name: Registar a publicação
