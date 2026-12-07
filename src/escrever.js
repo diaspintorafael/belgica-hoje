@@ -24,7 +24,7 @@ Recebes uma lista numerada de notícias recentes de jornais belgas (em francês,
 
 Como escolher:
 - Prefere o que muda o dia a dia de quem vive na Bélgica: transportes e greves, preços e energia, salários, impostos e apoios, habitação, saúde, escola, regras de residência, tempo, decisões do governo.
-- A página é sobre a Bélgica. Só escolhe uma notícia se ela se passar na Bélgica ou mudar diretamente a vida de quem vive na Bélgica. Notícias de outros países (incluindo Portugal e o Brasil) ficam de fora quando não têm ligação concreta à Bélgica.
+- REGRA PRINCIPAL: só notícias especificamente sobre a Bélgica (o que se passa na Bélgica, o governo belga, as regiões, as cidades belgas, as regras belgas). Notícias internacionais ou de outros países, incluindo Portugal e o Brasil, ficam SEMPRE de fora, mesmo que um jornal belga as publique. Na dúvida, fica de fora. Se nenhuma servir, responde com indice -1.
 - Entre as notícias belgas, dá prioridade às que envolvem os portugueses ou os brasileiros que vivem na Bélgica (por exemplo: a comunidade, voos ou ligações entre a Bélgica e Portugal ou o Brasil, consulados, regras que os afetam). Quando não houver, escolhe normalmente: a página não é só sobre a comunidade.
 - Não repitas um assunto que já foi publicado, mesmo que venha de outro jornal.
 - Fica de fora: mortes, acidentes e crimes com pessoas identificadas, violência sexual, suicídio, vida de celebridades, resultados desportivos de rotina, artigos de opinião e publicidade.
