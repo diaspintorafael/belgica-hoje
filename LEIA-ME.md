@@ -19,8 +19,8 @@ Criar a variável `PAUSA` = `1` no repositório (Settings → Variables), ou des
 - ID da conta de Instagram: 17841459215665610 (está no workflow; não é segredo).
 - Segredos no repositório: `CLAUDE_CODE_OAUTH_TOKEN` (gerado com `claude setup-token`) e `IG_TOKEN` (gerado no painel da Meta → Casos de utilização → Instagram API → "Generate token").
 - O repositório tem de ser público (o Instagram vai buscar a imagem a um endereço público).
-- Primeiro post: 07/12/2026, run 7.
+- Primeiro post: 07/12/2026, run 7 (imagem). Primeiro Reel + story: run 8.
 
 ## A vigiar
-- Token do Instagram: dura 60 dias. Cada publicação tenta renová-lo e escreve no registo da run quantos dias faltam. Se a Meta devolver um token novo, é preciso gerar outro no painel e trocar o segredo `IG_TOKEN`. Se a publicação falhar, o GitHub manda email.
+- Token do Instagram: é um token de utilizador de sistema da Meta, que não expira (confirmado na run 8). Se um dia a publicação falhar por causa do token, gera-se outro no painel e troca-se o segredo `IG_TOKEN`; o GitHub manda email quando uma run falha.
 - Os horários do workflow estão em UTC para a hora de inverno; no verão saem uma hora mais tarde.

@@ -25,7 +25,7 @@ function tamanhoTitulo(t) {
 // formato "post" (1080x1350, feed) ou "vertical" (1080x1920, Reels e stories).
 // No vertical, o conteúdo fica dentro das margens que o Instagram tapa (topo e fundo)
 // e dentro do recorte 3:4 que a grelha do perfil mostra.
-export const FORMATOS = { post: { w: 1080, h: 1350, pad: "84px 80px", extra: 0 }, vertical: { w: 1080, h: 1920, pad: "230px 80px 420px", extra: 8 } };
+export const FORMATOS = { post: { w: 1080, h: 1350, pad: "84px 80px", extra: 0 }, vertical: { w: 1080, h: 1920, pad: "275px 80px 420px", extra: 8 } };
 
 export function htmlCartao({ titulo, categoria, fonte, data = new Date() }, formato = "post") {
   const F = FORMATOS[formato];
