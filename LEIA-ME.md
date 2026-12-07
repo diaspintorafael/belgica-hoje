@@ -8,7 +8,7 @@ Página de Instagram automática: notícias da Bélgica em português neutro, pa
 3. `src/cartao.js` gera o cartão 1080x1350 (arquivo e reserva) e o cartão vertical 1080x1920.
 4. `src/reel.js` faz o Reel de 7 segundos (aproximação lenta + música CC0 de `musica/`, ver `musica/LICENCAS.md`).
 5. `src/publicar.js` publica o Reel (também no feed) e a story; se o Reel falhar, publica a imagem.
-6. `.github/workflows/noticias.yml` corre de hora a hora, das 07:10 às 21:10 (até 15 por dia).
+6. `.github/workflows/noticias.yml` acorda a cada 20 minutos; `src/hora.js` só deixa publicar se passaram 50 minutos desde a última notícia e se forem 07:00–21:59 na Bélgica (até 15 por dia, hora de verão incluída).
    O Reel e a story vão para o ramo `media`, que é substituído a cada execução (o repositório não cresce com vídeos).
 
 ## Pausar
@@ -23,4 +23,3 @@ Criar a variável `PAUSA` = `1` no repositório (Settings → Variables), ou des
 
 ## A vigiar
 - Token do Instagram: é um token de utilizador de sistema da Meta, que não expira (confirmado na run 8). Se um dia a publicação falhar por causa do token, gera-se outro no painel e troca-se o segredo `IG_TOKEN`; o GitHub manda email quando uma run falha.
-- Os horários do workflow estão em UTC para a hora de inverno; no verão saem uma hora mais tarde.

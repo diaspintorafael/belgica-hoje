@@ -1,11 +1,12 @@
 name: Notícias
 
 on:
-  # De hora a hora, das 07:10 às 21:10 na Bélgica no inverno (UTC+1): até 15 notícias por dia.
-  # No verão (UTC+2) sai uma hora mais tarde. O GitHub pode atrasar uns minutos.
-  # Se não houver nada novo e útil, essa hora fica sem publicação.
+  # O GitHub acorda o workflow a cada 20 minutos (o horário dele às vezes atrasa ou salta execuções).
+  # O passo "hora" só deixa publicar se já passaram 50 minutos desde a última notícia
+  # e se forem entre as 07:00 e as 21:59 na Bélgica (conta com a hora de verão sozinho).
+  # Resultado: cerca de uma notícia por hora, até 15 por dia.
   schedule:
-    - cron: "10 6-20 * * *"
+    - cron: "5,25,45 5-21 * * *"
   workflow_dispatch:
     inputs:
       publicar:
@@ -19,9 +20,23 @@ permissions:
 concurrency: noticias
 
 jobs:
-  publicar:
+  hora:
     runs-on: ubuntu-latest
     if: vars.PAUSA != '1'
+    outputs:
+      ok: ${{ steps.ver.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ver
+        name: Ver se é altura de publicar
+        run: node src/hora.js
+        env:
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+
+  publicar:
+    needs: hora
+    if: needs.hora.outputs.ok == 'true'
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,19 +45,6 @@ jobs:
       - run: npm install -g @anthropic-ai/claude-code
       - name: Instalar o ffmpeg (para os Reels)
         run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-      - name: Verificar o token do Claude (sem o mostrar)
-        run: |
-          t="$CLAUDE_CODE_OAUTH_TOKEN"
-          echo "comprimento: ${#t}"
-          case "$t" in sk-ant-oat*) echo "começa bem";; *) echo "não começa por sk-ant-oat";; esac
-          printf '%s' "$t" | head -c 1 | od -An -c | tr 'a-zA-Z0-9' 'x' | sed 's/^/primeiro caracter: /'
-          printf '%s' "$t" | tail -c 1 | od -An -c | tr 'a-zA-Z0-9' 'x' | sed 's/^/ultimo caracter: /'
-          u=$(printf '%s' "$t" | tr -d '[:space:]"' | tr -d "'")
-          echo "depois de limpar: ${#u} caracteres"
-          case "$u" in sk-ant-oat*) echo "limpo comeca bem";; *) echo "limpo continua errado";; esac
-          if printf '%s' "$t" | LC_ALL=C grep -q '[^ -~]'; then echo "tem caracteres estranhos (pontos de máscara?)"; else echo "só caracteres normais"; fi
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       - name: Escolher, reescrever e gerar o cartão
         run: node src/correr.js preparar
         env:
