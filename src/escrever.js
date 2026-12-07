@@ -50,8 +50,12 @@ export async function escolherEEscrever(noticias, jaPublicadas) {
   ], { input: pedido, encoding: "utf8", cwd: tmpdir(), timeout: 300_000, maxBuffer: 20e6 });
 
   if (r.error) throw r.error;
-  if (r.status !== 0) throw new Error(`claude saiu com ${r.status}: ${(r.stderr || r.stdout).slice(0, 500)}`);
-  const saida = JSON.parse(r.stdout);
+  let saida;
+  try { saida = JSON.parse(r.stdout); } catch { saida = null; }
+  if (r.status !== 0 || !saida) {
+    const motivo = saida?.result ?? saida?.errors ?? (r.stderr || r.stdout).slice(-800);
+    throw new Error(`claude saiu com ${r.status}: ${JSON.stringify(motivo).slice(0, 800)}`);
+  }
   if (saida.is_error) throw new Error(`claude: ${String(saida.result).slice(0, 500)}`);
   const texto = String(saida.result ?? "");
   const dados = saida.structured_output ?? JSON.parse(texto.slice(texto.indexOf("{"), texto.lastIndexOf("}") + 1));
