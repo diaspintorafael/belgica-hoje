@@ -1,0 +1,11 @@
+{
+  "name": "belgica-hoje",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ler": "node src/ler.js",
+    "preparar": "node src/correr.js preparar",
+    "publicar": "node src/correr.js publicar",
+    "exemplo": "node src/cartao.js"
+  }
+}

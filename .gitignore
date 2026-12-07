@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.tmp.html
+logo/*.html
+logo/final/antigo/

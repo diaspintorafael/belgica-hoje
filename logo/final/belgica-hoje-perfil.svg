@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#111"/>
+  <!-- barra de cima: Brasil -->
+  <rect x="250" y="296" width="232" height="26" fill="#009C3B"/>
+  <rect x="482" y="296" width="174" height="26" fill="#FFDF00"/>
+  <rect x="656" y="296" width="174" height="26" fill="#1B4FB5"/>
+  <text x="540" y="680" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="400" fill="#fff" letter-spacing="-8">BH</text>
+  <!-- barra de baixo: Portugal -->
+  <rect x="250" y="762" width="232" height="26" fill="#046A38"/>
+  <rect x="482" y="762" width="348" height="26" fill="#DA291C"/>
+  <circle cx="482" cy="775" r="24" fill="#FFCC29" stroke="#111" stroke-width="6"/>
+</svg>

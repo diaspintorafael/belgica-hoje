@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 326" width="2000" height="652">
+  <rect width="1000" height="326" fill="#111"/>
+  <rect x="60" y="62" width="352" height="12" fill="#009C3B"/>
+  <rect x="412" y="62" width="264" height="12" fill="#FFDF00"/>
+  <rect x="676" y="62" width="264" height="12" fill="#1B4FB5"/>
+  <text x="500" y="200" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="138" fill="#fff" letter-spacing="-3">Bélgica Hoje</text>
+  <rect x="60" y="240" width="352" height="12" fill="#046A38"/>
+  <rect x="412" y="240" width="528" height="12" fill="#DA291C"/>
+  <circle cx="412" cy="246" r="12" fill="#FFCC29" stroke="#111" stroke-width="3"/>
+  <text x="500" y="292" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="24" fill="#bbb" letter-spacing="5">NOTÍCIAS DA BÉLGICA EM PORTUGUÊS</text>
+</svg>
