@@ -1,7 +1,8 @@
 name: Notícias
 
 on:
-  # O GitHub acorda o workflow a cada 20 minutos (o horário dele às vezes atrasa ou salta execuções).
+  # Motor principal: no fim de cada execução, o job "seguinte" espera ~1 hora e lança a próxima
+  # (o horário do GitHub falhou no primeiro dia). O horário abaixo fica só como reserva.
   # O passo "hora" só deixa publicar se já passaram 50 minutos desde a última notícia
   # e se forem entre as 07:00 e as 21:59 na Bélgica (conta com a hora de verão sozinho).
   # Resultado: cerca de uma notícia por hora, até 15 por dia.
@@ -13,11 +14,15 @@ on:
         description: "Publicar no Instagram (desligar para testar só o cartão)"
         type: boolean
         default: true
+      automatico:
+        description: "Lançado pela própria cadeia (respeita o horário)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  actions: write
 
-concurrency: noticias
 
 jobs:
   hora:
@@ -31,12 +36,13 @@ jobs:
         name: Ver se é altura de publicar
         run: node src/hora.js
         env:
-          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' && !inputs.automatico }}
 
   publicar:
     needs: hora
     if: needs.hora.outputs.ok == 'true'
     runs-on: ubuntu-latest
+    concurrency: noticias
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -79,3 +85,24 @@ jobs:
         run: |
           git add estado
           git diff --cached --quiet || (git commit -m "Notícia publicada" && git push)
+
+  # Agenda a próxima execução. Só fica viva a cadeia mais recente (cancel-in-progress).
+  seguinte:
+    needs: [hora, publicar]
+    if: ${{ always() && vars.PAUSA != '1' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    concurrency:
+      group: cadeia
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar até à próxima notícia e lançá-la
+        run: |
+          git pull -q origin ${{ github.ref_name }} || true
+          s=$(node src/proxima.js)
+          echo "Próxima execução daqui a $((s / 60)) minutos."
+          sleep "$s"
+          gh workflow run noticias.yml --ref ${{ github.ref_name }} -f publicar=true -f automatico=true
+        env:
+          GH_TOKEN: ${{ github.token }}

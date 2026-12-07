@@ -21,7 +21,10 @@ if (modo === "preparar") {
   const { escolherEEscrever } = await import("./escrever.js");
   const publicadas = ler(PUBLICADAS, []);
   const vistos = new Set(publicadas.map((p) => p.link));
-  const novas = (await lerTudo({ horas: 8 })).filter((n) => !vistos.has(n.link)).slice(0, 60);
+  // As que falam de Portugal ou do Brasil vão para o topo da lista, para nunca ficarem de fora.
+  const LUSO = /portug|brasil|brésil|bresil|brazil|lusophon|lusofon/i;
+  const todas = (await lerTudo({ horas: 8 })).filter((n) => !vistos.has(n.link));
+  const novas = [...todas.filter((n) => LUSO.test(`${n.titulo} ${n.resumo}`)), ...todas.filter((n) => !LUSO.test(`${n.titulo} ${n.resumo}`))].slice(0, 60);
   if (!novas.length) { console.log("Sem notícias novas."); process.exit(0); }
 
   const escolhida = await escolherEEscrever(novas, publicadas.slice(-40).map((p) => p.titulo));
