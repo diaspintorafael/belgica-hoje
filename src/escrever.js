@@ -42,9 +42,9 @@ export async function escolherEEscrever(noticias, jaPublicadas) {
   const antes = jaPublicadas.length ? jaPublicadas.map((t) => `- ${t}`).join(NL) : "(nada ainda)";
   const pedido = `Já publicado recentemente:${NL}${antes}${NL}${NL}Notícias disponíveis:${NL}${lista}`;
 
-  // Limpa espaços, quebras de linha e aspas que venham coladas com o token.
+  // Tira espaços, quebras de linha (também a meio, de copiar do terminal) e aspas do token.
   const env = { ...process.env };
-  if (env.CLAUDE_CODE_OAUTH_TOKEN) env.CLAUDE_CODE_OAUTH_TOKEN = env.CLAUDE_CODE_OAUTH_TOKEN.trim().replace(/^["']|["']$/g, "").trim();
+  if (env.CLAUDE_CODE_OAUTH_TOKEN) env.CLAUDE_CODE_OAUTH_TOKEN = env.CLAUDE_CODE_OAUTH_TOKEN.replace(/[\s"']+/g, "");
 
   const r = spawnSync("claude", [
     "-p", "--model", MODELO, "--output-format", "json",
