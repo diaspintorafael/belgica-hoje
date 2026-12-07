@@ -1,5 +1,6 @@
-// Publica uma imagem no Instagram pela API oficial da Meta (conta profissional).
-const GRAPH = "https://graph.facebook.com";
+// Publica uma imagem no Instagram pela API oficial da Meta ("Instagram API with Instagram Login"):
+// basta uma conta profissional, sem página de Facebook. O token é o do login do Instagram.
+const GRAPH = "https://graph.instagram.com";
 
 async function chamar(caminho, params) {
   const r = await fetch(`${GRAPH}/${caminho}`, {

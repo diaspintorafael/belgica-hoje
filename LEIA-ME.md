@@ -13,7 +13,7 @@ Página de Instagram automática: notícias da Bélgica em português neutro, pa
 Criar a variável `PAUSA` = `1` no repositório (Settings → Variables), ou desativar o workflow.
 
 ## Falta para arrancar
-- Conta de Instagram profissional @belgicahoje ligada a uma página de Facebook.
+- Conta de Instagram profissional @belgicahoje (não precisa de página de Facebook: usa a "Instagram API with Instagram Login").
 - Segredos no repositório: `CLAUDE_CODE_OAUTH_TOKEN` (gerado com `claude setup-token`), `IG_USER_ID`, `IG_TOKEN`.
 - O repositório tem de ser público (o Instagram vai buscar a imagem a um endereço público).
 
