@@ -1,12 +1,11 @@
 name: Notícias
 
 on:
-  # 7 vezes por dia, hora da Bélgica no inverno (UTC+1): 07:30 09:30 11:30 13:30 16:00 18:30 21:00
-  # (no verão, UTC+2, tudo fica uma hora mais tarde). O GitHub pode atrasar uns minutos.
+  # De hora a hora, das 07:10 às 21:10 na Bélgica no inverno (UTC+1): até 15 notícias por dia.
+  # No verão (UTC+2) sai uma hora mais tarde. O GitHub pode atrasar uns minutos.
+  # Se não houver nada novo e útil, essa hora fica sem publicação.
   schedule:
-    - cron: "30 6,8,10,12 * * *"
-    - cron: "0 15,20 * * *"
-    - cron: "30 17 * * *"
+    - cron: "10 6-20 * * *"
   workflow_dispatch:
     inputs:
       publicar:
@@ -29,6 +28,8 @@ jobs:
         with:
           node-version: 22
       - run: npm install -g @anthropic-ai/claude-code
+      - name: Instalar o ffmpeg (para os Reels)
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Verificar o token do Claude (sem o mostrar)
         run: |
           t="$CLAUDE_CODE_OAUTH_TOKEN"
@@ -52,6 +53,18 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add cartoes estado
           git diff --cached --quiet || (git commit -m "Cartão novo" && git push)
+      - name: Guardar o Reel e a story (ramo media, só a última notícia)
+        run: |
+          if ls media/* >/dev/null 2>&1; then
+            cd media
+            git init -q -b media
+            git config user.name "belgica-hoje-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add -A && git commit -q -m "Reel e story"
+            git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" media
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Publicar no Instagram
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.publicar }}
         run: node src/correr.js publicar
@@ -59,6 +72,7 @@ jobs:
           IG_USER_ID: "17841459215665610" # @belgicahoje (não é segredo)
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IMAGENS_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+          MEDIA_URL: https://raw.githubusercontent.com/${{ github.repository }}/media
       - name: Registar a publicação
         run: |
           git add estado

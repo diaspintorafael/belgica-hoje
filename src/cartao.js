@@ -22,12 +22,18 @@ function tamanhoTitulo(t) {
   return 66;
 }
 
-export function htmlCartao({ titulo, categoria, fonte, data = new Date() }) {
+// formato "post" (1080x1350, feed) ou "vertical" (1080x1920, Reels e stories).
+// No vertical, o conteúdo fica dentro das margens que o Instagram tapa (topo e fundo)
+// e dentro do recorte 3:4 que a grelha do perfil mostra.
+export const FORMATOS = { post: { w: 1080, h: 1350, pad: "84px 80px", extra: 0 }, vertical: { w: 1080, h: 1920, pad: "230px 80px 420px", extra: 8 } };
+
+export function htmlCartao({ titulo, categoria, fonte, data = new Date() }, formato = "post") {
+  const F = FORMATOS[formato];
   const dia = new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Brussels" }).format(data);
   return `<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><style>
   *{margin:0;padding:0;box-sizing:border-box}
-  html,body{width:1080px;height:1350px;background:#111;color:#fff;overflow:hidden}
-  body{font-family:Georgia,"Liberation Serif","DejaVu Serif",serif;padding:84px 80px;display:flex;flex-direction:column}
+  html,body{width:${F.w}px;height:${F.h}px;background:#111;color:#fff;overflow:hidden}
+  body{font-family:Georgia,"Liberation Serif","DejaVu Serif",serif;padding:${F.pad};display:flex;flex-direction:column}
   .barra{display:flex;height:16px}
   .barra i{display:block;height:100%}
   .topo{display:flex;justify-content:space-between;align-items:baseline;margin:34px 0 0}
@@ -35,7 +41,7 @@ export function htmlCartao({ titulo, categoria, fonte, data = new Date() }) {
   .dia{font-family:"Segoe UI",Arial,"Liberation Sans",sans-serif;font-size:27px;color:#aaa}
   .meio{flex:1;display:flex;flex-direction:column;justify-content:center}
   .cat{align-self:flex-start;font-family:"Segoe UI",Arial,"Liberation Sans",sans-serif;font-weight:700;font-size:28px;letter-spacing:4px;text-transform:uppercase;color:#111;background:#FFDF00;padding:10px 20px;margin-bottom:38px}
-  h1{font-size:${tamanhoTitulo(titulo)}px;line-height:1.08;font-weight:700;letter-spacing:-1.5px}
+  h1{font-size:${tamanhoTitulo(titulo) + F.extra}px;line-height:1.08;font-weight:700;letter-spacing:-1.5px}
   .fundo{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;font-family:"Segoe UI",Arial,"Liberation Sans",sans-serif;font-size:28px;color:#bbb}
   .fundo b{color:#fff}
   .pt{position:relative}
@@ -49,16 +55,17 @@ export function htmlCartao({ titulo, categoria, fonte, data = new Date() }) {
   </body></html>`;
 }
 
-export function gerarCartao(noticia, ficheiroPng) {
+export function gerarCartao(noticia, ficheiroPng, { formato = "post", escala = 1 } = {}) {
+  const F = FORMATOS[formato];
   const chrome = CHROMES.find((c) => existsSync(c));
   if (!chrome) throw new Error("Chrome não encontrado; define CHROME_PATH.");
   mkdirSync(path.dirname(ficheiroPng), { recursive: true });
   const html = path.resolve(ficheiroPng.replace(/\.png$/, ".tmp.html"));
-  writeFileSync(html, htmlCartao(noticia));
+  writeFileSync(html, htmlCartao(noticia, formato));
   try {
     execFileSync(chrome, [
       "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
-      "--force-device-scale-factor=1", "--window-size=1080,1350",
+      `--force-device-scale-factor=${escala}`, `--window-size=${F.w},${F.h}`,
       `--screenshot=${path.resolve(ficheiroPng)}`, pathToFileURL(html).href,
     ], { stdio: "ignore", timeout: 60_000 });
   } finally {
@@ -72,4 +79,5 @@ export function gerarCartao(noticia, ficheiroPng) {
 if (process.argv[1]?.replaceAll("\\", "/").endsWith("src/cartao.js")) {
   const n = JSON.parse(process.argv[2] ?? '{"titulo":"Greve nos comboios na próxima semana: o que muda para quem vai trabalhar","categoria":"Transportes","fonte":"RTBF"}');
   console.log(gerarCartao(n, "cartoes/exemplo.png"));
+  console.log(gerarCartao(n, "cartoes/exemplo-vertical.png", { formato: "vertical" }));
 }

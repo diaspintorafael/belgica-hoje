@@ -1,6 +1,7 @@
 // node src/correr.js preparar  -> escolhe, reescreve e gera o cartão (fica em estado/pendente.json)
 // node src/correr.js publicar  -> publica o pendente no Instagram e regista-o
-import { readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, rmSync, mkdirSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 import { lerTudo } from "./ler.js";
 import { gerarCartao } from "./cartao.js";
 
@@ -29,21 +30,59 @@ if (modo === "preparar") {
   const id = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
   const imagem = `cartoes/${id}.png`;
   gerarCartao(escolhida, imagem);
-  gravar(PENDENTE, { ...escolhida, id, imagem, preparadaEm: new Date().toISOString() });
+
+  // Reel e story (pasta media/, que vai para o ramo "media" sem histórico).
+  let reel = null, story = null;
+  try {
+    const { gerarReel, escolherMusica } = await import("./reel.js");
+    rmSync("media", { recursive: true, force: true });
+    mkdirSync("media");
+    const grande = `media/${id}-2x.png`;
+    gerarCartao(escolhida, grande, { formato: "vertical", escala: 2 });
+    reel = gerarReel(grande, `media/${id}.mp4`, escolherMusica(id));
+    story = `media/${id}-story.jpg`;
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", grande, "-vf", "scale=1080:1920", "-q:v", "2", story]);
+    rmSync(grande);
+  } catch (e) {
+    console.log(`Sem Reel desta vez (${e.message.split(/\r?\n/)[0]}); publica-se a imagem.`);
+    reel = null; story = null;
+  }
+  gravar(PENDENTE, { ...escolhida, id, imagem, reel, story, preparadaEm: new Date().toISOString() });
   console.log(`Preparada: ${escolhida.titulo} (${escolhida.fonte})`);
 } else if (modo === "publicar") {
   const p = ler(PENDENTE, null);
   if (!p) { console.log("Nada pendente."); process.exit(0); }
-  const { publicarNoInstagram, renovarToken } = await import("./publicar.js");
+  const { publicarNoInstagram, publicarReel, publicarStory, renovarToken } = await import("./publicar.js");
   const base = process.env.IMAGENS_URL?.replace(/\/$/, "");
+  const media = process.env.MEDIA_URL?.replace(/\/$/, "");
   if (!base) throw new Error("Falta IMAGENS_URL (endereço público da pasta do repositório).");
-  const legenda = `${p.titulo}\n\n${p.texto}\n\nFonte: ${p.fonte}\n\n#belgica #bruxelas #noticias #portuguesesnabelgica #brasileirosnabelgica`;
-  const post = await publicarNoInstagram({ imagemUrl: `${base}/${p.imagem}`, legenda });
+  const legenda = `${p.titulo}
+
+${p.texto}
+
+Fonte: ${p.fonte}
+
+#belgica #bruxelas #noticias #portuguesesnabelgica #brasileirosnabelgica`;
+  let post = null, tipo = "imagem";
+  if (p.reel && media) {
+    try {
+      post = await publicarReel({ videoUrl: `${media}/${p.reel.replace(/^media\//, "")}`, legenda });
+      tipo = "reel";
+    } catch (e) {
+      console.log(`O Reel falhou (${e.message}); publica-se a imagem.`);
+    }
+  }
+  if (!post) post = await publicarNoInstagram({ imagemUrl: `${base}/${p.imagem}`, legenda });
+  let story = null;
+  if (p.story && media) {
+    try { story = await publicarStory({ imagemUrl: `${media}/${p.story.replace(/^media\//, "")}` }); }
+    catch (e) { console.log(`A story falhou: ${e.message}`); }
+  }
   const publicadas = ler(PUBLICADAS, []);
-  publicadas.push({ id: p.id, titulo: p.titulo, fonte: p.fonte, link: p.link, post, data: new Date().toISOString() });
+  publicadas.push({ id: p.id, titulo: p.titulo, fonte: p.fonte, link: p.link, tipo, post, story, data: new Date().toISOString() });
   gravar(PUBLICADAS, publicadas.slice(-500));
   rmSync(PENDENTE);
-  console.log(`Publicada: ${p.titulo}`);
+  console.log(`Publicada (${tipo}${story ? " + story" : ""}): ${p.titulo}`);
   await renovarToken();
 } else {
   console.error("Uso: node src/correr.js preparar|publicar");

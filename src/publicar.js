@@ -26,15 +26,61 @@ export async function esperarImagem(url, tentativas = 20) {
   throw new Error(`A imagem não ficou acessível: ${url}`);
 }
 
-export async function publicarNoInstagram({ imagemUrl, legenda }) {
+async function obter(caminho, params) {
+  const u = new URL(`${graph()}/${caminho}`);
+  for (const [k, v] of Object.entries({ ...params, access_token: process.env.IG_TOKEN.replace(/[\s"']+/g, "") })) u.searchParams.set(k, v);
+  const j = await fetch(u, { signal: AbortSignal.timeout(30_000) }).then((r) => r.json());
+  if (j.error) throw new Error(`Instagram: ${j.error.message}`);
+  return j;
+}
+
+// Os vídeos são processados pelo Instagram antes de se poderem publicar.
+async function esperarContentor(id, minutos = 5) {
+  const fim = Date.now() + minutos * 60_000;
+  while (Date.now() < fim) {
+    const { status_code, status } = await obter(id, { fields: "status_code,status" });
+    if (status_code === "FINISHED") return;
+    if (status_code === "ERROR" || status_code === "EXPIRED") throw new Error(`Instagram recusou o vídeo: ${status ?? status_code}`);
+    await new Promise((ok) => setTimeout(ok, 8000));
+  }
+  throw new Error("O Instagram demorou demasiado a processar o vídeo.");
+}
+
+function conta() {
   const id = process.env.IG_USER_ID;
   if (!id || !process.env.IG_TOKEN) throw new Error("Faltam IG_USER_ID e IG_TOKEN.");
+  return id;
+}
+
+export async function publicarNoInstagram({ imagemUrl, legenda }) {
+  const id = conta();
   await esperarImagem(imagemUrl);
   const { id: creation_id } = await chamar(`${id}/media`, { image_url: imagemUrl, caption: legenda });
   // O Instagram precisa de uns segundos para processar a imagem antes de publicar.
   await new Promise((ok) => setTimeout(ok, 10_000));
   const { id: post } = await chamar(`${id}/media_publish`, { creation_id });
   return post;
+}
+
+// Reel que também aparece no feed e na grelha do perfil.
+export async function publicarReel({ videoUrl, legenda }) {
+  const id = conta();
+  await esperarImagem(videoUrl);
+  const { id: creation_id } = await chamar(`${id}/media`, {
+    media_type: "REELS", video_url: videoUrl, caption: legenda, share_to_feed: "true", thumb_offset: "3500",
+  });
+  await esperarContentor(creation_id);
+  const { id: post } = await chamar(`${id}/media_publish`, { creation_id });
+  return post;
+}
+
+export async function publicarStory({ imagemUrl }) {
+  const id = conta();
+  await esperarImagem(imagemUrl);
+  const { id: creation_id } = await chamar(`${id}/media`, { media_type: "STORIES", image_url: imagemUrl });
+  await esperarContentor(creation_id, 2);
+  const { id: story } = await chamar(`${id}/media_publish`, { creation_id });
+  return story;
 }
 
 // Renova o token do Instagram Login (dura 60 dias e só renova depois de 24 h de idade).
