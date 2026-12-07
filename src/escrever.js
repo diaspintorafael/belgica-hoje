@@ -42,12 +42,16 @@ export async function escolherEEscrever(noticias, jaPublicadas) {
   const antes = jaPublicadas.length ? jaPublicadas.map((t) => `- ${t}`).join(NL) : "(nada ainda)";
   const pedido = `Já publicado recentemente:${NL}${antes}${NL}${NL}Notícias disponíveis:${NL}${lista}`;
 
+  // Limpa espaços, quebras de linha e aspas que venham coladas com o token.
+  const env = { ...process.env };
+  if (env.CLAUDE_CODE_OAUTH_TOKEN) env.CLAUDE_CODE_OAUTH_TOKEN = env.CLAUDE_CODE_OAUTH_TOKEN.trim().replace(/^["']|["']$/g, "").trim();
+
   const r = spawnSync("claude", [
     "-p", "--model", MODELO, "--output-format", "json",
     "--system-prompt", SISTEMA,
     "--json-schema", JSON.stringify(ESQUEMA),
     "--tools", "",
-  ], { input: pedido, encoding: "utf8", cwd: tmpdir(), timeout: 300_000, maxBuffer: 20e6 });
+  ], { input: pedido, env, encoding: "utf8", cwd: tmpdir(), timeout: 300_000, maxBuffer: 20e6 });
 
   if (r.error) throw r.error;
   let saida;

@@ -34,6 +34,10 @@ jobs:
           t="$CLAUDE_CODE_OAUTH_TOKEN"
           echo "comprimento: ${#t}"
           case "$t" in sk-ant-oat*) echo "começa bem";; *) echo "não começa por sk-ant-oat";; esac
+          printf '%s' "$t" | head -c 1 | od -An -c | sed 's/^/primeiro carácter: /' | sed 's/[a-zA-Z0-9]/x/g'
+          printf '%s' "$t" | tail -c 1 | od -An -c | sed 's/^/último carácter: /' | sed 's/[a-zA-Z0-9]/x/g'
+          u=$(printf '%s' "$t" | tr -d ' 
+"'"'"); echo "depois de limpar: ${#u} caracteres"; case "$u" in sk-ant-oat*) echo "limpo começa bem";; *) echo "limpo continua errado";; esac
           if printf '%s' "$t" | LC_ALL=C grep -q '[^ -~]'; then echo "tem caracteres estranhos (pontos de máscara?)"; else echo "só caracteres normais"; fi
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
