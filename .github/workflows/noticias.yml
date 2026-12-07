@@ -8,6 +8,11 @@ on:
   #   - cron: "0 15,20 * * *"
   #   - cron: "30 17 * * *"
   workflow_dispatch:
+    inputs:
+      publicar:
+        description: "Publicar no Instagram (desligar para testar só o cartão)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -35,6 +40,7 @@ jobs:
           git add cartoes estado
           git diff --cached --quiet || (git commit -m "Cartão novo" && git push)
       - name: Publicar no Instagram
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.publicar }}
         run: node src/correr.js publicar
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
