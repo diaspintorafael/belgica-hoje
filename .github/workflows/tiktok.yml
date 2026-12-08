@@ -1,0 +1,44 @@
+name: TikTok
+
+# Uso manual:
+#  - autorizar: depois de autorizar a app no TikTok, colar o código da página de retorno.
+#  - carrossel: envia já para os rascunhos o que ainda não foi (teste).
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [autorizar, carrossel]
+        default: carrossel
+      codigo:
+        description: "Código da página de retorno (só para autorizar)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  tiktok:
+    runs-on: ubuntu-latest
+    concurrency: noticias
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar o ffmpeg
+        if: ${{ inputs.acao == 'carrossel' }}
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Executar
+        run: |
+          git config user.name "belgica-hoje-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if [ "$ACAO" = "autorizar" ]; then node src/tiktok.js autorizar; else node src/carrossel.js --forcar; fi
+          git add estado
+          git diff --cached --quiet || (git commit -m "TikTok: $ACAO" && git pull -q --rebase && git push)
+        env:
+          ACAO: ${{ inputs.acao }}
+          CODIGO: ${{ inputs.codigo }}
+          TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}

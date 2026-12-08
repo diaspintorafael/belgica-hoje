@@ -86,6 +86,16 @@ jobs:
         run: |
           git add estado
           git diff --cached --quiet || (git commit -m "Notícia publicada" && git push)
+      - name: Carrossel do TikTok (rascunho, depois das 12h e das 21h)
+        if: ${{ vars.TIKTOK != '0' }}
+        continue-on-error: true
+        run: |
+          node src/carrossel.js
+          git add estado
+          git diff --cached --quiet || (git commit -m "Carrossel do TikTok enviado" && git pull -q --rebase && git push)
+        env:
+          TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
 
   # Agenda a próxima execução. Só fica viva a cadeia mais recente (cancel-in-progress).
   seguinte:

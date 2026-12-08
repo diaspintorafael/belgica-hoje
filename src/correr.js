@@ -98,7 +98,7 @@ if (modo === "preparar") {
     catch (e) { console.log(`A story falhou: ${e.message}`); }
   }
   const publicadas = ler(PUBLICADAS, []);
-  publicadas.push({ id: p.id, titulo: p.titulo, fonte: p.fonte, link: p.link, crime: Boolean(p.crime), quente: Boolean(p.quente), critico: Boolean(p.critico), assunto: p.assunto || null, tipo, post, story, data: new Date().toISOString() });
+  publicadas.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, fonte: p.fonte, link: p.link, crime: Boolean(p.crime), quente: Boolean(p.quente), critico: Boolean(p.critico), assunto: p.assunto || null, tipo, post, story, data: new Date().toISOString() });
   gravar(PUBLICADAS, publicadas.slice(-500));
   rmSync(PENDENTE);
   console.log(`Publicada (${tipo}${story ? " + story" : ""}): ${p.titulo}`);
