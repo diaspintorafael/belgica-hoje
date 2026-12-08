@@ -1,8 +1,9 @@
-// Decide se esta execução publica: pelo menos 50 minutos desde a última notícia
-// e entre as 07:00 e as 21:59 na Bélgica. Execuções manuais publicam sempre.
+// Decide se esta execução tenta publicar: entre as 07:00 e as 21:59 na Bélgica e pelo menos
+// 28 minutos desde a última notícia. Entre os 28 e os 50 minutos só sai um assunto crítico
+// (isso decide-se no correr.js). Execuções manuais publicam sempre.
 import { readFileSync, existsSync, appendFileSync } from "node:fs";
 
-const MINUTOS = 50, PRIMEIRA = 7, ULTIMA = 21;
+const MINUTOS = 28, PRIMEIRA = 7, ULTIMA = 21;
 
 function decidir(agora = new Date()) {
   if (process.env.MANUAL === "true") return [true, "execução manual"];

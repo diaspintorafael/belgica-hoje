@@ -26,7 +26,14 @@ if (modo === "preparar") {
 
   // No máximo 1 em cada 3 publicações sobre crime ou acidentes (exceto assuntos quentes).
   const semCrime = publicadas.slice(-2).some((p) => p.crime);
-  const escolhida = await escolherEEscrever(novas, publicadas.slice(-40).map((p) => p.titulo), { semCrime });
+  // Menos de 50 minutos desde a última: só sai um assunto crítico (execuções manuais não contam).
+  const ultima = publicadas.at(-1)?.data;
+  const pressa = process.env.MANUAL !== "true" && !!ultima && Date.now() - Date.parse(ultima) < 50 * 60_000;
+  // Quantas vezes cada assunto já saiu hoje (dia da Bélgica), para o limite de 4 por assunto.
+  const dia = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Brussels" }).format(new Date(d));
+  const assuntosHoje = {};
+  for (const p of publicadas) if (p.assunto && p.data && dia(p.data) === dia(Date.now())) assuntosHoje[p.assunto] = (assuntosHoje[p.assunto] ?? 0) + 1;
+  const escolhida = await escolherEEscrever(novas, publicadas.slice(-40).map((p) => p.titulo), { semCrime, pressa, assuntosHoje });
   if (!escolhida) { console.log("Nenhuma notícia serviu desta vez."); process.exit(0); }
 
   const id = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
@@ -85,7 +92,7 @@ if (modo === "preparar") {
     catch (e) { console.log(`A story falhou: ${e.message}`); }
   }
   const publicadas = ler(PUBLICADAS, []);
-  publicadas.push({ id: p.id, titulo: p.titulo, fonte: p.fonte, link: p.link, crime: Boolean(p.crime), quente: Boolean(p.quente), tipo, post, story, data: new Date().toISOString() });
+  publicadas.push({ id: p.id, titulo: p.titulo, fonte: p.fonte, link: p.link, crime: Boolean(p.crime), quente: Boolean(p.quente), critico: Boolean(p.critico), assunto: p.assunto || null, tipo, post, story, data: new Date().toISOString() });
   gravar(PUBLICADAS, publicadas.slice(-500));
   rmSync(PENDENTE);
   console.log(`Publicada (${tipo}${story ? " + story" : ""}): ${p.titulo}`);

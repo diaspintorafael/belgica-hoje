@@ -1,10 +1,10 @@
 // Quantos segundos esperar até lançar a próxima execução (escreve o número no ecrã).
-// Ideia: ~1 hora depois da última notícia; à noite, salta para as 07:05 da Bélgica.
+// Ideia: 30 minutos depois da última notícia (só sai algo se for crítico; senão volta ~20 min depois); à noite, salta para as 07:05 da Bélgica.
 // Nunca menos de 20 minutos (para não ficar em ciclo quando não há notícias) nem mais de
 // 5h50 (limite de uma execução no GitHub; à noite encadeia duas esperas).
 import { readFileSync, existsSync } from "node:fs";
 
-const MIN = 20 * 60, MAX = 350 * 60, INTERVALO = 55 * 60, PRIMEIRA = 7, ULTIMA = 21;
+const MIN = 20 * 60, MAX = 350 * 60, INTERVALO = 30 * 60, PRIMEIRA = 7, ULTIMA = 21;
 
 function horaBelgica(d) {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {

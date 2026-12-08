@@ -54,6 +54,7 @@ jobs:
       - name: Escolher, reescrever e gerar o cartão
         run: node src/correr.js preparar
         env:
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' && !inputs.automatico }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       - name: Guardar o cartão
         run: |
