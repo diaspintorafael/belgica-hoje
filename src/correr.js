@@ -24,7 +24,9 @@ if (modo === "preparar") {
   const novas = (await lerTudo({ horas: 8 })).filter((n) => !vistos.has(n.link)).slice(0, 60);
   if (!novas.length) { console.log("Sem notícias novas."); process.exit(0); }
 
-  const escolhida = await escolherEEscrever(novas, publicadas.slice(-40).map((p) => p.titulo));
+  // No máximo 1 em cada 3 publicações sobre crime ou acidentes.
+  const semCrime = publicadas.slice(-2).some((p) => p.crime);
+  const escolhida = await escolherEEscrever(novas, publicadas.slice(-40).map((p) => p.titulo), { semCrime });
   if (!escolhida) { console.log("Nenhuma notícia serviu desta vez."); process.exit(0); }
 
   const id = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
@@ -83,7 +85,7 @@ if (modo === "preparar") {
     catch (e) { console.log(`A story falhou: ${e.message}`); }
   }
   const publicadas = ler(PUBLICADAS, []);
-  publicadas.push({ id: p.id, titulo: p.titulo, fonte: p.fonte, link: p.link, tipo, post, story, data: new Date().toISOString() });
+  publicadas.push({ id: p.id, titulo: p.titulo, fonte: p.fonte, link: p.link, crime: Boolean(p.crime), tipo, post, story, data: new Date().toISOString() });
   gravar(PUBLICADAS, publicadas.slice(-500));
   rmSync(PENDENTE);
   console.log(`Publicada (${tipo}${story ? " + story" : ""}): ${p.titulo}`);

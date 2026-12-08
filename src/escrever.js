@@ -10,11 +10,12 @@ const ESQUEMA = {
   type: "object",
   properties: {
     indice: { type: "integer", description: "Número da notícia escolhida, ou -1 se nenhuma servir" },
-    categoria: { type: "string", description: "Uma ou duas palavras: Transportes, Preços, Trabalho, Política, Saúde, Tempo, Sociedade, Economia, Habitação, Educação" },
+    categoria: { type: "string", description: "Uma ou duas palavras: Transportes, Preços, Trabalho, Política, Saúde, Tempo, Sociedade, Economia, Habitação, Educação, Segurança, Justiça" },
+    crime: { type: "boolean", description: "true se a notícia for sobre crime, polícia, tribunal, fuga, tiroteio, morte ou acidente grave" },
     titulo: { type: "string", description: "Título para o cartão, no máximo 90 caracteres" },
     texto: { type: "string", description: "Texto da legenda: 2 ou 3 parágrafos curtos" },
   },
-  required: ["indice", "categoria", "titulo", "texto"],
+  required: ["indice", "categoria", "crime", "titulo", "texto"],
   additionalProperties: false,
 };
 
@@ -27,7 +28,8 @@ Como escolher:
 - REGRA PRINCIPAL: só notícias especificamente sobre a Bélgica (o que se passa na Bélgica, o governo belga, as regiões, as cidades belgas, as regras belgas). Notícias internacionais ou de outros países, incluindo Portugal e o Brasil, ficam SEMPRE de fora, mesmo que um jornal belga as publique. Na dúvida, fica de fora. Se nenhuma servir, responde com indice -1.
 - Entre as notícias belgas, dá prioridade às que envolvem os portugueses ou os brasileiros que vivem na Bélgica (por exemplo: a comunidade, voos ou ligações entre a Bélgica e Portugal ou o Brasil, consulados, regras que os afetam). Quando não houver, escolhe normalmente: a página não é só sobre a comunidade.
 - Não repitas um assunto que já foi publicado, mesmo que venha de outro jornal.
-- Fica de fora: mortes, acidentes e crimes com pessoas identificadas, violência sexual, suicídio, vida de celebridades, resultados desportivos de rotina, artigos de opinião e publicidade.
+- Também servem notícias de segurança e justiça que aconteçam na Bélgica: fugas da prisão, tiroteios, operações da polícia, crimes graves, acidentes graves, julgamentos. Nestas, marca crime como true.
+- Fica sempre de fora: suicídio, violência sexual contra menores, vida de celebridades, resultados desportivos de rotina, artigos de opinião e publicidade.
 - Se nenhuma notícia servir, responde com indice -1 e deixa os outros campos vazios.
 
 Como escrever:
@@ -35,13 +37,15 @@ Como escrever:
 - Usa apenas os factos que estão no título e no resumo fornecidos. Não acrescentes números, datas, nomes nem causas que lá não estejam. Se o resumo for curto, o texto fica curto.
 - Escreve com palavras tuas; não traduzas frase a frase.
 - Título: direto, informativo, sem ponto final nem clickbait, no máximo 90 caracteres.
-- Texto: 2 ou 3 parágrafos curtos em tom de notícia, sem opinião, sem emojis e sem hashtags. Não menciones o jornal de origem: a fonte é acrescentada automaticamente.`;
+- Texto: 2 ou 3 parágrafos curtos em tom de notícia, sem opinião, sem emojis e sem hashtags. Não menciones o jornal de origem: a fonte é acrescentada automaticamente.
+- Em notícias de crime ou acidentes: tom factual e sereno, sem sensacionalismo e sem pormenores sangrentos. Nunca escrevas o nome de vítimas, de menores nem de pessoas comuns envolvidas; os nomes de figuras públicas e de suspeitos já divulgados pela polícia ou pelo tribunal podem aparecer.`;
 
-export async function escolherEEscrever(noticias, jaPublicadas) {
+export async function escolherEEscrever(noticias, jaPublicadas, { semCrime = false } = {}) {
   const NL = String.fromCharCode(10);
   const lista = noticias.map((n, i) => `${i}. [${n.fonte}] ${n.titulo}${NL}   ${n.resumo.slice(0, 300)}`).join(NL);
   const antes = jaPublicadas.length ? jaPublicadas.map((t) => `- ${t}`).join(NL) : "(nada ainda)";
-  const pedido = `Já publicado recentemente:${NL}${antes}${NL}${NL}Notícias disponíveis:${NL}${lista}`;
+  const aviso = semCrime ? `${NL}${NL}Desta vez NÃO escolhas notícias de crime, polícia, tribunal ou acidentes: as últimas publicações já foram desse tipo.` : "";
+  const pedido = `Já publicado recentemente:${NL}${antes}${aviso}${NL}${NL}Notícias disponíveis:${NL}${lista}`;
 
   // Tira espaços, quebras de linha (também a meio, de copiar do terminal) e aspas do token.
   const env = { ...process.env };
@@ -67,9 +71,11 @@ export async function escolherEEscrever(noticias, jaPublicadas) {
 
   const origem = noticias[dados.indice];
   if (dados.indice < 0 || !origem) return null;
+  if (semCrime && dados.crime) { console.log("Escolheu crime outra vez; fica para a próxima."); return null; }
   return {
     titulo: dados.titulo.trim().slice(0, 110),
     categoria: dados.categoria.trim(),
+    crime: Boolean(dados.crime),
     texto: dados.texto.trim(),
     fonte: origem.fonte,
     link: origem.link,
