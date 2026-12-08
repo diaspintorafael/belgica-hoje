@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bélgica Hoje · TikTok</title>
+<style>body{font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;text-align:center;color:#1a1a1a}code{display:block;word-break:break-all;background:#f2f2f2;padding:12px;border-radius:8px;margin:16px 0}</style></head>
+<body><h1>Bélgica Hoje</h1><div id="r"></div>
+<script>
+const p = new URLSearchParams(location.search), r = document.getElementById("r");
+if (p.get("code")) { r.innerHTML = "<p>Ligação ao TikTok autorizada. Pode fechar esta página.</p><p>Código:</p><code></code>"; r.querySelector("code").textContent = p.get("code"); }
+else if (p.get("error")) { r.textContent = "A autorização não foi concluída: " + (p.get("error_description") || p.get("error")); }
+else { r.textContent = "Página de ligação do Bélgica Hoje ao TikTok."; }
+</script></body></html>
