@@ -85,6 +85,20 @@ export async function publicarStory({ imagemUrl }) {
 
 // Renova o token do Instagram Login (dura 60 dias e só renova depois de 24 h de idade).
 // Corre depois de cada publicação; não mostra o token, só os dias que faltam.
+// Quanto da quota diária da Meta já foi usado (publicações pela API nas últimas 24 horas).
+// Devolve { usado, total } ou null se não der para saber.
+export async function quota() {
+  try {
+    const j = await obter(`${conta()}/content_publishing_limit`, { fields: "quota_usage,config" });
+    const d = j.data?.[0];
+    if (!d) return null;
+    return { usado: Number(d.quota_usage ?? 0), total: Number(d.config?.quota_total ?? 50) };
+  } catch (e) {
+    console.log(`Não deu para ver a quota: ${e.message}`);
+    return null;
+  }
+}
+
 export async function renovarToken() {
   const t = (process.env.IG_TOKEN || "").replace(/[\s"']+/g, "");
   if (!t.startsWith("IG")) { console.log("Token sem prazo de 60 dias: nada a renovar."); return; }

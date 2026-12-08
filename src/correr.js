@@ -61,7 +61,13 @@ if (modo === "preparar") {
 } else if (modo === "publicar") {
   const p = ler(PENDENTE, null);
   if (!p) { console.log("Nada pendente."); process.exit(0); }
-  const { publicarNoInstagram, publicarReel, publicarStory, renovarToken } = await import("./publicar.js");
+  const { publicarNoInstagram, publicarReel, publicarStory, renovarToken, quota } = await import("./publicar.js");
+  // Margem de segurança: nunca chegar ao limite da Meta (50 em 24 horas, contando posts e stories).
+  const MARGEM = 10;
+  const q = await quota();
+  if (q) console.log(`Quota da Meta: ${q.usado} de ${q.total} nas últimas 24 horas.`);
+  if (q && q.usado + 1 > q.total - MARGEM) { console.log("Perto do limite da Meta: fica para mais tarde."); process.exit(0); }
+  const comStory = !q || q.usado + 2 <= q.total - MARGEM;
   const base = process.env.IMAGENS_URL?.replace(/\/$/, "");
   const media = process.env.MEDIA_URL?.replace(/\/$/, "");
   if (!base) throw new Error("Falta IMAGENS_URL (endereço público da pasta do repositório).");
@@ -87,7 +93,7 @@ if (modo === "preparar") {
   }
   if (!post) post = await publicarNoInstagram({ imagemUrl: `${base}/${p.imagem}`, legenda });
   let story = null;
-  if (p.story && media) {
+  if (p.story && media && comStory) {
     try { story = await publicarStory({ imagemUrl: `${media}/${p.story.replace(/^media\//, "")}` }); }
     catch (e) { console.log(`A story falhou: ${e.message}`); }
   }
