@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-09-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Emocionada, Verlinden diz que pensou em demitir-se antes de decidir ficar",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "ministra-justica-verlinden",
+      "texto": "Ouvida na comissão de Justiça da Câmara, a ministra da Justiça, Annelies Verlinden, defendeu-se com emoção e disse que as acusações atingem os valores que defende, no plano profissional e pessoal. A oposição exige a demissão. A ministra conta com o apoio do partido, mas não necessariamente dos parceiros da maioria.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/la-larme-a-loeil-verlinden-affirme-avoir-envisage-de-demissionner-avant-de-rester-en-poste~a3b35db9/",
+      "tituloOriginal": "La larme à l’œil, Verlinden affirme avoir envisagé de démissionner avant de rester en poste"
+    },
+    {
+      "titulo": "Ensino secundário francófono perdeu quase 1.800 professores em dois anos",
+      "categoria": "Educação",
+      "crime": false,
+      "quente": true,
+      "assunto": "empregos-ensino-secundario-fwb",
+      "texto": "Segundo dados apresentados ao Parlamento pela ministra da Educação, Valérie Glatigny (MR), o ensino secundário da Federação Valónia-Bruxelas, responsável pelas escolas francófonas, perdeu quase 1.800 professores em dois anos. A ministra explica-se e a oposição critica duramente.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/09/en-deux-ans-lenseignement-secondaire-a-perdu-pres-de-1800-emplois-la-ministre-sexplique-lopposition-fulmine-J2Z6WVI5AVCKJH7RGWMRYVHTNQ/",
+      "tituloOriginal": "En deux ans, l'enseignement secondaire a perdu près de 1.800 emplois: la ministre s'explique, l'opposition fulmine"
+    },
+    {
+      "titulo": "Rede elétrica flamenga está no limite em 12 zonas",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "rede-eletrica-flandres-limite",
+      "texto": "A Fluvius disse no Parlamento flamengo que há 12 zonas da Flandres onde a rede elétrica está no limite: as subestações da Elia, gestora da rede de alta tensão, ultrapassam os valores máximos de operação. Em alguns locais, o consumo das empresas terá de ser limitado nos picos, mas as famílias não correm risco.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/09/vlaanderen-telt-vandaag-12-zones-waar-het-stroomnet-tegen-zijn-l.rss.xml",
+      "tituloOriginal": "Op 12 plekken loopt het Vlaamse stroomnet tegen zijn limieten"
+    },
+    {
+      "titulo": "Cuidadores informais podem ser penalizados por terem trabalhado \"demais\"",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "cuidadores-informais-desemprego",
+      "texto": "Em certos casos, cuidadores informais desempregados (pessoas que cuidam de um familiar ou de alguém próximo) que trabalharam \"demais\" no passado não vão beneficiar do prolongamento do regime transitório criado pela coligação federal \"Arizona\". Uma situação descrita como profundamente paradoxal.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/politique-belge/2026/12/09/des-aidants-proches-pourraient-etre-penalises-parce-quils-ont-travaille-deplore-la-ligue-des-familles-KMM3AZWFR5FLHJ3V6I2QHCFSVE/",
+      "tituloOriginal": "Des aidants proches pourraient être pénalisés… parce qu’ils ont travaillé : \"Une situation profondément paradoxale\""
+    },
+    {
+      "titulo": "Braine-l'Alleud inaugura nova estação, mas continua à espera do RER",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "estacao-braine-alliance-rer",
+      "texto": "A nova estação de Braine-Alliance, em Braine-l'Alleud, entra em funcionamento no dia 13 de dezembro. As obras do RER, a rede ferroviária expressa em torno de Bruxelas, estão quase concluídas no trecho até Ottignies, mas na linha Bruxelas-Nivelles ainda se aponta para 2034.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/mobilite/2026/12/09/braine-lalleud-inaugure-sa-nouvelle-gare-mais-attend-toujours-son-rer-notre-monstre-du-loch-ness-VW7SIZCLKNDABAIBQ7QPUBUKK4/",
+      "tituloOriginal": "Braine-l’Alleud inaugure sa nouvelle gare mais attend toujours son RER: \"Notre monstre du Loch Ness\""
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-09-noite/00.jpg",
+    "cartoes/2026-12-09-noite/01.jpg",
+    "cartoes/2026-12-09-noite/02.jpg",
+    "cartoes/2026-12-09-noite/03.jpg",
+    "cartoes/2026-12-09-noite/04.jpg",
+    "cartoes/2026-12-09-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-09-noite-01.jpg",
+    "media/2026-12-09-noite-02.jpg",
+    "media/2026-12-09-noite-03.jpg",
+    "media/2026-12-09-noite-04.jpg",
+    "media/2026-12-09-noite-05.jpg"
+  ],
+  "legenda": "As notícias da noite na Bélgica · 9 de dezembro\n\n1. Emocionada, Verlinden diz que pensou em demitir-se antes de decidir ficar\nOuvida na comissão de Justiça da Câmara, a ministra da Justiça, Annelies Verlinden, defendeu-se com emoção e disse que as acusações atingem os valores que defende, no plano profissional e pessoal. A oposição exige a demissão. A ministra conta com o apoio do partido, mas não necessariamente dos parceiros da maioria.\nFonte: 7sur7\n\n2. Ensino secundário francófono perdeu quase 1.800 professores em dois anos\nSegundo dados apresentados ao Parlamento pela ministra da Educação, Valérie Glatigny (MR), o ensino secundário da Federação Valónia-Bruxelas, responsável pelas escolas francófonas, perdeu quase 1.800 professores em dois anos. A ministra explica-se e a oposição critica duramente.\nFonte: DH\n\n3. Rede elétrica flamenga está no limite em 12 zonas\nA Fluvius disse no Parlamento flamengo que há 12 zonas da Flandres onde a rede elétrica está no limite: as subestações da Elia, gestora da rede de alta tensão, ultrapassam os valores máximos de operação. Em alguns locais, o consumo das empresas terá de ser limitado nos picos, mas as famílias não correm risco.\nFonte: VRT NWS\n\n4. Cuidadores informais podem ser penalizados por terem trabalhado \"demais\"\nEm certos casos, cuidadores informais desempregados (pessoas que cuidam de um familiar ou de alguém próximo) que trabalharam \"demais\" no passado não vão beneficiar do prolongamento do regime transitório criado pela coligação federal \"Arizona\". Uma situação descrita como profundamente paradoxal.\nFonte: La Libre\n\n5. Braine-l'Alleud inaugura nova estação, mas continua à espera do RER\nA nova estação de Braine-Alliance, em Braine-l'Alleud, entra em funcionamento no dia 13 de dezembro. As obras do RER, a rede ferroviária expressa em torno de Bruxelas, estão quase concluídas no trecho até Ottignies, mas na linha Bruxelas-Nivelles ainda se aponta para 2034.\nFonte: La Libre\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-09T18:33:44.769Z"
+}
