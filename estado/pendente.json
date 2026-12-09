@@ -1,0 +1,61 @@
+{
+  "lote": "2026-12-09-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Mais belgas francófonos renunciam a cuidados de saúde por razões financeiras",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": true,
+      "assunto": "renuncia-cuidados-saude-solidaris",
+      "texto": "Nos últimos 12 meses, 43% dos belgas francófonos dizem ter renunciado a pelo menos um tipo de cuidados de saúde por razões financeiras, contra 32% há dez anos, segundo a mutualidade de saúde Solidaris. A entidade aponta as dificuldades económicas, a menor garantia de preços tabelados e o subfinanciamento da saúde.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/societe/2026/12/09/les-belges-francophones-de-plus-en-plus-nombreux-a-devoir-renoncer-a-des-soins-GNC44O44CRCKVC3HDAGFB2UEVY/",
+      "tituloOriginal": "Les Belges francophones de plus en plus nombreux à devoir renoncer à des soins"
+    },
+    {
+      "titulo": "Fuga da prisão de Haren: sindicato pede comissão parlamentar de inquérito",
+      "categoria": "Justiça",
+      "crime": true,
+      "quente": true,
+      "assunto": "fuga-prisao-haren",
+      "texto": "Depois de a detida Jessica Lancini ter fugido da prisão de Haren no domingo, o sindicalista Robby De Kaey afirma que o estabelecimento foi aberto cedo demais. O sindicato socialista flamengo do setor prisional exige uma comissão parlamentar de inquérito para compreender como a situação se descontrolou.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/judiciaire/2026/12/09/evasion-de-jessica-lancini-un-syndicat-reclame-une-commission-denquete-parlementaire-pour-comprendre-comment-la-situation-a-pu-deraper-IKX5ZK376FD35MXTXYPSJISFFI/",
+      "tituloOriginal": "Evasion de Jessica Lancini : Un syndicat réclame une commission d'enquête parlementaire pour comprendre \"comment la situation a pu déraper\""
+    },
+    {
+      "titulo": "Belgas estão entre os mais pessimistas da UE, mas menos do que os franceses",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": true,
+      "assunto": "eurobarometro-pessimismo-belgas",
+      "texto": "Segundo o mais recente Eurobarometer, quase seis em cada dez europeus não estão otimistas quanto ao futuro do mundo e quase metade não vê com bons olhos o futuro da Europa. Os belgas estão entre os mais pessimistas, sobretudo quanto à evolução do nível de vida, embora menos do que os franceses.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/international/europe/2026/12/09/de-tous-les-peuples-de-lunion-europeenne-les-belges-sont-parmi-les-plus-pessimistes-mais-moins-que-les-francais-ZIMAKCZVEJDBDFOLJEU27TLJMU/",
+      "tituloOriginal": "De tous les peuples de l’Union européenne, les Belges sont parmi les plus pessimistes (mais moins que les Français)"
+    },
+    {
+      "titulo": "Abertura ao domingo: mais de 30 lojas Lidl fechadas e paralisação na Action",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "abertura-lojas-domingo-greve",
+      "texto": "Mais de 30 lojas Lidl estiveram fechadas na terça-feira e os trabalhadores da Action também pararam. No centro do conflito está um acordo sobre a abertura ao domingo, assinado na véspera numa rede de lojas de desconto, que pode servir de exemplo muito além dos supermercados.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/conso/consommation/2026/12/09/apres-colruyt-et-action-tous-les-magasins-finiront-ils-par-ouvrir-le-dimanche-en-belgique-cest-vraiment-une-revolution-economique-et-sociale-MSLYSWU3KFGEVFIU6G4LWRKKEM/",
+      "tituloOriginal": "Après Colruyt et Action, tous les magasins finiront-ils par ouvrir le dimanche en Belgique? “C’est vraiment une révolution économique et sociale”"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-09-manha/00.jpg",
+    "cartoes/2026-12-09-manha/01.jpg",
+    "cartoes/2026-12-09-manha/02.jpg",
+    "cartoes/2026-12-09-manha/03.jpg",
+    "cartoes/2026-12-09-manha/04.jpg"
+  ],
+  "story": "media/2026-12-09-manha-story.jpg",
+  "legenda": "As notícias da manhã na Bélgica · 9 de dezembro\n\n1. Mais belgas francófonos renunciam a cuidados de saúde por razões financeiras\nNos últimos 12 meses, 43% dos belgas francófonos dizem ter renunciado a pelo menos um tipo de cuidados de saúde por razões financeiras, contra 32% há dez anos, segundo a mutualidade de saúde Solidaris. A entidade aponta as dificuldades económicas, a menor garantia de preços tabelados e o subfinanciamento da saúde.\nFonte: La Libre\n\n2. Fuga da prisão de Haren: sindicato pede comissão parlamentar de inquérito\nDepois de a detida Jessica Lancini ter fugido da prisão de Haren no domingo, o sindicalista Robby De Kaey afirma que o estabelecimento foi aberto cedo demais. O sindicato socialista flamengo do setor prisional exige uma comissão parlamentar de inquérito para compreender como a situação se descontrolou.\nFonte: La Libre\n\n3. Belgas estão entre os mais pessimistas da UE, mas menos do que os franceses\nSegundo o mais recente Eurobarometer, quase seis em cada dez europeus não estão otimistas quanto ao futuro do mundo e quase metade não vê com bons olhos o futuro da Europa. Os belgas estão entre os mais pessimistas, sobretudo quanto à evolução do nível de vida, embora menos do que os franceses.\nFonte: La Libre\n\n4. Abertura ao domingo: mais de 30 lojas Lidl fechadas e paralisação na Action\nMais de 30 lojas Lidl estiveram fechadas na terça-feira e os trabalhadores da Action também pararam. No centro do conflito está um acordo sobre a abertura ao domingo, assinado na véspera numa rede de lojas de desconto, que pode servir de exemplo muito além dos supermercados.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-09T08:00:22.257Z"
+}
