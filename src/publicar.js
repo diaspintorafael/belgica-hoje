@@ -74,6 +74,23 @@ export async function publicarReel({ videoUrl, legenda }) {
   return post;
 }
 
+// Carrossel de fotos (2 a 10 imagens JPEG): um contentor por imagem e depois o do carrossel.
+export async function publicarCarrossel({ imagens, legenda }) {
+  const id = conta();
+  if (imagens.length < 2 || imagens.length > 10) throw new Error(`Um carrossel leva entre 2 e 10 imagens (vieram ${imagens.length}).`);
+  for (const u of imagens) await esperarImagem(u);
+  const filhos = [];
+  for (const u of imagens) {
+    const { id: c } = await chamar(`${id}/media`, { image_url: u, is_carousel_item: "true" });
+    filhos.push(c);
+  }
+  for (const c of filhos) await esperarContentor(c, 2);
+  const { id: creation_id } = await chamar(`${id}/media`, { media_type: "CAROUSEL", children: filhos.join(","), caption: legenda });
+  await esperarContentor(creation_id, 3);
+  const { id: post } = await chamar(`${id}/media_publish`, { creation_id });
+  return post;
+}
+
 export async function publicarStory({ imagemUrl }) {
   const id = conta();
   await esperarImagem(imagemUrl);

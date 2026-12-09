@@ -1,14 +1,18 @@
-// node src/correr.js preparar  -> escolhe, reescreve e gera o cartão (fica em estado/pendente.json)
-// node src/correr.js publicar  -> publica o pendente no Instagram e regista-o
+// node src/correr.js preparar  -> escolhe e escreve as notícias do carrossel e gera as imagens (estado/pendente.json)
+// node src/correr.js publicar  -> publica o carrossel e a story no Instagram e regista as notícias
+// Três carrosséis por dia (ver src/horario.js): capa + uma imagem por notícia, sem som.
 import { readFileSync, writeFileSync, existsSync, rmSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { lerTudo } from "./ler.js";
 import { gerarCartao } from "./cartao.js";
+import { slotAtual, feito, belgica } from "./horario.js";
 
 const PUBLICADAS = "estado/publicadas.json";
 const PENDENTE = "estado/pendente.json";
 const ler = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : d);
 const gravar = (f, v) => writeFileSync(f, JSON.stringify(v, null, 2) + "\n");
+const LIMITE_LEGENDA = 2200;
+const HASHTAGS = "#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior";
 
 const modo = process.argv[2];
 
@@ -17,91 +21,98 @@ if (process.env.PAUSA === "1" || existsSync("PAUSA")) {
   process.exit(0);
 }
 
+const dataLonga = () => new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", timeZone: "Europe/Brussels" }).format(new Date());
+
+// Legenda: cada notícia com título, um parágrafo e a fonte. Sem "tu" nem "você".
+function legendaDe(capa, noticias) {
+  return [
+    `${capa} · ${dataLonga()}`,
+    ...noticias.map((n, i) => `${i + 1}. ${n.titulo}\n${n.texto}\nFonte: ${n.fonte}`),
+    "Notícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje",
+    HASHTAGS,
+  ].join("\n\n");
+}
+
+// Carrossel desta execução: o da hora atual; numa execução manual fora de horas, um "extra".
+function loteAtual(publicadas) {
+  const s = slotAtual();
+  if (s && !feito(publicadas, s.lote)) return s;
+  const { dia, h, m } = belgica();
+  const base = s ?? { id: "manha", nome: "manhã", capa: "As notícias da manhã na Bélgica" };
+  return { ...base, dia, lote: `${dia}-extra-${String(h).padStart(2, "0")}${String(m).padStart(2, "0")}` };
+}
+
 if (modo === "preparar") {
   const { escolherEEscrever } = await import("./escrever.js");
   const publicadas = ler(PUBLICADAS, []);
   const vistos = new Set(publicadas.map((p) => p.link));
-  const novas = (await lerTudo({ horas: 8 })).filter((n) => !vistos.has(n.link)).slice(0, 80);
+  // Notícias desde o carrossel anterior (entre 6 e 16 horas para trás).
+  const ultima = publicadas.at(-1)?.data ? Date.parse(publicadas.at(-1).data) : 0;
+  const horas = Math.min(16, Math.max(6, Math.ceil((Date.now() - ultima) / 3600_000) + 1));
+  const novas = (await lerTudo({ horas })).filter((n) => !vistos.has(n.link)).slice(0, 100);
   if (!novas.length) { console.log("Sem notícias novas."); process.exit(0); }
 
-  // No máximo 1 em cada 3 publicações sobre crime ou acidentes (exceto assuntos quentes).
-  const semCrime = publicadas.slice(-2).some((p) => p.crime);
-  // Menos de 50 minutos desde a última: só sai um assunto crítico (execuções manuais não contam).
-  const ultima = publicadas.at(-1)?.data;
-  const pressa = process.env.MANUAL !== "true" && !!ultima && Date.now() - Date.parse(ultima) < 50 * 60_000;
-  // Quantas vezes cada assunto já saiu hoje (dia da Bélgica), para o limite de 4 por assunto.
-  const dia = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Brussels" }).format(new Date(d));
-  const assuntosHoje = {};
-  for (const p of publicadas) if (p.assunto && p.data && dia(p.data) === dia(Date.now())) assuntosHoje[p.assunto] = (assuntosHoje[p.assunto] ?? 0) + 1;
-  const escolhida = await escolherEEscrever(novas, publicadas.slice(-40).map((p) => p.titulo), { semCrime, pressa, assuntosHoje });
-  if (!escolhida) { console.log("Nenhuma notícia serviu desta vez."); process.exit(0); }
+  const slot = loteAtual(publicadas);
+  let noticias = await escolherEEscrever(novas, publicadas.slice(-60).map((p) => p.titulo), { periodo: slot.nome });
 
-  const id = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
-  const imagem = `cartoes/${id}.png`;
-  gerarCartao(escolhida, imagem);
+  // No máximo um terço sobre crime ou acidentes (os assuntos quentes não contam para o limite).
+  const maxCrime = Math.max(1, Math.floor(noticias.length / 3));
+  let crimes = 0;
+  noticias = noticias.filter((n) => !n.crime || n.quente || ++crimes <= maxCrime);
+  // A legenda tem de caber no limite do Instagram: tira as menos importantes se for preciso.
+  while (noticias.length > 1 && legendaDe(slot.capa, noticias).length > LIMITE_LEGENDA) noticias.pop();
+  if (noticias.length < 2) { console.log(`Só ${noticias.length} notícia(s) boa(s) para o carrossel; tenta mais tarde.`); process.exit(0); }
 
-  // Reel e story (pasta media/, que vai para o ramo "media" sem histórico).
-  let reel = null, story = null;
-  try {
-    const { gerarReel, escolherMusica } = await import("./reel.js");
-    rmSync("media", { recursive: true, force: true });
-    mkdirSync("media");
-    const grande = `media/${id}-2x.png`;
-    gerarCartao(escolhida, grande, { formato: "vertical", escala: 2 });
-    reel = gerarReel(grande, `media/${id}.mp4`, escolherMusica(id));
-    story = `media/${id}-story.jpg`;
-    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", grande, "-vf", "scale=1080:1920", "-q:v", "2", story]);
-    rmSync(grande);
-  } catch (e) {
-    console.log(`Sem Reel desta vez (${e.message.split(/\r?\n/)[0]}); publica-se a imagem.`);
-    reel = null; story = null;
-  }
-  gravar(PENDENTE, { ...escolhida, id, imagem, reel, story, preparadaEm: new Date().toISOString() });
-  console.log(`Preparada: ${escolhida.titulo} (${escolhida.fonte})`);
+  // Imagens: capa + uma por notícia (1080x1350, JPEG) e a story (capa vertical).
+  const pasta = `cartoes/${slot.lote}`;
+  rmSync(pasta, { recursive: true, force: true });
+  mkdirSync(pasta, { recursive: true });
+  const capa = { titulo: slot.capa, categoria: "Resumo", fonte: "jornais belgas" };
+  const imagens = [capa, ...noticias].map((n, i) => {
+    const nome = `${pasta}/${String(i).padStart(2, "0")}`;
+    gerarCartao(n, `${nome}.png`);
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", `${nome}.png`, "-q:v", "2", `${nome}.jpg`]);
+    rmSync(`${nome}.png`);
+    return `${nome}.jpg`;
+  });
+  rmSync("media", { recursive: true, force: true });
+  mkdirSync("media");
+  const story = `media/${slot.lote}-story.jpg`;
+  gerarCartao(capa, "media/capa.png", { formato: "vertical" });
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-i", "media/capa.png", "-q:v", "2", story]);
+  rmSync("media/capa.png");
+
+  gravar(PENDENTE, { lote: slot.lote, periodo: slot.nome, capa: slot.capa, noticias, imagens, story, legenda: legendaDe(slot.capa, noticias), preparadaEm: new Date().toISOString() });
+  console.log(`Carrossel da ${slot.nome} preparado (${noticias.length} notícias):\n${noticias.map((n) => `- ${n.titulo} (${n.fonte})`).join("\n")}`);
 } else if (modo === "publicar") {
   const p = ler(PENDENTE, null);
   if (!p) { console.log("Nada pendente."); process.exit(0); }
-  const { publicarNoInstagram, publicarReel, publicarStory, renovarToken, quota } = await import("./publicar.js");
-  // Margem de segurança: nunca chegar ao limite da Meta (50 em 24 horas, contando posts e stories).
+  const { publicarCarrossel, publicarStory, renovarToken, quota } = await import("./publicar.js");
+  const base = process.env.IMAGENS_URL?.replace(/\/$/, "");
+  const media = process.env.MEDIA_URL?.replace(/\/$/, "");
+  if (!base) throw new Error("Falta IMAGENS_URL (endereço público da pasta do repositório).");
+  // Margem de segurança: nunca chegar ao limite da Meta (50 em 24 horas).
   const MARGEM = 10;
   const q = await quota();
   if (q) console.log(`Quota da Meta: ${q.usado} de ${q.total} nas últimas 24 horas.`);
   if (q && q.usado + 1 > q.total - MARGEM) { console.log("Perto do limite da Meta: fica para mais tarde."); process.exit(0); }
   const comStory = !q || q.usado + 2 <= q.total - MARGEM;
-  const base = process.env.IMAGENS_URL?.replace(/\/$/, "");
-  const media = process.env.MEDIA_URL?.replace(/\/$/, "");
-  if (!base) throw new Error("Falta IMAGENS_URL (endereço público da pasta do repositório).");
-  // Legenda: notícia, fonte, uma linha com as palavras que as pessoas pesquisam e hashtags.
-  // Sem "tu" nem "você", para soar bem a portugueses e a brasileiros.
-  const semAcentos = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-  const tagCategoria = p.categoria ? ` #${semAcentos(p.categoria)}` : "";
-  const legenda = [
-    p.titulo,
-    p.texto,
-    `Fonte: ${p.fonte}`,
-    "Notícias da Bélgica e de Bruxelas em português, várias vezes por dia: @belgicahoje",
-    `#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior${tagCategoria}`,
-  ].join("\n\n");
-  let post = null, tipo = "imagem";
-  if (p.reel && media) {
-    try {
-      post = await publicarReel({ videoUrl: `${media}/${p.reel.replace(/^media\//, "")}`, legenda });
-      tipo = "reel";
-    } catch (e) {
-      console.log(`O Reel falhou (${e.message}); publica-se a imagem.`);
-    }
-  }
-  if (!post) post = await publicarNoInstagram({ imagemUrl: `${base}/${p.imagem}`, legenda });
+
+  const post = await publicarCarrossel({ imagens: p.imagens.map((f) => `${base}/${f}`), legenda: p.legenda });
   let story = null;
   if (p.story && media && comStory) {
     try { story = await publicarStory({ imagemUrl: `${media}/${p.story.replace(/^media\//, "")}` }); }
     catch (e) { console.log(`A story falhou: ${e.message}`); }
   }
   const publicadas = ler(PUBLICADAS, []);
-  publicadas.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, fonte: p.fonte, link: p.link, crime: Boolean(p.crime), quente: Boolean(p.quente), critico: Boolean(p.critico), assunto: p.assunto || null, tipo, post, story, data: new Date().toISOString() });
-  gravar(PUBLICADAS, publicadas.slice(-500));
+  const data = new Date().toISOString();
+  publicadas.push(...p.noticias.map((n, i) => ({
+    id: `${p.lote}-${i + 1}`, lote: p.lote, titulo: n.titulo, categoria: n.categoria, fonte: n.fonte, link: n.link,
+    crime: n.crime, quente: n.quente, assunto: n.assunto || null, tipo: "carrossel", post, story: i === 0 ? story : null, data,
+  })));
+  gravar(PUBLICADAS, publicadas.slice(-600));
   rmSync(PENDENTE);
-  console.log(`Publicada (${tipo}${story ? " + story" : ""}): ${p.titulo}`);
+  console.log(`Publicado o carrossel da ${p.periodo} (${p.noticias.length} notícias${story ? " + story" : ""}).`);
   await renovarToken();
 } else {
   console.error("Uso: node src/correr.js preparar|publicar");
