@@ -1,5 +1,5 @@
 // node src/correr.js preparar  -> escolhe e escreve as notícias do carrossel e gera as imagens (estado/pendente.json)
-// node src/correr.js publicar  -> publica o carrossel e a story no Instagram e regista as notícias
+// node src/correr.js publicar  -> publica o carrossel e as stories (uma por notícia) no Instagram e regista as notícias
 // Três carrosséis por dia (ver src/horario.js): capa + uma imagem por notícia, sem som.
 import { readFileSync, writeFileSync, existsSync, rmSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -63,7 +63,7 @@ if (modo === "preparar") {
   while (noticias.length > 1 && legendaDe(slot.capa, noticias).length > LIMITE_LEGENDA) noticias.pop();
   if (noticias.length < 2) { console.log(`Só ${noticias.length} notícia(s) boa(s) para o carrossel; tenta mais tarde.`); process.exit(0); }
 
-  // Imagens: capa + uma por notícia (1080x1350, JPEG) e a story (capa vertical).
+  // Imagens: capa + uma por notícia (1080x1350, JPEG) e uma story vertical por notícia.
   const pasta = `cartoes/${slot.lote}`;
   rmSync(pasta, { recursive: true, force: true });
   mkdirSync(pasta, { recursive: true });
@@ -77,12 +77,15 @@ if (modo === "preparar") {
   });
   rmSync("media", { recursive: true, force: true });
   mkdirSync("media");
-  const story = `media/${slot.lote}-story.jpg`;
-  gerarCartao(capa, "media/capa.png", { formato: "vertical" });
-  execFileSync("ffmpeg", ["-v", "error", "-y", "-i", "media/capa.png", "-q:v", "2", story]);
-  rmSync("media/capa.png");
+  const stories = noticias.map((n, i) => {
+    const nome = `media/${slot.lote}-${String(i + 1).padStart(2, "0")}`;
+    gerarCartao(n, `${nome}.png`, { formato: "vertical" });
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", `${nome}.png`, "-q:v", "2", `${nome}.jpg`]);
+    rmSync(`${nome}.png`);
+    return `${nome}.jpg`;
+  });
 
-  gravar(PENDENTE, { lote: slot.lote, periodo: slot.nome, capa: slot.capa, noticias, imagens, story, legenda: legendaDe(slot.capa, noticias), preparadaEm: new Date().toISOString() });
+  gravar(PENDENTE, { lote: slot.lote, periodo: slot.nome, capa: slot.capa, noticias, imagens, stories, legenda: legendaDe(slot.capa, noticias), preparadaEm: new Date().toISOString() });
   console.log(`Carrossel da ${slot.nome} preparado (${noticias.length} notícias):\n${noticias.map((n) => `- ${n.titulo} (${n.fonte})`).join("\n")}`);
 } else if (modo === "publicar") {
   const p = ler(PENDENTE, null);
@@ -96,23 +99,25 @@ if (modo === "preparar") {
   const q = await quota();
   if (q) console.log(`Quota da Meta: ${q.usado} de ${q.total} nas últimas 24 horas.`);
   if (q && q.usado + 1 > q.total - MARGEM) { console.log("Perto do limite da Meta: fica para mais tarde."); process.exit(0); }
-  const comStory = !q || q.usado + 2 <= q.total - MARGEM;
+  // Stories: as que couberem na quota depois do carrossel.
+  const livres = q ? Math.max(0, q.total - MARGEM - q.usado - 1) : 99;
 
   const post = await publicarCarrossel({ imagens: p.imagens.map((f) => `${base}/${f}`), legenda: p.legenda });
-  let story = null;
-  if (p.story && media && comStory) {
-    try { story = await publicarStory({ imagemUrl: `${media}/${p.story.replace(/^media\//, "")}` }); }
-    catch (e) { console.log(`A story falhou: ${e.message}`); }
+  const stories = [];
+  for (const [i, f] of (p.stories ?? []).entries()) {
+    if (!media || i >= livres) break;
+    try { stories[i] = await publicarStory({ imagemUrl: `${media}/${f.replace(/^media\//, "")}` }); }
+    catch (e) { console.log(`A story ${i + 1} falhou: ${e.message}`); }
   }
   const publicadas = ler(PUBLICADAS, []);
   const data = new Date().toISOString();
   publicadas.push(...p.noticias.map((n, i) => ({
     id: `${p.lote}-${i + 1}`, lote: p.lote, titulo: n.titulo, categoria: n.categoria, fonte: n.fonte, link: n.link,
-    crime: n.crime, quente: n.quente, assunto: n.assunto || null, tipo: "carrossel", post, story: i === 0 ? story : null, data,
+    crime: n.crime, quente: n.quente, assunto: n.assunto || null, tipo: "carrossel", post, story: stories[i] ?? null, data,
   })));
   gravar(PUBLICADAS, publicadas.slice(-600));
   rmSync(PENDENTE);
-  console.log(`Publicado o carrossel da ${p.periodo} (${p.noticias.length} notícias${story ? " + story" : ""}).`);
+  console.log(`Publicado o carrossel da ${p.periodo} (${p.noticias.length} notícias${stories.filter(Boolean).length ? ` + ${stories.filter(Boolean).length} stories` : ""}).`);
   await renovarToken();
 } else {
   console.error("Uso: node src/correr.js preparar|publicar");
