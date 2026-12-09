@@ -2,14 +2,17 @@
 
 Página de Instagram automática: notícias da Bélgica em português neutro, para portugueses e brasileiros.
 
-## Como funciona
+## Como funciona (desde 09/12/2026: três carrosséis por dia)
 1. `src/ler.js` lê os feeds dos jornais belgas (`src/fontes.js`).
-2. `src/escrever.js` pede ao Claude Code (`claude -p`, com a subscrição Max, sem chave da API) para escolher a notícia mais útil e reescrevê-la.
-3. `src/cartao.js` gera o cartão 1080x1350 (arquivo e reserva) e o cartão vertical 1080x1920.
-4. `src/reel.js` faz o Reel de 7 segundos (aproximação lenta + música CC0 de `musica/`, ver `musica/LICENCAS.md`).
-5. `src/publicar.js` publica o Reel (também no feed) e a story; se o Reel falhar, publica a imagem.
-6. `.github/workflows/noticias.yml` acorda a cada 20 minutos; `src/hora.js` só deixa publicar se passaram 50 minutos desde a última notícia e se forem 07:00–21:59 na Bélgica (até 15 por dia, hora de verão incluída).
-   O Reel e a story vão para o ramo `media`, que é substituído a cada execução (o repositório não cresce com vídeos).
+2. `src/escrever.js` pede ao Claude Code (`claude -p`, Opus com esforço alto, subscrição Max, sem chave da API) para escolher 4 a 6 notícias belgas e escrevê-las; um segundo pedido revê o texto contra os originais.
+3. `src/correr.js` gera a capa + uma imagem por notícia (1080x1350 JPEG, `src/cartao.js`, em `cartoes/<lote>/`) e a story (capa vertical, ramo `media`), e monta a legenda (título, um parágrafo e fonte de cada notícia).
+4. `src/publicar.js` publica o carrossel de fotos e a story no Instagram (sem som).
+5. `src/carrossel.js` + `src/tiktok.js` enviam o mesmo carrossel (fotos verticais) para os rascunhos do TikTok; as imagens vão para o GitHub Pages (`docs/tiktok/`).
+6. Horário em `src/horario.js`: 08:00, 12:30 e 19:30 na Bélgica (janela de 3 horas). O job "seguinte" do workflow espera pela próxima hora e lança a execução seguinte; `src/hora.js` decide se é altura.
+   `src/reel.js` e `musica/` já não se usam (ficaram para o caso de voltarem os Reels).
+
+## TikTok
+App "Bélgica Hoje" em developers.tiktok.com, modo Sandbox "Rascunhos" (a publicação direta não é aprovada para contas próprias). Variável `TIKTOK_CLIENT_KEY`, segredo `TIKTOK_CLIENT_SECRET`; o refresh token fica cifrado em `estado/tiktok.json` (dura 180 dias e renova-se a cada uso). Para voltar a autorizar: workflow "TikTok" → autorizar, com o código da página `docs/callback.html`. Para desligar o TikTok: variável `TIKTOK` = `desligado`.
 
 ## Pausar
 Criar a variável `PAUSA` = `1` no repositório (Settings → Variables), ou desativar o workflow.
