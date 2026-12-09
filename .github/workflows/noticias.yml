@@ -47,7 +47,7 @@ jobs:
         with:
           node-version: 22
       - run: npm install -g @anthropic-ai/claude-code
-      - name: Instalar o ffmpeg (para os Reels)
+      - name: Instalar o ffmpeg (imagens JPEG)
         run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Escolher e escrever as notícias e gerar as imagens do carrossel
         run: node src/correr.js preparar
@@ -59,7 +59,7 @@ jobs:
           git config user.name "belgica-hoje-bot"
           git config user.email "bot@users.noreply.github.com"
           git add cartoes estado
-          git diff --cached --quiet || (git commit -m "Carrossel preparado" && git push)
+          git diff --cached --quiet || (git commit -m "Carrossel preparado" && git pull -q --rebase && git push)
       - name: Guardar a story (ramo media, só a última)
         run: |
           if ls media/* >/dev/null 2>&1; then
@@ -83,9 +83,9 @@ jobs:
       - name: Registar a publicação
         run: |
           git add estado
-          git diff --cached --quiet || (git commit -m "Carrossel publicado" && git push)
+          git diff --cached --quiet || (git commit -m "Carrossel publicado" && git pull -q --rebase && git push)
       - name: Carrossel do TikTok (o mesmo, em rascunho)
-        if: ${{ vars.TIKTOK != '0' }}
+        if: ${{ vars.TIKTOK != 'desligado' }}
         continue-on-error: true
         run: |
           node src/carrossel.js
