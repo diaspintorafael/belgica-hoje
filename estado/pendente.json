@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-10-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Crise no Governo federal: negociações param às 2h e devem ser retomadas na sexta",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "conclave-orcamental-federal",
+      "texto": "Após cerca de dez horas de negociações no edifício Lambermont, em Bruxelas, o primeiro-ministro Bart De Wever e os presidentes dos partidos da coligação Arizona (N-VA, MR, Les Engagés, CD&V e Vooruit) separaram-se por volta das 2h da madrugada de quinta-feira. Deverão voltar a reunir-se na sexta.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/politique-belge/2026/12/10/crise-gouvernementale-les-presidents-se-sont-quittes-vers-2h-du-matin-reprise-ce-vendredi-5TOZH2ZENVCZ3CZ6NVKMHGAU5Y/",
+      "tituloOriginal": "Crise gouvernementale : les présidents se sont quittés vers 2h du matin, reprise ce vendredi"
+    },
+    {
+      "titulo": "Mais de metade dos dentistas na Bélgica não aceitará novos pacientes em 2027",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": true,
+      "assunto": "dentistas-novos-pacientes-2027",
+      "texto": "Segundo um levantamento feito em setembro e outubro pela associação de defesa do consumidor Testachats, 53% dos dentistas na Bélgica não poderão oferecer consulta a um novo paciente para um exame oral preventivo em 2027.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/10/plus-dun-dentiste-sur-deux-nacceptera-pas-de-nouveau-patient-en-2027-AOVPZ3NQRVDB7GPGBQWJMEIS2Y/",
+      "tituloOriginal": "Plus d'un dentiste sur deux n'acceptera pas de nouveau patient en 2027"
+    },
+    {
+      "titulo": "Sindicatos e agricultores protestam em Bruxelas nesta quinta-feira",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "manifestacoes-bruxelas-10-dezembro",
+      "texto": "O setor sem fins lucrativos (\"non marchand\") manifesta-se nesta quinta-feira em Bruxelas, a pedido da frente comum sindical, para exigir investimentos imediatos. Em paralelo, os agricultores protestam contra os cortes previstos para a agricultura no orçamento europeu. Esperam-se grandes perturbações no trânsito.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/societe/2026/12/10/manifestation-nationale-agriculteurs-et-syndicats-dans-les-rues-de-bruxelles-ce-jeudi-NCCKA6WLRJGSJBUXINFZ5EALQ4/",
+      "tituloOriginal": "Manifestation nationale : agriculteurs et syndicats dans les rues de Bruxelles ce jeudi"
+    },
+    {
+      "titulo": "Verlinden enfrenta novo escândalo: favoritismo nas promoções de diretores de prisões",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "ministra-justica-verlinden",
+      "texto": "A ministra da Justiça, Annelies Verlinden, chorou na comissão de Justiça da Câmara dos Representantes, onde teve de se defender depois de buscas ao seu gabinete nessa manhã. Apesar da pressão crescente, não se demitiu. À noite, surgiu um novo caso: favoritismo nas promoções de diretores de prisões.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/home/hoe-houdbaar-is-de-positie-van-verlinden-na-nieuw-schandaal-onze-politiek-journaliste-analyseert~a8cc201f/",
+      "tituloOriginal": "🎧 Hoe houdbaar is de positie van Verlinden na nieuw schandaal? Onze politiek journaliste analyseert"
+    },
+    {
+      "titulo": "Quinta-feira chuvosa, com possibilidade de neve à noite nas Ardenas",
+      "categoria": "Tempo",
+      "crime": false,
+      "quente": false,
+      "assunto": "tempo-quinta-chuva-neve-ardenas",
+      "texto": "Os belgas acordam nesta quinta-feira com chuva fraca e algum chuvisco. O céu vai manter-se variável e chuvoso ao longo do dia e, à noite, poderão cair alguns flocos de neve nas Ardenas.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/10/meteo-un-ciel-changeant-mouille-et-porteur-de-flocons-en-soiree-sur-lardenne-DMUX5GXCVRFGLDX7OJUCKZWWAQ/",
+      "tituloOriginal": "Météo: un ciel changeant, mouillé et porteur de flocons en soirée sur l'Ardenne"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-10-manha/00.jpg",
+    "cartoes/2026-12-10-manha/01.jpg",
+    "cartoes/2026-12-10-manha/02.jpg",
+    "cartoes/2026-12-10-manha/03.jpg",
+    "cartoes/2026-12-10-manha/04.jpg",
+    "cartoes/2026-12-10-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-10-manha-01.jpg",
+    "media/2026-12-10-manha-02.jpg",
+    "media/2026-12-10-manha-03.jpg",
+    "media/2026-12-10-manha-04.jpg",
+    "media/2026-12-10-manha-05.jpg"
+  ],
+  "legenda": "As notícias da manhã na Bélgica · 10 de dezembro\n\n1. Crise no Governo federal: negociações param às 2h e devem ser retomadas na sexta\nApós cerca de dez horas de negociações no edifício Lambermont, em Bruxelas, o primeiro-ministro Bart De Wever e os presidentes dos partidos da coligação Arizona (N-VA, MR, Les Engagés, CD&V e Vooruit) separaram-se por volta das 2h da madrugada de quinta-feira. Deverão voltar a reunir-se na sexta.\nFonte: La Libre\n\n2. Mais de metade dos dentistas na Bélgica não aceitará novos pacientes em 2027\nSegundo um levantamento feito em setembro e outubro pela associação de defesa do consumidor Testachats, 53% dos dentistas na Bélgica não poderão oferecer consulta a um novo paciente para um exame oral preventivo em 2027.\nFonte: DH\n\n3. Sindicatos e agricultores protestam em Bruxelas nesta quinta-feira\nO setor sem fins lucrativos (\"non marchand\") manifesta-se nesta quinta-feira em Bruxelas, a pedido da frente comum sindical, para exigir investimentos imediatos. Em paralelo, os agricultores protestam contra os cortes previstos para a agricultura no orçamento europeu. Esperam-se grandes perturbações no trânsito.\nFonte: La Libre\n\n4. Verlinden enfrenta novo escândalo: favoritismo nas promoções de diretores de prisões\nA ministra da Justiça, Annelies Verlinden, chorou na comissão de Justiça da Câmara dos Representantes, onde teve de se defender depois de buscas ao seu gabinete nessa manhã. Apesar da pressão crescente, não se demitiu. À noite, surgiu um novo caso: favoritismo nas promoções de diretores de prisões.\nFonte: HLN\n\n5. Quinta-feira chuvosa, com possibilidade de neve à noite nas Ardenas\nOs belgas acordam nesta quinta-feira com chuva fraca e algum chuvisco. O céu vai manter-se variável e chuvoso ao longo do dia e, à noite, poderão cair alguns flocos de neve nas Ardenas.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-10T07:03:27.831Z"
+}
