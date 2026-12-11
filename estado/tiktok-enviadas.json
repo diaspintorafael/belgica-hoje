@@ -59,7 +59,12 @@
     "2026-12-11-meio-dia-2",
     "2026-12-11-meio-dia-3",
     "2026-12-11-meio-dia-4",
-    "2026-12-11-meio-dia-5"
+    "2026-12-11-meio-dia-5",
+    "2026-12-11-noite-1",
+    "2026-12-11-noite-2",
+    "2026-12-11-noite-3",
+    "2026-12-11-noite-4",
+    "2026-12-11-noite-5"
   ],
   "lotes": [
     {
@@ -125,6 +130,13 @@
       "publish_id": "p_inbox_url~v2.7718008561691428886",
       "estado": "SEND_TO_USER_INBOX",
       "data": "2026-12-11T11:35:29.894Z"
+    },
+    {
+      "lote": "2026-12-11-noite",
+      "noticias": 5,
+      "publish_id": "p_inbox_url~v2.7718116800864749590",
+      "estado": "SEND_TO_USER_INBOX",
+      "data": "2026-12-11T18:36:17.503Z"
     }
   ]
 }
