@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-11-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Prisão de Haren: condenado por violação libertado por engano terá fugido do país",
+      "categoria": "Justiça",
+      "crime": true,
+      "quente": true,
+      "assunto": "erro-prisao-haren-libertacao",
+      "texto": "Menos de uma semana após a fuga de Jessica Lancini, a prisão de Haren volta a ser notícia por uma falha grave. Um homem de 37 anos, condenado a seis anos por violação, ficou sem a pulseira de vigilância por erro administrativo e foi libertado contra o parecer da justiça. Terá fugido para o Irão, seu país de origem.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/faits-divers/nouveau-scandale-a-la-prison-de-haren-un-violeur-libere-par-erreur~a113b5bf/",
+      "tituloOriginal": "Nouveau scandale à la prison de Haren: un violeur libéré par erreur"
+    },
+    {
+      "titulo": "Abstenção de Bouchez gera tensão na maioria: CD&V ameaça derrubar o Governo",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "crise-verlinden-governo-federal",
+      "texto": "A maioria federal sofreu um revés na Câmara na quinta-feira à noite. A abstenção do presidente do MR, Georges-Louis Bouchez, contribuiu para a falta de quórum na votação de uma moção de apoio à ministra da Justiça, Annelies Verlinden. As tensões no Governo Arizona voltaram a subir e o CD&V ameaça derrubá-lo.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/labstention-de-bouchez-crispe-la-majorite-le-cdetv-menace-de-faire-tomber-le-gouvernement~a6ca4826/",
+      "tituloOriginal": "L’abstention de Bouchez crispe la majorité: “Le CD&V menace de faire tomber le gouvernement\""
+    },
+    {
+      "titulo": "Imóveis dos particulares belgas valem mais de 2 milhões de milhões de euros",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": true,
+      "assunto": "patrimonio-imobiliario-recorde",
+      "texto": "O valor total dos imóveis dos particulares na Bélgica ultrapassou pela primeira vez a marca dos 2 milhões de milhões de euros em 2025, segundo dados do Instituto das Contas Nacionais divulgados na sexta-feira pelo Banco Nacional da Bélgica (BNB).",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/11/le-patrimoine-immobilier-total-des-particuliers-belges-depasse-les-2000-milliards-deuros-UVBIX7G55ZGSHBD2PEIZVOTRLQ/",
+      "tituloOriginal": "Le patrimoine immobilier total des particuliers belges dépasse les 2.000 milliards d'euros"
+    },
+    {
+      "titulo": "Greve na Lidl: lojas continuam fechadas nesta sexta-feira",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "greve-lidl-domingos",
+      "texto": "Várias lojas da Lidl continuam fechadas nesta sexta-feira por causa da greve. As conversas entre sindicatos e direção não permitiram chegar a acordo sobre as reivindicações dos trabalhadores. Foi marcado um novo prazo para 4 de janeiro.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/entreprises-startup/2026/12/11/greve-chez-lidl-voici-les-magasins-qui-restent-fermes-ce-vendredi-SBMAT3IHV5D2FIAAF7WTVPEXFM/",
+      "tituloOriginal": "Grève chez Lidl : voici les magasins qui restent fermés ce vendredi"
+    },
+    {
+      "titulo": "Charleroi recebe quase um quarto da ajuda extraordinária da Valónia aos CPAS",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "ajuda-valonia-cpas",
+      "texto": "A Valónia vai atribuir 5,27 milhões de euros de ajuda extraordinária aos CPAS, os centros públicos de ação social, das suas nove grandes cidades. Quase um euro em cada quatro vai para Charleroi.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/charleroi/2026/12/10/charleroi-capte-a-elle-seule-un-quart-de-laide-exceptionnelle-de-la-wallonie-aux-cpas-UGKVK523BZA2XOU3PG7WERSYOI/",
+      "tituloOriginal": "Charleroi capte à elle seule un quart de \"l'aide exceptionnelle\" de la Wallonie aux CPAS"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-11-meio-dia/00.jpg",
+    "cartoes/2026-12-11-meio-dia/01.jpg",
+    "cartoes/2026-12-11-meio-dia/02.jpg",
+    "cartoes/2026-12-11-meio-dia/03.jpg",
+    "cartoes/2026-12-11-meio-dia/04.jpg",
+    "cartoes/2026-12-11-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-11-meio-dia-01.jpg",
+    "media/2026-12-11-meio-dia-02.jpg",
+    "media/2026-12-11-meio-dia-03.jpg",
+    "media/2026-12-11-meio-dia-04.jpg",
+    "media/2026-12-11-meio-dia-05.jpg"
+  ],
+  "legenda": "As notícias do meio-dia na Bélgica · 11 de dezembro\n\n1. Prisão de Haren: condenado por violação libertado por engano terá fugido do país\nMenos de uma semana após a fuga de Jessica Lancini, a prisão de Haren volta a ser notícia por uma falha grave. Um homem de 37 anos, condenado a seis anos por violação, ficou sem a pulseira de vigilância por erro administrativo e foi libertado contra o parecer da justiça. Terá fugido para o Irão, seu país de origem.\nFonte: 7sur7\n\n2. Abstenção de Bouchez gera tensão na maioria: CD&V ameaça derrubar o Governo\nA maioria federal sofreu um revés na Câmara na quinta-feira à noite. A abstenção do presidente do MR, Georges-Louis Bouchez, contribuiu para a falta de quórum na votação de uma moção de apoio à ministra da Justiça, Annelies Verlinden. As tensões no Governo Arizona voltaram a subir e o CD&V ameaça derrubá-lo.\nFonte: 7sur7\n\n3. Imóveis dos particulares belgas valem mais de 2 milhões de milhões de euros\nO valor total dos imóveis dos particulares na Bélgica ultrapassou pela primeira vez a marca dos 2 milhões de milhões de euros em 2025, segundo dados do Instituto das Contas Nacionais divulgados na sexta-feira pelo Banco Nacional da Bélgica (BNB).\nFonte: DH\n\n4. Greve na Lidl: lojas continuam fechadas nesta sexta-feira\nVárias lojas da Lidl continuam fechadas nesta sexta-feira por causa da greve. As conversas entre sindicatos e direção não permitiram chegar a acordo sobre as reivindicações dos trabalhadores. Foi marcado um novo prazo para 4 de janeiro.\nFonte: La Libre\n\n5. Charleroi recebe quase um quarto da ajuda extraordinária da Valónia aos CPAS\nA Valónia vai atribuir 5,27 milhões de euros de ajuda extraordinária aos CPAS, os centros públicos de ação social, das suas nove grandes cidades. Quase um euro em cada quatro vai para Charleroi.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-11T11:33:14.557Z"
+}
