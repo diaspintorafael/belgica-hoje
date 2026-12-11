@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-11-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Negociações do orçamento retomadas sob forte tensão após crise em torno de Verlinden",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "crise-governo-conclave-orcamental",
+      "texto": "Os presidentes dos partidos retomaram nesta sexta-feira as negociações do orçamento no gabinete do primeiro-ministro, Bart De Wever. Depois de uma noite de crise na maioria por causa do caso Annelies Verlinden, a tensão continuava bem visível.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/11/je-ne-change-pas-davis-un-jour-sur-deux-lombre-dannelies-verlinden-pese-sur-un-conclave-sous-tres-haute-tension-BGBVKACCQVHVZEX524SXVFZAUU/",
+      "tituloOriginal": "”Je ne change pas d’avis un jour sur deux” : L’ombre d’Annelies Verlinden pèse sur un conclave sous très haute tension"
+    },
+    {
+      "titulo": "Sindicatos e patrões retomam na segunda-feira negociação sobre indexação, sob tensão",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "reforma-indexacao-salarios",
+      "texto": "O Grupo dos Dez, órgão de cúpula que reúne sindicatos e patrões, faz na segunda-feira à tarde uma nova tentativa de chegar a acordo sobre a reforma da indexação dos salários e da lei que fixa a margem de aumento salarial. Antes da reunião, o sindicato FGTB/ABVV criticou a federação patronal FEB/VBO.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/economie/vakbonden-en-werkgevers-praten-maandag-opnieuw-over-index-en-loonnormwet-maar-spanningen-lopen-op~a97d6d819/",
+      "tituloOriginal": "Vakbonden en werkgevers praten maandag opnieuw over index en loonnormwet, maar spanningen lopen op"
+    },
+    {
+      "titulo": "Corpo em decomposição encontrado no antigo bar Stamp, em Waterloo",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "corpo-encontrado-waterloo-stamp",
+      "texto": "Um corpo humano em estado de decomposição foi descoberto em Waterloo, na província do Brabante Valão. Foi encontrado no terreno do Stamp, um antigo bar da cidade que está abandonado há vários anos.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/brabant/waterloo-braine/2026/12/11/un-corps-en-etat-de-decomposition-decouvert-sur-un-site-communal-a-waterloo-6B65EFTC2BBI5OYOLIPYPI2P5M/",
+      "tituloOriginal": "Un corps en état de décomposition découvert dans le bar Stamp à Waterloo : voilà ce qu'on sait"
+    },
+    {
+      "titulo": "Pacto para o ensino na Flandres prevê turmas menores no pré-escolar",
+      "categoria": "Educação",
+      "crime": false,
+      "quente": false,
+      "assunto": "pacto-ensino-flandres",
+      "texto": "Após quase um ano de negociações, a ministra flamenga do Ensino, Zuhal Demir (N-VA), os sindicatos e as redes de ensino fecharam o Pacto para o Ensino. Prevê turmas menores no pré-escolar, até mais duas horas na escola para os professores do secundário e novas regras para a nomeação definitiva.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/kleinere-kleuterklasjes-en-leerkrachten-secundair-tot-2-uur-langer-op-school-dit-betekent-het-langverwachte-onderwijspact~a0f65042/",
+      "tituloOriginal": "Kleinere kleuterklasjes en leerkrachten secundair tot 2 uur langer op school: dit betekent het langverwachte Onderwijspact"
+    },
+    {
+      "titulo": "Flandres terá autoteste do câncer do colo do útero para mulheres nunca testadas",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": false,
+      "assunto": "autoteste-colo-utero-flandres",
+      "texto": "A partir do próximo verão, as mulheres que nunca fizeram o teste do câncer do colo do útero vão poder fazê-lo elas próprias, anunciou a ministra flamenga do Bem-Estar, Caroline Gennez (Vooruit). Numa primeira fase, o autoteste estará disponível para 75.000 mulheres.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/11/zelftest-baarmoederhalskanker-vanaf-zomer-2027.rss.xml",
+      "tituloOriginal": "Vanaf volgende zomer een zelftest voor baarmoederhalskanker: in eerste fase voor 75.000 vrouwen"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-11-noite/00.jpg",
+    "cartoes/2026-12-11-noite/01.jpg",
+    "cartoes/2026-12-11-noite/02.jpg",
+    "cartoes/2026-12-11-noite/03.jpg",
+    "cartoes/2026-12-11-noite/04.jpg",
+    "cartoes/2026-12-11-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-11-noite-01.jpg",
+    "media/2026-12-11-noite-02.jpg",
+    "media/2026-12-11-noite-03.jpg",
+    "media/2026-12-11-noite-04.jpg",
+    "media/2026-12-11-noite-05.jpg"
+  ],
+  "legenda": "As notícias da noite na Bélgica · 11 de dezembro\n\n1. Negociações do orçamento retomadas sob forte tensão após crise em torno de Verlinden\nOs presidentes dos partidos retomaram nesta sexta-feira as negociações do orçamento no gabinete do primeiro-ministro, Bart De Wever. Depois de uma noite de crise na maioria por causa do caso Annelies Verlinden, a tensão continuava bem visível.\nFonte: DH\n\n2. Sindicatos e patrões retomam na segunda-feira negociação sobre indexação, sob tensão\nO Grupo dos Dez, órgão de cúpula que reúne sindicatos e patrões, faz na segunda-feira à tarde uma nova tentativa de chegar a acordo sobre a reforma da indexação dos salários e da lei que fixa a margem de aumento salarial. Antes da reunião, o sindicato FGTB/ABVV criticou a federação patronal FEB/VBO.\nFonte: HLN\n\n3. Corpo em decomposição encontrado no antigo bar Stamp, em Waterloo\nUm corpo humano em estado de decomposição foi descoberto em Waterloo, na província do Brabante Valão. Foi encontrado no terreno do Stamp, um antigo bar da cidade que está abandonado há vários anos.\nFonte: DH\n\n4. Pacto para o ensino na Flandres prevê turmas menores no pré-escolar\nApós quase um ano de negociações, a ministra flamenga do Ensino, Zuhal Demir (N-VA), os sindicatos e as redes de ensino fecharam o Pacto para o Ensino. Prevê turmas menores no pré-escolar, até mais duas horas na escola para os professores do secundário e novas regras para a nomeação definitiva.\nFonte: HLN\n\n5. Flandres terá autoteste do câncer do colo do útero para mulheres nunca testadas\nA partir do próximo verão, as mulheres que nunca fizeram o teste do câncer do colo do útero vão poder fazê-lo elas próprias, anunciou a ministra flamenga do Bem-Estar, Caroline Gennez (Vooruit). Numa primeira fase, o autoteste estará disponível para 75.000 mulheres.\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-11T18:33:35.147Z"
+}
