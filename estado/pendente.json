@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-11-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Inquérito de corrupção na Justiça: falta de quórum trava votação na Câmara",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "caso-verlinden-justica",
+      "texto": "Na quinta-feira, a Câmara dos Representantes não conseguiu votar, por falta de quórum, a moção da maioria sobre o inquérito por corrupção no Serviço Público Federal (SPF) da Justiça, equivalente ao ministério. O presidente da Câmara, Peter De Roover, encerrou a sessão plenária por volta das 23h15.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/10/enquete-pour-corruption-au-spf-justice-cest-a-annelies-verlinden-elle-meme-devaluer-si-elle-peut-exercer-sa-fonction-affirme-de-wever-EXJLF7BQMJC6BB5IRKV2VWFJ5M/",
+      "tituloOriginal": "Enquête pour corruption au SPF Justice: faute de quorum, la Chambre ne peut voter la motion de la majorité"
+    },
+    {
+      "titulo": "Bruxelas: menos crimes em 2025, mas mais infrações de trânsito",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "criminalidade-bruxelas-2025",
+      "texto": "O número de infrações penais na Região de Bruxelas-Capital caiu 11% entre 2024 e 2025, para 152.042 casos. Em sentido contrário, as infrações às regras de trânsito aumentaram no mesmo período.",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/bruxelles-les-infractions-judiciaires-en-baisse-les-infractions-routieres-en-hausse-11828584",
+      "tituloOriginal": "Bruxelles : les infractions judiciaires en baisse, les infractions routières en hausse"
+    },
+    {
+      "titulo": "Governo flamengo rompe negociações com a 3M sobre limpeza de PFAS em Zwijndrecht",
+      "categoria": "Política",
+      "crime": false,
+      "quente": false,
+      "assunto": "pfas-3m-zwijndrecht",
+      "texto": "O ministro flamengo do Ambiente, Jo Brouns (CD&V), pôs fim às negociações com a 3M e ameaça recorrer à Justiça para obrigar a empresa a limpar a poluição por PFAS em Zwijndrecht. \"Estamos cansados da lentidão da empresa\", afirmou. \"A 3M tem de pagar e vai pagar a conta.\"",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/overleg-sanering-pfas-tussen-3m-en-minister-brouns-springt-af-we-zijn-het-beu-dat-het-bedrijf-met-de-voeten-sleept~af3b410a/",
+      "tituloOriginal": "Overleg sanering PFAS tussen 3M en minister Brouns springt af: “We zijn het beu dat het bedrijf met de voeten sleept”"
+    },
+    {
+      "titulo": "Fim de semana de inverno: sábado mais claro e mau tempo de volta no domingo",
+      "categoria": "Tempo",
+      "crime": false,
+      "quente": false,
+      "assunto": "tempo-fim-de-semana-frio",
+      "texto": "Espera-se tempo de inverno em várias regiões da Bélgica neste fim de semana, e as temperaturas vão continuar baixas nos próximos dias. No sábado deverá haver uma trégua, com céu mais claro, antes de o mau tempo voltar no domingo.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/societe/2026/12/11/un-temps-hivernal-attendu-dans-plusieurs-regions-du-pays-ce-week-end-2ZQZHDDYL5ADBA64UJIY4UE4E4/",
+      "tituloOriginal": "Un temps hivernal attendu dans plusieurs régions du pays ce week-end"
+    },
+    {
+      "titulo": "Faltas ao trabalho por doença caem para o nível mais baixo desde 2022",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "faltas-doenca-trabalho",
+      "texto": "As faltas por doença nas empresas belgas caíram para o nível mais baixo desde 2022, segundo uma análise da empresa de recursos humanos Acerta que abrangeu 550.000 trabalhadores. Continuam elevadas no setor social sem fins lucrativos e nas grandes empresas, e há diferenças acentuadas entre homens e mulheres.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/10/ziekteverzuim-op-belgische-werkvloer.rss.xml",
+      "tituloOriginal": "Werknemers minder vaak afwezig door ziekte, opvallend verschil tussen mannen en vrouwen"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-11-manha/00.jpg",
+    "cartoes/2026-12-11-manha/01.jpg",
+    "cartoes/2026-12-11-manha/02.jpg",
+    "cartoes/2026-12-11-manha/03.jpg",
+    "cartoes/2026-12-11-manha/04.jpg",
+    "cartoes/2026-12-11-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-11-manha-01.jpg",
+    "media/2026-12-11-manha-02.jpg",
+    "media/2026-12-11-manha-03.jpg",
+    "media/2026-12-11-manha-04.jpg",
+    "media/2026-12-11-manha-05.jpg"
+  ],
+  "legenda": "As notícias da manhã na Bélgica · 11 de dezembro\n\n1. Inquérito de corrupção na Justiça: falta de quórum trava votação na Câmara\nNa quinta-feira, a Câmara dos Representantes não conseguiu votar, por falta de quórum, a moção da maioria sobre o inquérito por corrupção no Serviço Público Federal (SPF) da Justiça, equivalente ao ministério. O presidente da Câmara, Peter De Roover, encerrou a sessão plenária por volta das 23h15.\nFonte: DH\n\n2. Bruxelas: menos crimes em 2025, mas mais infrações de trânsito\nO número de infrações penais na Região de Bruxelas-Capital caiu 11% entre 2024 e 2025, para 152.042 casos. Em sentido contrário, as infrações às regras de trânsito aumentaram no mesmo período.\nFonte: RTBF\n\n3. Governo flamengo rompe negociações com a 3M sobre limpeza de PFAS em Zwijndrecht\nO ministro flamengo do Ambiente, Jo Brouns (CD&V), pôs fim às negociações com a 3M e ameaça recorrer à Justiça para obrigar a empresa a limpar a poluição por PFAS em Zwijndrecht. \"Estamos cansados da lentidão da empresa\", afirmou. \"A 3M tem de pagar e vai pagar a conta.\"\nFonte: HLN\n\n4. Fim de semana de inverno: sábado mais claro e mau tempo de volta no domingo\nEspera-se tempo de inverno em várias regiões da Bélgica neste fim de semana, e as temperaturas vão continuar baixas nos próximos dias. No sábado deverá haver uma trégua, com céu mais claro, antes de o mau tempo voltar no domingo.\nFonte: La Libre\n\n5. Faltas ao trabalho por doença caem para o nível mais baixo desde 2022\nAs faltas por doença nas empresas belgas caíram para o nível mais baixo desde 2022, segundo uma análise da empresa de recursos humanos Acerta que abrangeu 550.000 trabalhadores. Continuam elevadas no setor social sem fins lucrativos e nas grandes empresas, e há diferenças acentuadas entre homens e mulheres.\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-11T07:03:36.875Z"
+}
