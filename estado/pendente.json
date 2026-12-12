@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-12-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Crise no Governo: quarto dia de negociações do orçamento termina sem acordo",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "crise-governo-orcamento",
+      "texto": "O primeiro-ministro Bart De Wever e os presidentes dos partidos da maioria terminaram na noite de sexta-feira para sábado o quarto dia de negociações sobre o orçamento federal, sem chegar a um acordo.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/crise-gouvernementale-la-quatrieme-journee-de-conclave-sest-achevee-sans-accord-4GJP62P2AJENZKM3V5M3QWHQEE/",
+      "tituloOriginal": "Crise gouvernementale : la quatrième journée de conclave s'est achevée sans accord"
+    },
+    {
+      "titulo": "Reservas de gás na Bélgica estão abaixo de 60% da capacidade",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "reservas-gas-belgica",
+      "texto": "As reservas de gás da Bélgica estão abaixo de 60% da capacidade total, um valor bem inferior à média dos últimos 15 anos. Este nível anormalmente baixo coincide com a tensão ainda elevada nos mercados do gás.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/conjoncture/2026/12/12/un-chiffre-alarmant-les-stocks-de-gaz-en-belgique-a-un-niveau-exceptionnellement-bas-HCHSRJRFPJCSLNQJEA6STNK6CQ/",
+      "tituloOriginal": "Un chiffre alarmant : les stocks de gaz en Belgique à un niveau exceptionnellement bas"
+    },
+    {
+      "titulo": "Ministra quer que operadoras ajudem a combater fraudes por telefone e SMS",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "plano-matz-fraudes-telefone",
+      "texto": "A ministra da Digitalização, Vanessa Matz, quer envolver as operadoras de telecomunicações no combate a chamadas falsas em nome do Card Stop, SMS fraudulentos e assédio no WhatsApp. Quer que a lei seja votada no início de 2027. Uma medida para os bancos identificarem fraudes durante a chamada vai demorar mais.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/12/faux-appels-de-card-stop-sms-frauduleux-harcelement-sur-whatsapp-le-plan-de-vanessa-matz-pour-mettre-les-operateurs-telecoms-a-contribution-LY6LBAGXT5ET3HMVKKSSZ77IN4/",
+      "tituloOriginal": "Faux appels de Card Stop, SMS frauduleux, harcèlement sur WhatsApp… Le plan de Vanessa Matz pour mettre les opérateurs télécoms à contribution"
+    },
+    {
+      "titulo": "Empregadores pedem ao Governo que feche o acordo nuclear com a Engie",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "nuclear-engie-carta-patroes",
+      "texto": "As organizações patronais VBO, Voka e BECI pedem, numa carta aberta, que o Governo federal feche um \"acordo equilibrado\" com a Engie, operadora das centrais, para nacionalizar os sete reatores de Doel e Tihange. A carta é também assinada por empresários, professores universitários e outras organizações.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/12/werkgevers-sporen-regering-aan-tot-akkoord-met-engie-over-overna.rss.xml",
+      "tituloOriginal": "Werkgevers vragen regering in open brief om nucleaire deal met Engie af te ronden: \"Kernenergie opnieuw verankeren\"​‌"
+    },
+    {
+      "titulo": "Estádio Rei Balduíno vai fechar durante dois anos para obras de 40 milhões de euros",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "estadio-rei-balduino-obras",
+      "texto": "Depois de anos de incerteza, a renovação do Estádio Rei Balduíno, o estádio nacional, vai avançar com um orçamento de 40 milhões de euros e obriga a fechá-lo durante dois anos. O objetivo é mantê-lo em funcionamento nos próximos 20 anos. A alternativa, dizem os responsáveis, seria encerrá-lo.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/sports/2026/12/12/un-budget-de-40-millions-deuros-fermeture-durant-2-ans-pour-les-travaux-voici-le-plan-pour-sauver-le-stade-roi-baudouin-cest-ca-ou-on-le-ferme-ZLVBTGRBPJDTDIJ6QQEQW4UWTY/",
+      "tituloOriginal": "Un budget de 40 millions d’euros, fermeture durant 2 ans pour les travaux : voici le plan pour sauver le stade roi Baudouin, “c’est ça ou on le ferme”"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-12-manha/00.jpg",
+    "cartoes/2026-12-12-manha/01.jpg",
+    "cartoes/2026-12-12-manha/02.jpg",
+    "cartoes/2026-12-12-manha/03.jpg",
+    "cartoes/2026-12-12-manha/04.jpg",
+    "cartoes/2026-12-12-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-12-manha-01.jpg",
+    "media/2026-12-12-manha-02.jpg",
+    "media/2026-12-12-manha-03.jpg",
+    "media/2026-12-12-manha-04.jpg",
+    "media/2026-12-12-manha-05.jpg"
+  ],
+  "legenda": "As notícias da manhã na Bélgica · 12 de dezembro\n\n1. Crise no Governo: quarto dia de negociações do orçamento termina sem acordo\nO primeiro-ministro Bart De Wever e os presidentes dos partidos da maioria terminaram na noite de sexta-feira para sábado o quarto dia de negociações sobre o orçamento federal, sem chegar a um acordo.\nFonte: La Libre\n\n2. Reservas de gás na Bélgica estão abaixo de 60% da capacidade\nAs reservas de gás da Bélgica estão abaixo de 60% da capacidade total, um valor bem inferior à média dos últimos 15 anos. Este nível anormalmente baixo coincide com a tensão ainda elevada nos mercados do gás.\nFonte: La Libre\n\n3. Ministra quer que operadoras ajudem a combater fraudes por telefone e SMS\nA ministra da Digitalização, Vanessa Matz, quer envolver as operadoras de telecomunicações no combate a chamadas falsas em nome do Card Stop, SMS fraudulentos e assédio no WhatsApp. Quer que a lei seja votada no início de 2027. Uma medida para os bancos identificarem fraudes durante a chamada vai demorar mais.\nFonte: DH\n\n4. Empregadores pedem ao Governo que feche o acordo nuclear com a Engie\nAs organizações patronais VBO, Voka e BECI pedem, numa carta aberta, que o Governo federal feche um \"acordo equilibrado\" com a Engie, operadora das centrais, para nacionalizar os sete reatores de Doel e Tihange. A carta é também assinada por empresários, professores universitários e outras organizações.\nFonte: VRT NWS\n\n5. Estádio Rei Balduíno vai fechar durante dois anos para obras de 40 milhões de euros\nDepois de anos de incerteza, a renovação do Estádio Rei Balduíno, o estádio nacional, vai avançar com um orçamento de 40 milhões de euros e obriga a fechá-lo durante dois anos. O objetivo é mantê-lo em funcionamento nos próximos 20 anos. A alternativa, dizem os responsáveis, seria encerrá-lo.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-12T07:03:28.608Z"
+}
