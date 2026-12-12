@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-12-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Rei aceita a demissão de Bart De Wever, que se explica num longo vídeo",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "queda-governo-de-wever",
+      "texto": "Desta vez, o Governo federal caiu mesmo. Depois de ter sido recebido durante quase duas horas no Palácio Real, Bart De Wever viu o rei aceitar a sua demissão. Num longo vídeo, De Wever deu explicações sobre o que aconteceu.",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/direct-le-roi-a-accepte-la-demission-de-bart-de-wever-celui-ci-s-explique-dans-une-longue-video-11829166",
+      "tituloOriginal": "Direct – le Roi a accepté la démission de Bart De Wever, celui-ci s’explique dans une longue vidéo"
+    },
+    {
+      "titulo": "Queda do Governo: já circula a data de 14 de março para novas eleições",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "eleicoes-antecipadas-cenarios",
+      "texto": "O rei Filipe aceitou a demissão do Governo do primeiro-ministro Bart De Wever (N-VA). O politólogo Dave Sinardet, da universidade VUB, tenta explicar o que aconteceu durante a noite para De Wever desistir e o que pode vir a seguir. Para um eventual regresso às urnas, já circula a data de 14 de março.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/et-maintenant-retour-aux-urnes-la-date-du-14-mars-circule-deja~af581111/",
+      "tituloOriginal": "Et maintenant, retour aux urnes? “La date du 14 mars circule déjà”"
+    },
+    {
+      "titulo": "Conner Rousseau justifica o \"não\" ao compromisso sobre o orçamento",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "rousseau-justifica-recusa",
+      "texto": "Após a demissão do Governo federal, Conner Rousseau justificou ter recusado o compromisso sobre o orçamento, criticando os cortes na saúde e o que considera ataques à indexação automática dos salários e apoios sociais. \"Assumir responsabilidades também significa, por vezes, ousar dizer não\", afirmou.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/12/prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-conner-rousseau-revient-sur-la-chute-du-gouvernement-arizona-4ZXG6LAOFFAGHFOJWBDULECX3E/",
+      "tituloOriginal": "\"Prendre ses responsabilités signifie parfois aussi oser dire non\": Conner Rousseau revient sur la chute du gouvernement Arizona"
+    },
+    {
+      "titulo": "Crise política trava acordo com a Engie sobre o prolongamento do nuclear",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "acordo-nuclear-engie",
+      "texto": "A crise no Governo federal impede, para já, um acordo com a Engie sobre o prolongamento da produção nuclear. O dia 12 de dezembro era a data prevista para fechar um acordo de princípio, os chamados \"Heads of Terms\". As partes vão agora analisar como prosseguir as negociações.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/conjoncture/2026/12/12/prolongation-du-nucleaire-le-gouvernement-et-engie-conviennent-dune-nouvelle-date-butoir-2ZYJMVWJBZFFDDQ6I6PBGULEX4/",
+      "tituloOriginal": "Prolongation du nucléaire : la crise gouvernementale empêche un accord avec Engie, \"les parties examineront comment poursuivre les discussions\""
+    },
+    {
+      "titulo": "Chefe do Governo valão pede reunião urgente do Comité de Concertação",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "comite-concertacao-urgente",
+      "texto": "Adrien Dolimont, chefe do Governo valão, pediu uma reunião urgente do Comité de Concertação, o órgão que junta o Governo federal e os governos das regiões e comunidades, para discutir a situação política federal e o orçamento. Disse ter tomado a iniciativa de falar com os ministros-presidentes.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/adrien-dolimont-demande-la-reunion-en-urgence-du-comite-de-concertation-jai-pris-linitiative-de-contacter-les-ministres-presidents-67WWYT2VCBBJBJP6LR6UPZ2KRY/",
+      "tituloOriginal": "Adrien Dolimont demande la réunion en urgence du comité de concertation : \"J'ai pris l'initiative de contacter les ministres-présidents\""
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-12-noite/00.jpg",
+    "cartoes/2026-12-12-noite/01.jpg",
+    "cartoes/2026-12-12-noite/02.jpg",
+    "cartoes/2026-12-12-noite/03.jpg",
+    "cartoes/2026-12-12-noite/04.jpg",
+    "cartoes/2026-12-12-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-12-noite-01.jpg",
+    "media/2026-12-12-noite-02.jpg",
+    "media/2026-12-12-noite-03.jpg",
+    "media/2026-12-12-noite-04.jpg",
+    "media/2026-12-12-noite-05.jpg"
+  ],
+  "legenda": "As notícias da noite na Bélgica · 12 de dezembro\n\n1. Rei aceita a demissão de Bart De Wever, que se explica num longo vídeo\nDesta vez, o Governo federal caiu mesmo. Depois de ter sido recebido durante quase duas horas no Palácio Real, Bart De Wever viu o rei aceitar a sua demissão. Num longo vídeo, De Wever deu explicações sobre o que aconteceu.\nFonte: RTBF\n\n2. Queda do Governo: já circula a data de 14 de março para novas eleições\nO rei Filipe aceitou a demissão do Governo do primeiro-ministro Bart De Wever (N-VA). O politólogo Dave Sinardet, da universidade VUB, tenta explicar o que aconteceu durante a noite para De Wever desistir e o que pode vir a seguir. Para um eventual regresso às urnas, já circula a data de 14 de março.\nFonte: 7sur7\n\n3. Conner Rousseau justifica o \"não\" ao compromisso sobre o orçamento\nApós a demissão do Governo federal, Conner Rousseau justificou ter recusado o compromisso sobre o orçamento, criticando os cortes na saúde e o que considera ataques à indexação automática dos salários e apoios sociais. \"Assumir responsabilidades também significa, por vezes, ousar dizer não\", afirmou.\nFonte: DH\n\n4. Crise política trava acordo com a Engie sobre o prolongamento do nuclear\nA crise no Governo federal impede, para já, um acordo com a Engie sobre o prolongamento da produção nuclear. O dia 12 de dezembro era a data prevista para fechar um acordo de princípio, os chamados \"Heads of Terms\". As partes vão agora analisar como prosseguir as negociações.\nFonte: La Libre\n\n5. Chefe do Governo valão pede reunião urgente do Comité de Concertação\nAdrien Dolimont, chefe do Governo valão, pediu uma reunião urgente do Comité de Concertação, o órgão que junta o Governo federal e os governos das regiões e comunidades, para discutir a situação política federal e o orçamento. Disse ter tomado a iniciativa de falar com os ministros-presidentes.\nFonte: La Libre\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-12T18:33:26.584Z"
+}
