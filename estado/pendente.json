@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-13-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Governo De Wever cai e N-VA diz que não apoia a dissolução do Parlamento",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "queda-governo-de-wever",
+      "texto": "O Governo federal do primeiro-ministro Bart De Wever caiu. O líder da bancada parlamentar da N-VA, Axel Ronse, afirmou que o partido não apoia a dissolução do Parlamento. Segundo ele, se houver vontade política, seria \"incrivelmente estúpido\" não aproveitar essa oportunidade.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/nieuws/n-va-steunt-ontbinding-parlement-niet-zegt-fractievoorzitter-axel-ronse-als-er-politieke-wil-is-zou-het-ongelooflijk-dom-zijn-om-die-kans-niet-te-grijpen~af465b8b/",
+      "tituloOriginal": "N-VA steunt ontbinding parlement niet, zegt fractievoorzitter Axel Ronse: “Als er politieke wil is, zou het ongelooflijk dom zijn om die kans niet te grijpen”"
+    },
+    {
+      "titulo": "Novo horário ferroviário da SNCB entra em vigor neste domingo",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "novo-horario-sncb",
+      "texto": "O novo horário dos serviços ferroviários belgas entra em vigor neste domingo. Entre as novidades, a SNCB, a empresa ferroviária da Bélgica, oferece ligações adicionais de manhã cedo e tarde da noite.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/mobilite/2026/12/13/trains-tardifs-et-matinaux-la-sncb-met-en-place-de-nouveaux-horaires-ferroviaires-IIF4NXO7LFEIPEZPTQ4AF3L7PU/",
+      "tituloOriginal": "Trains tardifs et matinaux : la SNCB met en place de nouveaux horaires ferroviaires"
+    },
+    {
+      "titulo": "Mercado imobiliário de Bruxelas: menos oferta para alugar e preços em alta",
+      "categoria": "Habitação",
+      "crime": false,
+      "quente": false,
+      "assunto": "mercado-imobiliario-bruxelas",
+      "texto": "A rede imobiliária Trevi fez o balanço do ano que passou e aponta nove tendências que vão marcar o mercado de Bruxelas em 2027. A oferta de imóveis para alugar diminui e o valor pago pelos inquilinos continua a subir. À superfície, o mercado parece parado, mas passa por uma transformação profunda.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/immo/2026/12/13/immobilier-les-neuf-tendances-qui-vont-dessiner-le-marche-bruxellois-en-2027-Q6NU43RA6RA7TPGMVV2XXZILRM/",
+      "tituloOriginal": "Immobilier : les neuf tendances qui vont dessiner le marché bruxellois en 2027"
+    },
+    {
+      "titulo": "Parlamento francófono de Bruxelas aprova orçamento com mais verbas sociais",
+      "categoria": "Política",
+      "crime": false,
+      "quente": false,
+      "assunto": "orcamento-cocof-bruxelas",
+      "texto": "O Parlamento francófono de Bruxelas aprovou o orçamento da Cocof, que gere competências francófonas na capital, com os votos da maioria, contra a oposição. Há mais de 10 milhões de euros novos para combater o abandono escolar e as dependências e apoiar a mediação de dívidas, os recém-chegados e a saúde mental.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/2026/12/13/feu-vert-du-parlement-francophone-bruxellois-au-budget-cocof-a-majorite-contre-opposition-S3TUPVWW3NFYDLGHH4GQJTBOWQ/",
+      "tituloOriginal": "Feu vert du Parlement francophone bruxellois au budget Cocof à majorité contre opposition"
+    },
+    {
+      "titulo": "Sete pessoas intoxicadas com monóxido de carbono em Saint-Gilles",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": false,
+      "assunto": "intoxicacao-co-saint-gilles",
+      "texto": "Sete adultos foram levados ao hospital no sábado à noite em Saint-Gilles, em Bruxelas, por intoxicação com monóxido de carbono. O tubo de saída dos gases de uma caldeira antiga estava desconectado, e os gases espalharam-se pelo prédio. Ainda não se sabe como isso aconteceu. Todos já tiveram alta.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/brussel/zeven-personen-met-co-intoxicatie-naar-ziekenhuis-in-sint-gillis-oorzaak-ligt-bij-losgekoppelde-afvoerbuis~a033c253/",
+      "tituloOriginal": "Zeven personen met CO-intoxicatie naar ziekenhuis in Sint-Gillis: oorzaak ligt bij losgekoppelde afvoerbuis"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-13-meio-dia/00.jpg",
+    "cartoes/2026-12-13-meio-dia/01.jpg",
+    "cartoes/2026-12-13-meio-dia/02.jpg",
+    "cartoes/2026-12-13-meio-dia/03.jpg",
+    "cartoes/2026-12-13-meio-dia/04.jpg",
+    "cartoes/2026-12-13-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-13-meio-dia-01.jpg",
+    "media/2026-12-13-meio-dia-02.jpg",
+    "media/2026-12-13-meio-dia-03.jpg",
+    "media/2026-12-13-meio-dia-04.jpg",
+    "media/2026-12-13-meio-dia-05.jpg"
+  ],
+  "legenda": "As notícias do meio-dia na Bélgica · 13 de dezembro\n\n1. Governo De Wever cai e N-VA diz que não apoia a dissolução do Parlamento\nO Governo federal do primeiro-ministro Bart De Wever caiu. O líder da bancada parlamentar da N-VA, Axel Ronse, afirmou que o partido não apoia a dissolução do Parlamento. Segundo ele, se houver vontade política, seria \"incrivelmente estúpido\" não aproveitar essa oportunidade.\nFonte: HLN\n\n2. Novo horário ferroviário da SNCB entra em vigor neste domingo\nO novo horário dos serviços ferroviários belgas entra em vigor neste domingo. Entre as novidades, a SNCB, a empresa ferroviária da Bélgica, oferece ligações adicionais de manhã cedo e tarde da noite.\nFonte: La Libre\n\n3. Mercado imobiliário de Bruxelas: menos oferta para alugar e preços em alta\nA rede imobiliária Trevi fez o balanço do ano que passou e aponta nove tendências que vão marcar o mercado de Bruxelas em 2027. A oferta de imóveis para alugar diminui e o valor pago pelos inquilinos continua a subir. À superfície, o mercado parece parado, mas passa por uma transformação profunda.\nFonte: La Libre\n\n4. Parlamento francófono de Bruxelas aprova orçamento com mais verbas sociais\nO Parlamento francófono de Bruxelas aprovou o orçamento da Cocof, que gere competências francófonas na capital, com os votos da maioria, contra a oposição. Há mais de 10 milhões de euros novos para combater o abandono escolar e as dependências e apoiar a mediação de dívidas, os recém-chegados e a saúde mental.\nFonte: DH\n\n5. Sete pessoas intoxicadas com monóxido de carbono em Saint-Gilles\nSete adultos foram levados ao hospital no sábado à noite em Saint-Gilles, em Bruxelas, por intoxicação com monóxido de carbono. O tubo de saída dos gases de uma caldeira antiga estava desconectado, e os gases espalharam-se pelo prédio. Ainda não se sabe como isso aconteceu. Todos já tiveram alta.\nFonte: HLN\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-13T11:33:27.048Z"
+}
