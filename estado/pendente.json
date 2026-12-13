@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-13-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Partidos da maioria admitem retomar o Governo De Wever com a mesma coligação",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "queda-governo-de-wever",
+      "texto": "Após a demissão do Governo federal, os partidos da maioria dão a entender que querem continuar. O presidente do MR, Bouchez, falou mesmo num \"De Wever II\" e o primeiro-ministro considera ainda possível um compromisso equilibrado. Para o analista Ivan De Vadder, parece uma crise criada para chamar todos à ordem.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/12/regering-bart-de-wever-ii-terzake.rss.xml",
+      "tituloOriginal": "Regeringspartijen denken aan 'De Wever II': \"Alsof het zo eenvoudig is\""
+    },
+    {
+      "titulo": "Governo e Engie prolongam até 30 de junho de 2027 prazo para acordo sobre o nuclear",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": true,
+      "assunto": "acordo-nuclear-engie",
+      "texto": "O Governo federal demissionário e a Engie prolongaram até 30 de junho de 2027 o prazo para chegar a um acordo sobre a aquisição das centrais nucleares belgas pelo Estado. Segundo o comunicado conjunto, o contexto político atual impede um acordo neste momento, mas as partes não querem desperdiçar o trabalho feito.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/12/nieuwe-deadline-om-tot-akkoord-te-komen-over-overname-kernreacto.rss.xml",
+      "tituloOriginal": "Nieuwe datum om tot akkoord te komen over overname kernreactoren na verstrijken van deadline"
+    },
+    {
+      "titulo": "RER entre Bruxelas e Ottignies passa a ter quatro vias a partir de segunda-feira",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "rer-bruxelas-ottignies",
+      "texto": "A partir desta segunda-feira, 14 de dezembro, a linha do RER (a rede ferroviária suburbana de Bruxelas) entre a capital e Ottignies passa a ter quatro vias. É o fim de uma obra esperada há muitos anos.",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/le-rer-entre-bruxelles-et-ottignies-enfin-sur-quatre-voies-la-fin-d-un-chantier-de-longue-haleine-11828781",
+      "tituloOriginal": "Le RER entre Bruxelles et Ottignies enfin sur quatre voies : la fin d’un chantier de longue haleine"
+    },
+    {
+      "titulo": "Funcionários do CPAS de Saint-Josse param na segunda-feira contra ameaça de cortes",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "greve-cpas-saint-josse",
+      "texto": "Os funcionários do CPAS (centro público de ação social) de Saint-Josse param na segunda-feira contra a ameaça de cortes de pessoal. Os sindicatos denunciam a falta de um plano de reestruturação claro, a carência de trabalhadores, a sobrecarga crescente e a ausência de análise dos riscos da supressão de postos.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/2026/12/12/lopacite-est-totale-a-saint-josse-le-personnel-du-cpas-debrayera-lundi-face-aux-menaces-de-licenciement-CQMQCIP4VVHCBGZ3UWBVUYGUTE/",
+      "tituloOriginal": "\"L'opacité est totale\" : à Saint-Josse, le personnel du CPAS débrayera lundi face aux menaces de licenciement"
+    },
+    {
+      "titulo": "Mais de 3 milhões de flamengos perderam poder de compra este ano",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "poder-compra-flandres",
+      "texto": "A maioria dos flamengos, cerca de 3,3 milhões de pessoas, perdeu poder de compra este ano, segundo uma análise. Entre eles estão um pensionista e uma família que já não consegue poupar para os filhos. Já uma mulher que vive sozinha ganhou poder de compra, mas teve de fazer uma escolha importante para isso.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/nieuws/naomi-34-en-haar-gezin-verloren-koopkracht-net-als-3-3-miljoen-andere-vlamingen-sparen-voor-de-kinderen-lukt-niet-meer~a44c7abb/",
+      "tituloOriginal": "Naomi (34) en haar gezin verloren koopkracht, net als 3,3 miljoen andere Vlamingen: “Sparen voor de kinderen lukt niet meer”"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-13-manha/00.jpg",
+    "cartoes/2026-12-13-manha/01.jpg",
+    "cartoes/2026-12-13-manha/02.jpg",
+    "cartoes/2026-12-13-manha/03.jpg",
+    "cartoes/2026-12-13-manha/04.jpg",
+    "cartoes/2026-12-13-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-13-manha-01.jpg",
+    "media/2026-12-13-manha-02.jpg",
+    "media/2026-12-13-manha-03.jpg",
+    "media/2026-12-13-manha-04.jpg",
+    "media/2026-12-13-manha-05.jpg"
+  ],
+  "legenda": "As notícias da manhã na Bélgica · 13 de dezembro\n\n1. Partidos da maioria admitem retomar o Governo De Wever com a mesma coligação\nApós a demissão do Governo federal, os partidos da maioria dão a entender que querem continuar. O presidente do MR, Bouchez, falou mesmo num \"De Wever II\" e o primeiro-ministro considera ainda possível um compromisso equilibrado. Para o analista Ivan De Vadder, parece uma crise criada para chamar todos à ordem.\nFonte: VRT NWS\n\n2. Governo e Engie prolongam até 30 de junho de 2027 prazo para acordo sobre o nuclear\nO Governo federal demissionário e a Engie prolongaram até 30 de junho de 2027 o prazo para chegar a um acordo sobre a aquisição das centrais nucleares belgas pelo Estado. Segundo o comunicado conjunto, o contexto político atual impede um acordo neste momento, mas as partes não querem desperdiçar o trabalho feito.\nFonte: VRT NWS\n\n3. RER entre Bruxelas e Ottignies passa a ter quatro vias a partir de segunda-feira\nA partir desta segunda-feira, 14 de dezembro, a linha do RER (a rede ferroviária suburbana de Bruxelas) entre a capital e Ottignies passa a ter quatro vias. É o fim de uma obra esperada há muitos anos.\nFonte: RTBF\n\n4. Funcionários do CPAS de Saint-Josse param na segunda-feira contra ameaça de cortes\nOs funcionários do CPAS (centro público de ação social) de Saint-Josse param na segunda-feira contra a ameaça de cortes de pessoal. Os sindicatos denunciam a falta de um plano de reestruturação claro, a carência de trabalhadores, a sobrecarga crescente e a ausência de análise dos riscos da supressão de postos.\nFonte: DH\n\n5. Mais de 3 milhões de flamengos perderam poder de compra este ano\nA maioria dos flamengos, cerca de 3,3 milhões de pessoas, perdeu poder de compra este ano, segundo uma análise. Entre eles estão um pensionista e uma família que já não consegue poupar para os filhos. Já uma mulher que vive sozinha ganhou poder de compra, mas teve de fazer uma escolha importante para isso.\nFonte: HLN\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-13T07:03:35.837Z"
+}
