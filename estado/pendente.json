@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-14-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Depois de De Wever, Bouchez também se explica em vídeo sobre a queda do Governo",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "queda-governo-de-wever",
+      "texto": "O presidente do MR, Georges-Louis Bouchez, publicou nesta segunda-feira um vídeo nas redes sociais dirigido aos belgas, dois dias depois da demissão do Governo e de outro vídeo em que o primeiro-ministro Bart De Wever justificou a decisão. Segundo Bouchez, ir a eleições não traria nenhuma solução.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/les-elections-napporteraient-aucune-solution-apres-de-wever-bouchez-sexplique-dans-une-video~a2c52d10d/",
+      "tituloOriginal": "“Les élections n’apporteraient aucune solution”: après De Wever, Bouchez s’explique dans une vidéo"
+    },
+    {
+      "titulo": "Polícia procura companheiro que fugiu de carro com a psiquiatra Jessica Lancini",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "fuga-prisao-haren",
+      "texto": "A polícia federal lançou nesta segunda-feira um alerta de busca para encontrar o companheiro da psiquiatra Jessica Lancini, que fugiu de carro com ela no domingo, 6 de dezembro. Desde a fuga, a polícia já recebeu várias dezenas de pistas, mas a psiquiatra continua sem ser localizada.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/judiciaire/2026/12/14/plusieurs-dizaines-de-signalements-sont-parvenus-a-la-police-depuis-levasion-de-jessica-lancini-la-psychiatre-na-toujours-pas-pu-etre-localisee-Z7PS3W2L5NAVNJTT75TAGNN3PY/",
+      "tituloOriginal": "Plusieurs dizaines de signalements sont parvenus à la police depuis l’évasion de Jessica Lancini : la psychiatre n’a toujours pas pu être localisée"
+    },
+    {
+      "titulo": "Indexação dos salários: patrões e sindicatos sem acordo, nova reunião em 6 de janeiro",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "indexacao-salarios-negociacao",
+      "texto": "Patrões e sindicatos ainda não chegaram a acordo sobre a reforma do sistema de indexação automática dos salários e da chamada margem salarial, que define quanto os salários podem subir. As negociações entre os parceiros sociais serão retomadas em 6 de janeiro.",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/indexation-automatique-des-salaires-et-marge-salariale-pas-encore-d-accord-entre-patrons-et-syndicats-mais-ils-en-rediscuteront-le-6-janvier-11830018",
+      "tituloOriginal": "Indexation automatique des salaires et marge salariale : pas encore d’accord entre patrons et syndicats, mais ils en rediscuteront le 6 janvier"
+    },
+    {
+      "titulo": "Test-Achats denuncia custos elevados dos produtos de poupança-pensão",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "custos-poupanca-pensao",
+      "texto": "A associação de consumidores Test-Achats denuncia os custos dos produtos de poupança-pensão, cujas taxas de entrada podem chegar a 6,5%. Para a organização, os ETF, fundos negociados em bolsa, podem ser uma opção mais interessante para preparar o futuro depois da vida ativa.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/mes-finances/2026/12/14/haro-sur-les-frais-des-produits-depargne-pension-SXCIHAM7TBCCFMGZHHUMUW6M5Y/",
+      "tituloOriginal": "Haro sur les frais des produits d’épargne-pension"
+    },
+    {
+      "titulo": "Edifício Flagey, em Bruxelas, recebe investimento de mais de 6,4 milhões de euros",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "flagey-bruxelas-investimento",
+      "texto": "A empresa proprietária do edifício Flagey, em Bruxelas, e a associação responsável pela atividade cultural assinaram nesta segunda-feira um novo acordo, que garante a parceria e a independência artística do centro por mais 16 anos, até dezembro de 2042. Juntas, vão investir mais de 6,4 milhões de euros no espaço.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/14/investering-van-6-4-miljoen-euro-in-flageygebouw-vzw-flagey-bli.rss.xml",
+      "tituloOriginal": "Investering van 6,4 miljoen euro in Flageygebouw Brussel, vzw Flagey blijft tot 2042"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-14-noite/00.jpg",
+    "cartoes/2026-12-14-noite/01.jpg",
+    "cartoes/2026-12-14-noite/02.jpg",
+    "cartoes/2026-12-14-noite/03.jpg",
+    "cartoes/2026-12-14-noite/04.jpg",
+    "cartoes/2026-12-14-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-14-noite-01.jpg",
+    "media/2026-12-14-noite-02.jpg",
+    "media/2026-12-14-noite-03.jpg",
+    "media/2026-12-14-noite-04.jpg",
+    "media/2026-12-14-noite-05.jpg"
+  ],
+  "legenda": "As notícias da noite na Bélgica · 14 de dezembro\n\n1. Depois de De Wever, Bouchez também se explica em vídeo sobre a queda do Governo\nO presidente do MR, Georges-Louis Bouchez, publicou nesta segunda-feira um vídeo nas redes sociais dirigido aos belgas, dois dias depois da demissão do Governo e de outro vídeo em que o primeiro-ministro Bart De Wever justificou a decisão. Segundo Bouchez, ir a eleições não traria nenhuma solução.\nFonte: 7sur7\n\n2. Polícia procura companheiro que fugiu de carro com a psiquiatra Jessica Lancini\nA polícia federal lançou nesta segunda-feira um alerta de busca para encontrar o companheiro da psiquiatra Jessica Lancini, que fugiu de carro com ela no domingo, 6 de dezembro. Desde a fuga, a polícia já recebeu várias dezenas de pistas, mas a psiquiatra continua sem ser localizada.\nFonte: La Libre\n\n3. Indexação dos salários: patrões e sindicatos sem acordo, nova reunião em 6 de janeiro\nPatrões e sindicatos ainda não chegaram a acordo sobre a reforma do sistema de indexação automática dos salários e da chamada margem salarial, que define quanto os salários podem subir. As negociações entre os parceiros sociais serão retomadas em 6 de janeiro.\nFonte: RTBF\n\n4. Test-Achats denuncia custos elevados dos produtos de poupança-pensão\nA associação de consumidores Test-Achats denuncia os custos dos produtos de poupança-pensão, cujas taxas de entrada podem chegar a 6,5%. Para a organização, os ETF, fundos negociados em bolsa, podem ser uma opção mais interessante para preparar o futuro depois da vida ativa.\nFonte: La Libre\n\n5. Edifício Flagey, em Bruxelas, recebe investimento de mais de 6,4 milhões de euros\nA empresa proprietária do edifício Flagey, em Bruxelas, e a associação responsável pela atividade cultural assinaram nesta segunda-feira um novo acordo, que garante a parceria e a independência artística do centro por mais 16 anos, até dezembro de 2042. Juntas, vão investir mais de 6,4 milhões de euros no espaço.\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-14T18:33:03.756Z"
+}
