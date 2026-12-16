@@ -1,0 +1,79 @@
+{
+  "lote": "2026-12-16-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Bruxelas: estacionamento sem fiscalização após as 13h nos dias 24 e 31 de dezembro",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": true,
+      "assunto": "estacionamento-gratis-bruxelas-festas",
+      "texto": "Nas vésperas de Natal e de Ano Novo, a agência regional de estacionamento parking.brussels suspende a fiscalização a partir das 13h em 13 municípios de Bruxelas. Os condutores poderão estacionar sem risco de serem cobrados, mas os pagamentos já feitos não serão reembolsados.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/16/bonne-nouvelle-pour-les-fetes-parkingbrussels-suspendra-le-controle-du-stationnement-a-13h-les-24-et-31-decembre-R6OK4SG5MZAVTFIBNJHT5HXZZQ/",
+      "tituloOriginal": "Bonne nouvelle pour les fêtes : parking.brussels suspendra le contrôle du stationnement à 13h les 24 et 31 décembre"
+    },
+    {
+      "titulo": "Brussels Airport reforça medidas para evitar longas filas nas férias de Natal",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "filas-brussels-airport",
+      "texto": "A poucos dias das férias de Natal, o Brussels Airport, em Zaventem, prepara-se para receber um milhão de passageiros. O aeroporto reforça as medidas para evitar as longas horas de espera que marcaram os períodos de maior movimento no verão.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/entreprises-startup/2026/12/16/files-interminables-a-zaventem-brussels-airport-renforce-ses-dispositifs-a-lapproche-des-vacances-de-noel-6TYH7CE7SJGABPDYKRJ7WKR4UI/",
+      "tituloOriginal": "Files interminables à Zaventem : Brussels Airport renforce ses dispositifs à l'approche des vacances de Noël"
+    },
+    {
+      "titulo": "Quase 87% dos dias de férias transferidos de 2024 ainda não foram usados",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "dias-ferias-transferidos",
+      "texto": "Desde 2024, quem adoece durante as férias pode recuperar esses dias e usá-los até 24 meses depois. Segundo a empresa de recursos humanos Acerta, quase 87% dos dias transferidos de 2024 ainda não foram usados, em média 7,2 por trabalhador, o que pode causar problemas no fim do ano: quem não os usar perde-os.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/mijn-geld/87-opgespaarde-vakantiedagen-nog-niet-opgenomen-heel-wat-werknemers-dreigen-ze-kwijt-te-spelen-welke-dagen-mag-je-overdragen-en-tot-wanneer~a9297ca9/",
+      "tituloOriginal": "87% opgespaarde vakantiedagen nog niet opgenomen, heel wat werknemers dreigen ze kwijt te spelen: welke dagen mag je overdragen en tot wanneer?"
+    },
+    {
+      "titulo": "Volvo negocia venda total ou parcial da fábrica de Gante ao grupo chinês Geely",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "venda-fabrica-volvo-gante",
+      "texto": "A Volvo Cars negocia com a sua empresa-mãe, o grupo chinês Geely Holding, a possível venda total ou parcial da fábrica de automóveis de Gante, confirmou na terça-feira a porta-voz Barbara Blomme. A fábrica da Volvo em Chengdu, na China, também faz parte das conversações.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/economie/lusine-volvo-de-gand-bientot-vendue-les-negociations-sont-en-cours~ad621850/",
+      "tituloOriginal": "L’usine Volvo de Gand bientôt vendue? Les négociations sont en cours"
+    },
+    {
+      "titulo": "População da região valã só cresce graças às migrações",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "demografia-valona-migracoes",
+      "texto": "Na região valã, o número de mortes já supera o de nascimentos. Segundo o Iweps, o instituto valão de estatística, o crescimento da população passou a depender apenas das migrações, sobretudo das que chegam de outros países.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/la-croissance-demographique-en-wallonie-depend-desormais-des-migrations~ab7f9983/",
+      "tituloOriginal": "La croissance démographique en Wallonie dépend désormais des migrations"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-16-meio-dia/00.jpg",
+    "cartoes/2026-12-16-meio-dia/01.jpg",
+    "cartoes/2026-12-16-meio-dia/02.jpg",
+    "cartoes/2026-12-16-meio-dia/03.jpg",
+    "cartoes/2026-12-16-meio-dia/04.jpg",
+    "cartoes/2026-12-16-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-16-meio-dia-01.jpg",
+    "media/2026-12-16-meio-dia-02.jpg",
+    "media/2026-12-16-meio-dia-03.jpg",
+    "media/2026-12-16-meio-dia-04.jpg",
+    "media/2026-12-16-meio-dia-05.jpg"
+  ],
+  "legenda": "As notícias do meio-dia na Bélgica · 16 de dezembro\n\n1. Bruxelas: estacionamento sem fiscalização após as 13h nos dias 24 e 31 de dezembro\nNas vésperas de Natal e de Ano Novo, a agência regional de estacionamento parking.brussels suspende a fiscalização a partir das 13h em 13 municípios de Bruxelas. Os condutores poderão estacionar sem risco de serem cobrados, mas os pagamentos já feitos não serão reembolsados.\nFonte: DH\n\n2. Brussels Airport reforça medidas para evitar longas filas nas férias de Natal\nA poucos dias das férias de Natal, o Brussels Airport, em Zaventem, prepara-se para receber um milhão de passageiros. O aeroporto reforça as medidas para evitar as longas horas de espera que marcaram os períodos de maior movimento no verão.\nFonte: La Libre\n\n3. Quase 87% dos dias de férias transferidos de 2024 ainda não foram usados\nDesde 2024, quem adoece durante as férias pode recuperar esses dias e usá-los até 24 meses depois. Segundo a empresa de recursos humanos Acerta, quase 87% dos dias transferidos de 2024 ainda não foram usados, em média 7,2 por trabalhador, o que pode causar problemas no fim do ano: quem não os usar perde-os.\nFonte: HLN\n\n4. Volvo negocia venda total ou parcial da fábrica de Gante ao grupo chinês Geely\nA Volvo Cars negocia com a sua empresa-mãe, o grupo chinês Geely Holding, a possível venda total ou parcial da fábrica de automóveis de Gante, confirmou na terça-feira a porta-voz Barbara Blomme. A fábrica da Volvo em Chengdu, na China, também faz parte das conversações.\nFonte: 7sur7\n\n5. População da região valã só cresce graças às migrações\nNa região valã, o número de mortes já supera o de nascimentos. Segundo o Iweps, o instituto valão de estatística, o crescimento da população passou a depender apenas das migrações, sobretudo das que chegam de outros países.\nFonte: 7sur7\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-16T11:32:57.760Z"
+}
