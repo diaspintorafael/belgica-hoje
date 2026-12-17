@@ -52,6 +52,22 @@ if (VIDEO) {
   video = `${SITE}/tiktok/${lote}/carrossel.mp4`;
 }
 
+const dataLonga = new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", timeZone: "Europe/Brussels" }).format(new Date());
+const descricao = [
+  `${slot.capa} · ${dataLonga}`,
+  noticias.map((p, i) => `${i + 1}. ${p.titulo}`).join("\n"),
+  "Fontes: jornais belgas. Notícias da Bélgica em português, três vezes por dia.",
+  "#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa",
+].join("\n\n")
+  // O TikTok dava erro ao abrir rascunhos com aspas retas ou com a menção à própria conta.
+  .replace(/"([^"]*)"/g, "«$1»").replace(/"/g, "");
+// Página com a legenda pronta a copiar (os vídeos em rascunho chegam ao TikTok sem texto).
+const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+writeFileSync("docs/tiktok/legenda.html", `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legenda TikTok</title><body style="font:16px system-ui;margin:16px;background:#111;color:#eee">
+<textarea id="t" style="width:100%;height:60vh;font:15px system-ui;background:#222;color:#eee;border:0;padding:10px">${esc(descricao)}</textarea>
+<button onclick="navigator.clipboard.writeText(document.getElementById('t').value);this.textContent='Copiada'" style="width:100%;padding:16px;font-size:18px;margin-top:10px;background:#fd0;border:0;border-radius:8px">Copiar legenda</button></body>`);
+
 // Publica as imagens no GitHub Pages e espera que fiquem online.
 const git = (...a) => execFileSync("git", a, { stdio: "inherit" });
 git("add", "-A", "docs/tiktok");
@@ -67,15 +83,6 @@ for (let i = 0; i < 60 && !online; i++) {
 }
 if (!online) throw new Error(`As imagens não ficaram online a tempo (${imagens.at(-1)}).`);
 
-const dataLonga = new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", timeZone: "Europe/Brussels" }).format(new Date());
-const descricao = [
-  `${slot.capa} · ${dataLonga}`,
-  noticias.map((p, i) => `${i + 1}. ${p.titulo}`).join("\n"),
-  "Fontes: jornais belgas. Notícias da Bélgica em português, três vezes por dia.",
-  "#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa",
-].join("\n\n")
-  // O TikTok dava erro ao abrir rascunhos com aspas retas ou com a menção à própria conta.
-  .replace(/"([^"]*)"/g, "«$1»").replace(/"/g, "");
 const r = video
   ? await videoParaRascunho({ video })
   : await carrosselParaRascunho({ imagens, titulo: `Bélgica Hoje · ${slot.nome}, ${dataLonga}`, descricao });
