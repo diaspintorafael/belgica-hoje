@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync
 import { execFileSync } from "node:child_process";
 import { gerarCartao } from "./cartao.js";
 import { carrosselParaRascunho, videoParaRascunho } from "./tiktok.js";
-import { SLOTS } from "./horario.js";
+import { SLOTS, PROMO, comPromo } from "./horario.js";
 
 const PUBLICADAS = "estado/publicadas.json";
 const ENVIADAS = "estado/tiktok-enviadas.json";
@@ -31,6 +31,7 @@ mkdirSync(pasta, { recursive: true });
 const slides = [
   { titulo: slot.capa, categoria: "Resumo", fonte: "jornais belgas" },
   ...noticias.map((p) => ({ titulo: p.titulo, categoria: p.categoria || "Bélgica", fonte: p.fonte, data: new Date(p.data) })),
+  ...(comPromo(lote) ? [PROMO] : []),
 ];
 const imagens = slides.map((s, i) => {
   const nome = String(i).padStart(2, "0");
@@ -61,6 +62,7 @@ const descricao = [
   `${noticias[0].titulo}. E mais ${noticias.length - 1} notícias ${quando} na Bélgica, em português.`,
   ...noticias.map((p, i) => (p.texto ? `${i + 1}. ${p.titulo}\n${p.texto}` : `${i + 1}. ${p.titulo}`)),
   `Fontes: ${fontes}.`,
+  ...(comPromo(lote) ? [PROMO.legenda] : []),
   "Notícias da Bélgica em português todos os dias às 8h, 12h30 e 19h30. Siga a Bélgica Hoje para não perder nada.",
   "#belgica #bruxelas #noticias #portuguesesnabelgica #brasileirosnabelgica #belgicahoje",
 ].join("\n\n")

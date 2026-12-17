@@ -27,7 +27,7 @@ function tamanhoTitulo(t) {
 // e dentro do recorte 3:4 que a grelha do perfil mostra.
 export const FORMATOS = { post: { w: 1080, h: 1350, pad: "84px 80px", extra: 0 }, vertical: { w: 1080, h: 1920, pad: "275px 80px 420px", extra: 8 } };
 
-export function htmlCartao({ titulo, categoria, fonte, data = new Date() }, formato = "post") {
+export function htmlCartao({ titulo, categoria, fonte, rodape, data = new Date() }, formato = "post") {
   const F = FORMATOS[formato];
   const dia = new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Brussels" }).format(data);
   return `<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><style>
@@ -50,7 +50,7 @@ export function htmlCartao({ titulo, categoria, fonte, data = new Date() }, form
   <div class="barra"><i style="width:40%;background:#009C3B"></i><i style="width:30%;background:#FFDF00"></i><i style="width:30%;background:#1B4FB5"></i></div>
   <div class="topo"><div class="marca">Bélgica Hoje</div><div class="dia">${esc(dia)}</div></div>
   <div class="meio"><div class="cat">${esc(categoria)}</div><h1>${esc(titulo)}</h1></div>
-  <div class="fundo"><span>Fonte: <b>${esc(fonte)}</b></span><span>@belgicahoje</span></div>
+  <div class="fundo"><span>${rodape ? `<b>${esc(rodape)}</b>` : `Fonte: <b>${esc(fonte)}</b>`}</span><span>@belgicahoje</span></div>
   <div class="barra pt"><i style="width:40%;background:#046A38"></i><i style="width:60%;background:#DA291C"></i></div>
   </body></html>`;
 }

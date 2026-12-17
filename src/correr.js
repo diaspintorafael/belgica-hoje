@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync, existsSync, rmSync, mkdirSync } from "node
 import { execFileSync } from "node:child_process";
 import { lerTudo } from "./ler.js";
 import { gerarCartao } from "./cartao.js";
-import { slotAtual, feito, belgica } from "./horario.js";
+import { slotAtual, feito, belgica, PROMO, comPromo } from "./horario.js";
 
 const PUBLICADAS = "estado/publicadas.json";
 const PENDENTE = "estado/pendente.json";
@@ -24,10 +24,11 @@ if (process.env.PAUSA === "1" || existsSync("PAUSA")) {
 const dataLonga = () => new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", timeZone: "Europe/Brussels" }).format(new Date());
 
 // Legenda: cada notícia com título, um parágrafo e a fonte. Sem "tu" nem "você".
-function legendaDe(capa, noticias) {
+function legendaDe(capa, noticias, promo = false) {
   return [
     `${capa} · ${dataLonga()}`,
     ...noticias.map((n, i) => `${i + 1}. ${n.titulo}\n${n.texto}\nFonte: ${n.fonte}`),
+    ...(promo ? [PROMO.legenda] : []),
     "Notícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje",
     HASHTAGS,
   ].join("\n\n");
@@ -60,7 +61,8 @@ if (modo === "preparar") {
   let crimes = 0;
   noticias = noticias.filter((n) => !n.crime || n.quente || ++crimes <= maxCrime);
   // A legenda tem de caber no limite do Instagram: tira as menos importantes se for preciso.
-  while (noticias.length > 1 && legendaDe(slot.capa, noticias).length > LIMITE_LEGENDA) noticias.pop();
+  const promo = comPromo(slot.lote);
+  while (noticias.length > 1 && legendaDe(slot.capa, noticias, promo).length > LIMITE_LEGENDA) noticias.pop();
   if (noticias.length < 2) { console.log(`Só ${noticias.length} notícia(s) boa(s) para o carrossel; tenta mais tarde.`); process.exit(0); }
 
   // Imagens: capa + uma por notícia (1080x1350, JPEG) e uma story vertical por notícia.
@@ -68,7 +70,7 @@ if (modo === "preparar") {
   rmSync(pasta, { recursive: true, force: true });
   mkdirSync(pasta, { recursive: true });
   const capa = { titulo: slot.capa, categoria: "Resumo", fonte: "jornais belgas" };
-  const imagens = [capa, ...noticias].map((n, i) => {
+  const imagens = [capa, ...noticias, ...(promo ? [PROMO] : [])].map((n, i) => {
     const nome = `${pasta}/${String(i).padStart(2, "0")}`;
     gerarCartao(n, `${nome}.png`);
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", `${nome}.png`, "-q:v", "2", `${nome}.jpg`]);
@@ -77,7 +79,7 @@ if (modo === "preparar") {
   });
   rmSync("media", { recursive: true, force: true });
   mkdirSync("media");
-  const stories = noticias.map((n, i) => {
+  const stories = [...noticias, ...(promo ? [PROMO] : [])].map((n, i) => {
     const nome = `media/${slot.lote}-${String(i + 1).padStart(2, "0")}`;
     gerarCartao(n, `${nome}.png`, { formato: "vertical" });
     execFileSync("ffmpeg", ["-v", "error", "-y", "-i", `${nome}.png`, "-q:v", "2", `${nome}.jpg`]);
@@ -85,7 +87,7 @@ if (modo === "preparar") {
     return `${nome}.jpg`;
   });
 
-  gravar(PENDENTE, { lote: slot.lote, periodo: slot.nome, capa: slot.capa, noticias, imagens, stories, legenda: legendaDe(slot.capa, noticias), preparadaEm: new Date().toISOString() });
+  gravar(PENDENTE, { lote: slot.lote, periodo: slot.nome, capa: slot.capa, noticias, imagens, stories, promo, legenda: legendaDe(slot.capa, noticias, promo), preparadaEm: new Date().toISOString() });
   console.log(`Carrossel da ${slot.nome} preparado (${noticias.length} notícias):\n${noticias.map((n) => `- ${n.titulo} (${n.fonte})`).join("\n")}`);
 } else if (modo === "publicar") {
   const p = ler(PENDENTE, null);

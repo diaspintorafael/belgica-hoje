@@ -34,3 +34,15 @@ export function proximoSlot(d = new Date()) {
   }
   return new Date(d.getTime() + 3600_000);
 }
+
+// Slide da app Portugueses.be: último slide do carrossel da noite, dia sim, dia não (a partir de 18/12/2026).
+export const PROMO = {
+  titulo: "Em breve haverá uma app para portugueses na Bélgica. Portugueses.be",
+  categoria: "Novidade",
+  rodape: "portugueses.be",
+  legenda: "Em breve haverá uma app para portugueses na Bélgica: portugueses.be",
+};
+export function comPromo(lote) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})-noite$/.exec(lote ?? "");
+  return Boolean(m) && (Date.UTC(+m[1], +m[2] - 1, +m[3]) / 86400000) % 2 === 1;
+}
