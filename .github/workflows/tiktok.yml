@@ -9,7 +9,7 @@ on:
       acao:
         description: "O que fazer"
         type: choice
-        options: [autorizar, carrossel]
+        options: [autorizar, carrossel, video, estado]
         default: carrossel
       codigo:
         description: "Código da página de retorno (só para autorizar)"
@@ -28,13 +28,13 @@ jobs:
         with:
           node-version: 22
       - name: Instalar o ffmpeg
-        if: ${{ inputs.acao == 'carrossel' }}
+        if: ${{ inputs.acao == 'carrossel' || inputs.acao == 'video' }}
         run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Executar
         run: |
           git config user.name "belgica-hoje-bot"
           git config user.email "bot@users.noreply.github.com"
-          if [ "$ACAO" = "autorizar" ]; then node src/tiktok.js autorizar; else node src/carrossel.js --forcar; fi
+          case "$ACAO" in autorizar) node src/tiktok.js autorizar ;; estado) node src/tiktok.js estado ;; video) node src/carrossel.js --forcar --video ;; *) node src/carrossel.js --forcar ;; esac
           git add estado
           git diff --cached --quiet || (git commit -m "TikTok: $ACAO" && git pull -q --rebase && git push)
         env:

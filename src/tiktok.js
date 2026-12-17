@@ -95,6 +95,35 @@ export async function carrosselParaRascunho({ imagens, titulo, descricao }) {
   return { publish_id, estado: "PROCESSING_DOWNLOAD" };
 }
 
+// Vídeo (diapositivos, sem som) para a caixa de entrada: alternativa ao carrossel de fotos.
+export async function videoParaRascunho({ video }) {
+  const token = await acesso();
+  const { publish_id } = await api(token, "/v2/post/publish/inbox/video/init/", {
+    source_info: { source: "PULL_FROM_URL", video_url: video },
+  });
+  console.log(`Vídeo enviado (${publish_id}); a aguardar o TikTok...`);
+  for (let i = 0; i < 30; i++) {
+    await new Promise((r) => setTimeout(r, 10_000));
+    const s = await api(token, "/v2/post/publish/status/fetch/", { publish_id });
+    if (s.status === "SEND_TO_USER_INBOX" || s.status === "PUBLISH_COMPLETE") return { publish_id, estado: s.status };
+    if (s.status === "FAILED") throw new Error(`O TikTok recusou o vídeo: ${s.fail_reason}`);
+  }
+  return { publish_id, estado: "PROCESSING_DOWNLOAD" };
+}
+
+// Estado no TikTok dos últimos envios (para perceber erros ao abrir os rascunhos).
+export async function estadoDosEnvios(ids) {
+  const token = await acesso();
+  for (const publish_id of ids) console.log(publish_id, JSON.stringify(await api(token, "/v2/post/publish/status/fetch/", { publish_id }).catch((e) => e.message)));
+}
+
+// node src/tiktok.js estado  -> mostra o estado dos últimos 5 envios
+if (process.argv[1]?.replaceAll("\\", "/").endsWith("src/tiktok.js") && process.argv[2] === "estado") {
+  const { readFileSync } = await import("node:fs");
+  const e = JSON.parse(readFileSync("estado/tiktok-enviadas.json", "utf8"));
+  await estadoDosEnvios(e.lotes.slice(-5).map((l) => l.publish_id));
+}
+
 // node src/tiktok.js autorizar <código>
 if (process.argv[1]?.replaceAll("\\", "/").endsWith("src/tiktok.js") && process.argv[2] === "autorizar") {
   await autorizar(process.argv[3] ?? process.env.CODIGO ?? "");

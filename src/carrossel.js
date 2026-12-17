@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { gerarCartao } from "./cartao.js";
-import { carrosselParaRascunho } from "./tiktok.js";
+import { carrosselParaRascunho, videoParaRascunho } from "./tiktok.js";
 import { SLOTS } from "./horario.js";
 
 const PUBLICADAS = "estado/publicadas.json";
@@ -40,6 +40,17 @@ const imagens = slides.map((s, i) => {
   return `${SITE}/tiktok/${lote}/${nome}.jpg`;
 });
 
+// Em modo vídeo: os mesmos diapositivos num vídeo vertical sem som (4 s cada).
+const VIDEO = process.argv.includes("--video") || process.env.TIKTOK_MODO === "video";
+let video = null;
+if (VIDEO) {
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-framerate", "1/4", "-i", `${pasta}/%02d.jpg`,
+    "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
+    "-vf", "fps=30,scale=1080:1920,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+    "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", `${pasta}/carrossel.mp4`]);
+  video = `${SITE}/tiktok/${lote}/carrossel.mp4`;
+}
+
 // Publica as imagens no GitHub Pages e espera que fiquem online.
 const git = (...a) => execFileSync("git", a, { stdio: "inherit" });
 git("add", "-A", "docs/tiktok");
@@ -51,7 +62,7 @@ try { execFileSync("git", ["diff", "--cached", "--quiet"]); } catch {
 let online = false;
 for (let i = 0; i < 60 && !online; i++) {
   await new Promise((r) => setTimeout(r, 10_000));
-  try { online = (await fetch(imagens.at(-1), { method: "HEAD", cache: "no-store" })).ok; } catch {}
+  try { online = (await fetch(video ?? imagens.at(-1), { method: "HEAD", cache: "no-store" })).ok; } catch {}
 }
 if (!online) throw new Error(`As imagens não ficaram online a tempo (${imagens.at(-1)}).`);
 
@@ -64,7 +75,9 @@ const descricao = [
 ].join("\n\n")
   // O TikTok dava erro ao abrir rascunhos com aspas retas ou com a menção à própria conta.
   .replace(/"([^"]*)"/g, "«$1»").replace(/"/g, "");
-const r = await carrosselParaRascunho({ imagens, titulo: `Bélgica Hoje · ${slot.nome}, ${dataLonga}`, descricao });
+const r = video
+  ? await videoParaRascunho({ video })
+  : await carrosselParaRascunho({ imagens, titulo: `Bélgica Hoje · ${slot.nome}, ${dataLonga}`, descricao });
 
 enviadas.ids.push(...noticias.map((p) => p.id));
 enviadas.ids = enviadas.ids.slice(-300);
