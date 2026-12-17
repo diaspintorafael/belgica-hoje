@@ -1,5 +1,5 @@
-// Carrossel do TikTok: depois de cada carrossel do Instagram, envia as mesmas notícias para os
-// rascunhos do TikTok (fotos verticais 1080x1920; o Rafael publica com um toque).
+// TikTok: depois de cada carrossel do Instagram, envia as mesmas notícias para os rascunhos do
+// TikTok, num vídeo vertical sem som (o Rafael publica e escreve a legenda).
 // node src/carrossel.js   -> envia o último carrossel do Instagram, se ainda não foi
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, readdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -40,8 +40,9 @@ const imagens = slides.map((s, i) => {
   return `${SITE}/tiktok/${lote}/${nome}.jpg`;
 });
 
-// Em modo vídeo: os mesmos diapositivos num vídeo vertical sem som (4 s cada).
-const VIDEO = process.argv.includes("--video") || process.env.TIKTOK_MODO === "video";
+// Vídeo vertical sem som com os mesmos diapositivos (4 s cada). Desde 17/12 é o padrão: os rascunhos
+// de fotos davam «Something went wrong» ao abrir no telemóvel. Fotos só com --fotos ou TIKTOK_MODO=fotos.
+const VIDEO = !process.argv.includes("--fotos") && process.env.TIKTOK_MODO !== "fotos";
 let video = null;
 if (VIDEO) {
   execFileSync("ffmpeg", ["-v", "error", "-y", "-framerate", "1/4", "-i", `${pasta}/%02d.jpg`,

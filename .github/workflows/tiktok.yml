@@ -9,8 +9,8 @@ on:
       acao:
         description: "O que fazer"
         type: choice
-        options: [autorizar, carrossel, video, estado]
-        default: carrossel
+        options: [autorizar, video, carrossel, estado]
+        default: video
       codigo:
         description: "Código da página de retorno (só para autorizar)"
         required: false
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "belgica-hoje-bot"
           git config user.email "bot@users.noreply.github.com"
-          case "$ACAO" in autorizar) node src/tiktok.js autorizar ;; estado) node src/tiktok.js estado ;; video) node src/carrossel.js --forcar --video ;; *) node src/carrossel.js --forcar ;; esac
+          case "$ACAO" in autorizar) node src/tiktok.js autorizar ;; estado) node src/tiktok.js estado ;; video) node src/carrossel.js --forcar --video ;; *) node src/carrossel.js --forcar --fotos ;; esac
           git add estado
           git diff --cached --quiet || (git commit -m "TikTok: $ACAO" && git pull -q --rebase && git push)
         env:
