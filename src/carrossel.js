@@ -53,11 +53,16 @@ if (VIDEO) {
 }
 
 const dataLonga = new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", timeZone: "Europe/Brussels" }).format(new Date());
+// Legenda: a notícia principal como gancho, depois cada notícia com o seu parágrafo, as fontes
+// verdadeiras e o convite para seguir. Sem "tu" nem "você".
+const quando = { manha: "desta manhã", "meio-dia": "do meio-dia", noite: "desta noite" }[slot.id] ?? "de hoje";
+const fontes = [...new Set(noticias.map((p) => p.fonte).filter(Boolean))].join(", ");
 const descricao = [
-  `${slot.capa} · ${dataLonga}`,
-  noticias.map((p, i) => `${i + 1}. ${p.titulo}`).join("\n"),
-  "Fontes: jornais belgas. Notícias da Bélgica em português, três vezes por dia.",
-  "#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa",
+  `${noticias[0].titulo}. E mais ${noticias.length - 1} notícias ${quando} na Bélgica, em português.`,
+  ...noticias.map((p, i) => (p.texto ? `${i + 1}. ${p.titulo}\n${p.texto}` : `${i + 1}. ${p.titulo}`)),
+  `Fontes: ${fontes}.`,
+  "Notícias da Bélgica em português todos os dias às 8h, 12h30 e 19h30. Siga a Bélgica Hoje para não perder nada.",
+  "#belgica #bruxelas #noticias #portuguesesnabelgica #brasileirosnabelgica #belgicahoje",
 ].join("\n\n")
   // O TikTok dava erro ao abrir rascunhos com aspas retas ou com a menção à própria conta.
   .replace(/"([^"]*)"/g, "«$1»").replace(/"/g, "");

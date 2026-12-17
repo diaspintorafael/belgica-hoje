@@ -112,7 +112,7 @@ if (modo === "preparar") {
   const publicadas = ler(PUBLICADAS, []);
   const data = new Date().toISOString();
   publicadas.push(...p.noticias.map((n, i) => ({
-    id: `${p.lote}-${i + 1}`, lote: p.lote, titulo: n.titulo, categoria: n.categoria, fonte: n.fonte, link: n.link,
+    id: `${p.lote}-${i + 1}`, lote: p.lote, titulo: n.titulo, texto: n.texto, categoria: n.categoria, fonte: n.fonte, link: n.link,
     crime: n.crime, quente: n.quente, assunto: n.assunto || null, tipo: "carrossel", post, story: stories[i] ?? null, data,
   })));
   gravar(PUBLICADAS, publicadas.slice(-600));
