@@ -59,9 +59,11 @@ const dataLonga = new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "lon
 const descricao = [
   `${slot.capa} · ${dataLonga}`,
   noticias.map((p, i) => `${i + 1}. ${p.titulo}`).join("\n"),
-  "Fontes: jornais belgas. Notícias da Bélgica em português, três vezes por dia: @belgicahoje",
+  "Fontes: jornais belgas. Notícias da Bélgica em português, três vezes por dia.",
   "#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa",
-].join("\n\n");
+].join("\n\n")
+  // O TikTok dava erro ao abrir rascunhos com aspas retas ou com a menção à própria conta.
+  .replace(/"([^"]*)"/g, "«$1»").replace(/"/g, "");
 const r = await carrosselParaRascunho({ imagens, titulo: `Bélgica Hoje · ${slot.nome}, ${dataLonga}`, descricao });
 
 enviadas.ids.push(...noticias.map((p) => p.id));
