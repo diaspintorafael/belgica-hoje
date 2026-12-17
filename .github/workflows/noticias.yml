@@ -93,6 +93,7 @@ jobs:
           git diff --cached --quiet || (git commit -m "Carrossel do TikTok enviado" && git pull -q --rebase && git push)
         env:
           TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+          TIKTOK_MODO: ${{ vars.TIKTOK_MODO }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
 
   # Agenda a próxima execução. Só fica viva a cadeia mais recente (cancel-in-progress).
