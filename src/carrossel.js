@@ -18,9 +18,10 @@ const publicadas = ler(PUBLICADAS, []);
 const enviadas = ler(ENVIADAS, { ids: [], lotes: [] });
 const lote = publicadas.at(-1)?.lote;
 if (!lote) { console.log("Ainda não há carrosséis para o TikTok."); process.exit(0); }
-if (enviadas.lotes.some((l) => l.lote === lote)) { console.log(`O carrossel ${lote} já está nos rascunhos do TikTok.`); process.exit(0); }
+const FORCAR = process.argv.includes("--forcar"); // reenviar (ex.: o TikTok deu erro ao abrir o rascunho)
+if (!FORCAR && enviadas.lotes.some((l) => l.lote === lote)) { console.log(`O carrossel ${lote} já está nos rascunhos do TikTok.`); process.exit(0); }
 const noticias = publicadas.filter((p) => p.lote === lote);
-if (Date.now() - Date.parse(noticias[0].data) > 6 * 3600_000) { console.log("O último carrossel já é antigo; não se envia."); process.exit(0); }
+if (!FORCAR && Date.now() - Date.parse(noticias[0].data) > 6 * 3600_000) { console.log("O último carrossel já é antigo; não se envia."); process.exit(0); }
 
 const slot = SLOTS.find((s) => lote.includes(`-${s.id}`)) ?? SLOTS[0];
 mkdirSync("docs/tiktok", { recursive: true });
@@ -42,9 +43,11 @@ const imagens = slides.map((s, i) => {
 // Publica as imagens no GitHub Pages e espera que fiquem online.
 const git = (...a) => execFileSync("git", a, { stdio: "inherit" });
 git("add", "-A", "docs/tiktok");
-git("commit", "-q", "-m", `Carrossel do TikTok (${lote})`);
-git("pull", "-q", "--rebase");
-git("push", "-q");
+try { execFileSync("git", ["diff", "--cached", "--quiet"]); } catch {
+  git("commit", "-q", "-m", `Carrossel do TikTok (${lote})`);
+  git("pull", "-q", "--rebase");
+  git("push", "-q");
+}
 let online = false;
 for (let i = 0; i < 60 && !online; i++) {
   await new Promise((r) => setTimeout(r, 10_000));
