@@ -187,7 +187,12 @@
     "2026-12-18-noite-2",
     "2026-12-18-noite-3",
     "2026-12-18-noite-4",
-    "2026-12-18-noite-5"
+    "2026-12-18-noite-5",
+    "2026-12-19-manha-1",
+    "2026-12-19-manha-2",
+    "2026-12-19-manha-3",
+    "2026-12-19-manha-4",
+    "2026-12-19-manha-5"
   ],
   "lotes": [
     {
@@ -435,6 +440,13 @@
       "publish_id": "v_inbox_url~v2.7720714734164887574",
       "estado": "SEND_TO_USER_INBOX",
       "data": "2026-12-18T18:37:34.247Z"
+    },
+    {
+      "lote": "2026-12-19-manha",
+      "noticias": 5,
+      "publish_id": "v_inbox_url~v2.7720907774133274646",
+      "estado": "SEND_TO_USER_INBOX",
+      "data": "2026-12-19T07:07:16.202Z"
     }
   ]
 }
