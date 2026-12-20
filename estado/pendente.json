@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-20-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Homem de 36 anos morre esfaqueado em Antuérpia; outra pessoa fica gravemente ferida",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "esfaqueamento-antuerpia-seefhoek",
+      "texto": "Um homem de 36 anos morreu depois de ser esfaqueado no bairro de Seefhoek, em Antuérpia, confirmou a polícia. Em outro caso de agressão com faca na cidade, uma pessoa ficou gravemente ferida. O que motivou os dois casos ainda está sob investigação.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/19/steekincident-antwerpen-seefhoek.rss.xml",
+      "tituloOriginal": "Man (36) overleden na steekpartij in Antwerpse Seefhoek"
+    },
+    {
+      "titulo": "Explosão danifica porta de casa em Hoboken; suspeito de 19 anos é detido",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "explosao-hoboken",
+      "texto": "Durante a noite, Hoboken, perto de Antuérpia, voltou a ser alvo de um ataque com explosivos. A explosão danificou a porta de entrada de uma casa, mas ninguém ficou ferido. Um suspeito de 19 anos foi detido.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/20/explosie-hoboken.rss.xml",
+      "tituloOriginal": "Voordeur raakt beschadigd bij explosie in Hoboken, 19-jarige verdachte opgepakt"
+    },
+    {
+      "titulo": "Partidos belgas já preparam campanhas e listas para eventuais eleições",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "crise-governo-federal",
+      "texto": "Em público, relançar o Governo federal de Bart De Wever ou evitar eleições de outra forma continua como opção, mas no meio político quase ninguém acredita nesse milagre. Nos bastidores, os partidos já preparam campanhas e listas de candidatos, o que pode provocar uma dança das cadeiras no Governo flamengo.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/een-stoelendans-als-gevolg-hoe-elke-partij-achter-de-schermen-al-haar-campagneverhaal-en-kieslijsten-voorbereidt~a9afd5bd/",
+      "tituloOriginal": "Een stoelendans als gevolg? Hoe elke partij achter de schermen al haar campagneverhaal en kieslijsten voorbereidt"
+    },
+    {
+      "titulo": "Primeira semana das férias de Natal terá tempo instável, mas dia de Natal deve ser seco",
+      "categoria": "Tempo",
+      "crime": false,
+      "quente": false,
+      "assunto": "tempo-ferias-natal",
+      "texto": "A primeira semana das férias de Natal na Bélgica vai ter tempo instável, com alternância entre períodos secos e chuvosos. Ainda assim, o dia de Natal deve ficar, em grande parte, sem chuva.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/weernieuws/weerbericht~ac484c3e/",
+      "tituloOriginal": "Eerste week van kerstvakantie wordt wisselvallig: kerstdag blijft overwegend droog"
+    },
+    {
+      "titulo": "Compras em prestações no Natal: lojas cobram juros de até 16,5%",
+      "categoria": "Preços",
+      "crime": false,
+      "quente": false,
+      "assunto": "juros-cartoes-loja-natal",
+      "texto": "Nesta época, muitas lojas oferecem o pagamento de televisores ou máquinas de lavar em prestações mensais. Uma especialista em consumo concluiu que redes como Carrefour, MediaMarkt e Fnac cobram juros de até 16,5% nos seus cartões de loja, com grandes diferenças entre elas, e alerta para o risco de dívidas sem fim.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/tv-of-wasmachine-op-afbetaling-voor-kerst-consumentenexperte-waarschuwt-voor-rentes-tot-16-5-voor-je-het-weet-zit-je-met-een-doorlopende-schuld~ab03ac72/",
+      "tituloOriginal": "Tv of wasmachine op afbetaling voor kerst? Consumentenexperte waarschuwt voor rentes tot 16,5%: “Voor je het weet, zit je met een doorlopende schuld”"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-20-manha/00.jpg",
+    "cartoes/2026-12-20-manha/01.jpg",
+    "cartoes/2026-12-20-manha/02.jpg",
+    "cartoes/2026-12-20-manha/03.jpg",
+    "cartoes/2026-12-20-manha/04.jpg",
+    "cartoes/2026-12-20-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-20-manha-01.jpg",
+    "media/2026-12-20-manha-02.jpg",
+    "media/2026-12-20-manha-03.jpg",
+    "media/2026-12-20-manha-04.jpg",
+    "media/2026-12-20-manha-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da manhã na Bélgica · 20 de dezembro\n\n1. Homem de 36 anos morre esfaqueado em Antuérpia; outra pessoa fica gravemente ferida\nUm homem de 36 anos morreu depois de ser esfaqueado no bairro de Seefhoek, em Antuérpia, confirmou a polícia. Em outro caso de agressão com faca na cidade, uma pessoa ficou gravemente ferida. O que motivou os dois casos ainda está sob investigação.\nFonte: VRT NWS\n\n2. Explosão danifica porta de casa em Hoboken; suspeito de 19 anos é detido\nDurante a noite, Hoboken, perto de Antuérpia, voltou a ser alvo de um ataque com explosivos. A explosão danificou a porta de entrada de uma casa, mas ninguém ficou ferido. Um suspeito de 19 anos foi detido.\nFonte: VRT NWS\n\n3. Partidos belgas já preparam campanhas e listas para eventuais eleições\nEm público, relançar o Governo federal de Bart De Wever ou evitar eleições de outra forma continua como opção, mas no meio político quase ninguém acredita nesse milagre. Nos bastidores, os partidos já preparam campanhas e listas de candidatos, o que pode provocar uma dança das cadeiras no Governo flamengo.\nFonte: HLN\n\n4. Primeira semana das férias de Natal terá tempo instável, mas dia de Natal deve ser seco\nA primeira semana das férias de Natal na Bélgica vai ter tempo instável, com alternância entre períodos secos e chuvosos. Ainda assim, o dia de Natal deve ficar, em grande parte, sem chuva.\nFonte: HLN\n\n5. Compras em prestações no Natal: lojas cobram juros de até 16,5%\nNesta época, muitas lojas oferecem o pagamento de televisores ou máquinas de lavar em prestações mensais. Uma especialista em consumo concluiu que redes como Carrefour, MediaMarkt e Fnac cobram juros de até 16,5% nos seus cartões de loja, com grandes diferenças entre elas, e alerta para o risco de dívidas sem fim.\nFonte: HLN\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-20T07:03:59.120Z"
+}
