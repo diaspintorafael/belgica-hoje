@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-21-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Ministra Verlinden suspende por seis meses o chefe da administração federal da Justiça",
+      "categoria": "Justiça",
+      "crime": false,
+      "quente": true,
+      "assunto": "suspensao-chefe-spf-justica",
+      "texto": "A ministra da Justiça, Annelies Verlinden (CD&V), suspendeu por seis meses Geert De Poorter, que dirige a administração federal da Justiça, segundo uma nota interna enviada aos funcionários. No início do mês, ele foi indiciado numa investigação sobre possíveis irregularidades na sua nomeação.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/21/verlinden-geert-de-poorter-schorsing.rss.xml",
+      "tituloOriginal": "Minister Verlinden schorst topman FOD Justitie Geert De Poorter voor 6 maanden"
+    },
+    {
+      "titulo": "Ciberataque a fornecedor da IKEA expõe dados de 935 mil belgas",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "ciberataque-ikea",
+      "texto": "Um ciberataque contra uma empresa que presta serviços à IKEA expôs dados pessoais de clientes em vários países, incluindo 935 mil belgas, anunciou na segunda-feira o Ingka Group, a holding que controla a maioria das lojas da marca no mundo.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/monde/cyberattaque-visant-un-prestataire-dikea-les-donnees-de-935-000-belges-ont-fuite~aa4c0b87/",
+      "tituloOriginal": "Cyberattaque visant un prestataire d’IKEA: les données de 935.000 Belges ont fuité"
+    },
+    {
+      "titulo": "Bloqueio do MR pode exigir outra maioria para rever a Constituição e convocar eleições",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "mr-bloqueia-revisao-constituicao",
+      "texto": "Devido ao bloqueio do MR, pode ser necessária uma maioria alternativa para rever a Constituição e permitir novas eleições. Os liberais francófonos ainda esperam relançar a coligação Arizona, que está praticamente morta desde a renúncia do primeiro-ministro.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/politique-belge/2026/12/21/suite-au-blocage-du-mr-une-majorite-alternative-pourrait-etre-necessaire-pour-reviser-la-constitution-et-acter-le-retour-aux-urnes-MT5NVHGVBNH7VKLOFFYZX4WPEE/",
+      "tituloOriginal": "Suite au blocage du MR, une majorité alternative pourrait être nécessaire pour réviser la Constitution et acter le retour aux urnes"
+    },
+    {
+      "titulo": "Governo valão decide criar um gestor único para as redes de eletricidade e gás",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "gestor-unico-redes-energia-valonia",
+      "texto": "As redes de distribuição de eletricidade e de gás na região valã vão passar a ser exploradas por um único gestor. A decisão foi tomada pelo Governo valão, que optou por concentrar numa só entidade a gestão destas redes.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/politique-belge/2026/12/21/le-gouvernement-wallon-opte-pour-un-gestionnaire-de-reseau-de-distribution-unique-HOTF5WUCJVABRB6JZEQJPSWUAU/",
+      "tituloOriginal": "Le gouvernement wallon opte pour un gestionnaire de réseau de distribution unique"
+    },
+    {
+      "titulo": "Flandres vai dar às crianças pequenas vacina gratuita contra 20 tipos de pneumococos",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": false,
+      "assunto": "vacina-pneumococos-flandres",
+      "texto": "A partir da próxima primavera, as crianças pequenas na Flandres vão receber gratuitamente, no calendário básico de vacinação, uma nova vacina contra pneumococos, que protege contra 20 tipos em vez dos 13 atuais. O Governo flamengo aprovou a mudança, anunciou a ministra flamenga do Bem-Estar, Caroline Gennez (Vooruit).",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/21/nieuw-pneumokkenvaccin-tegen-20-types-gratis-vanaf-voorjaar-2027.rss.xml",
+      "tituloOriginal": "Vaccin tegen 20 types pneumokokken vanaf volgend voorjaar gratis voor jonge kinderen"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-21-noite/00.jpg",
+    "cartoes/2026-12-21-noite/01.jpg",
+    "cartoes/2026-12-21-noite/02.jpg",
+    "cartoes/2026-12-21-noite/03.jpg",
+    "cartoes/2026-12-21-noite/04.jpg",
+    "cartoes/2026-12-21-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-21-noite-01.jpg",
+    "media/2026-12-21-noite-02.jpg",
+    "media/2026-12-21-noite-03.jpg",
+    "media/2026-12-21-noite-04.jpg",
+    "media/2026-12-21-noite-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da noite na Bélgica · 21 de dezembro\n\n1. Ministra Verlinden suspende por seis meses o chefe da administração federal da Justiça\nA ministra da Justiça, Annelies Verlinden (CD&V), suspendeu por seis meses Geert De Poorter, que dirige a administração federal da Justiça, segundo uma nota interna enviada aos funcionários. No início do mês, ele foi indiciado numa investigação sobre possíveis irregularidades na sua nomeação.\nFonte: VRT NWS\n\n2. Ciberataque a fornecedor da IKEA expõe dados de 935 mil belgas\nUm ciberataque contra uma empresa que presta serviços à IKEA expôs dados pessoais de clientes em vários países, incluindo 935 mil belgas, anunciou na segunda-feira o Ingka Group, a holding que controla a maioria das lojas da marca no mundo.\nFonte: 7sur7\n\n3. Bloqueio do MR pode exigir outra maioria para rever a Constituição e convocar eleições\nDevido ao bloqueio do MR, pode ser necessária uma maioria alternativa para rever a Constituição e permitir novas eleições. Os liberais francófonos ainda esperam relançar a coligação Arizona, que está praticamente morta desde a renúncia do primeiro-ministro.\nFonte: La Libre\n\n4. Governo valão decide criar um gestor único para as redes de eletricidade e gás\nAs redes de distribuição de eletricidade e de gás na região valã vão passar a ser exploradas por um único gestor. A decisão foi tomada pelo Governo valão, que optou por concentrar numa só entidade a gestão destas redes.\nFonte: La Libre\n\n5. Flandres vai dar às crianças pequenas vacina gratuita contra 20 tipos de pneumococos\nA partir da próxima primavera, as crianças pequenas na Flandres vão receber gratuitamente, no calendário básico de vacinação, uma nova vacina contra pneumococos, que protege contra 20 tipos em vez dos 13 atuais. O Governo flamengo aprovou a mudança, anunciou a ministra flamenga do Bem-Estar, Caroline Gennez (Vooruit).\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-21T18:34:00.431Z"
+}
