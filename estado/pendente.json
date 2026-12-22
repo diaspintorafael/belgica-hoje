@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-22-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Bruxelas terá, pela primeira vez, militares em patrulha na noite de 31 de dezembro",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "militares-ano-novo-bruxelas",
+      "texto": "Pela primeira vez, militares vão patrulhar Bruxelas na passagem de ano. Serão mobilizados 25 militares adicionais para apoiar a polícia nas estações ferroviárias e de metrô e nos arredores. O ministro da Defesa, Theo Francken, diz que famílias e grupos de amigos não podem ser vítimas de violência ou intimidação.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/exclusief-defensie-zet-voor-het-eerst-militairen-in-tijdens-oudejaarsnacht-in-brussel-relschoppers-mogen-niet-langer-bepalen-hoe-duizenden-mensen-nieuwjaar-beleven~a15ee42d/",
+      "tituloOriginal": "EXCLUSIEF. Defensie zet voor het eerst militairen in tijdens oudejaarsnacht in Brussel: “Relschoppers mogen niet langer bepalen hoe duizenden mensen Nieuwjaar beleven”"
+    },
+    {
+      "titulo": "Poder de compra dos belgas tem em 2026 a maior queda em 30 anos",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": true,
+      "assunto": "poder-de-compra-belgas",
+      "texto": "O rendimento real das famílias belgas, ou seja, descontada a inflação, caiu 1,4% em 2026. É a maior queda do poder de compra em 30 anos. O recuo deve-se à forte subida dos preços da energia e às medidas do Governo federal, formado pela coligação conhecida como \"Arizona\".",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/le-pouvoir-d-achat-des-belges-n-a-jamais-autant-chute-en-30-ans-11833616",
+      "tituloOriginal": "Le pouvoir d'achat des Belges n'a jamais autant chuté en 30 ans"
+    },
+    {
+      "titulo": "Farmácias vão entregar o número exato de comprimidos de antibiótico a partir de janeiro",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": false,
+      "assunto": "antibioticos-dose-exata",
+      "texto": "A partir de 1 de janeiro, as farmácias deixam de entregar a caixa inteira de antibióticos e dão apenas o número exato de comprimidos necessários. A medida visa reduzir o consumo e a resistência a estes medicamentos. Os farmacêuticos aprovam a intenção, mas alertam para muito trabalho extra.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/21/vanaf-1-januari-geeft-apotheker-enkel-nog-voorgeschreven-aantal.rss.xml",
+      "tituloOriginal": "Vanaf 1 januari krijg je alleen nog exact aantal pillen antibiotica mee: apothekers bang voor rompslomp"
+    },
+    {
+      "titulo": "Um terço dos desempregados que perderam o subsídio em Bruxelas saiu do radar",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "fim-subsidio-desemprego-bruxelas",
+      "texto": "Mais de 27 mil habitantes de Bruxelas perderam o subsídio de desemprego na primeira metade do ano. Desses, 34% saíram do radar, ou seja, deixou de haver informação sobre a sua situação. O caso já é descrito como uma \"bomba-relógio\".",
+      "fonte": "Bruzz",
+      "link": "https://www.bruzz.be/en/node/219870",
+      "tituloOriginal": "Een op drie werklozen die uitkering verloren, verdween van de radar: ‘Tikkende tijdbom’"
+    },
+    {
+      "titulo": "Ciberataques: Securex avisa clientes de possível roubo de 13 mil arquivos",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "ciberataque-securex",
+      "texto": "A Securex, empresa de recursos humanos, alertou os clientes para um incidente informático em que podem ter sido roubados 13 mil arquivos. Foram ainda roubados dados de milhares de clientes da Tadaam. No fim de semana, uma onda de ciberataques atingiu o fisco, a Bpost, o Carrefour, a Eurostar e o banco Argenta.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/securex-waarschuwt-klanten-na-cyberincident-mogelijk-13-000-bestanden-gestolen-gegevens-duizenden-tadaam-klanten-buitgemaakt~a2c440ea/",
+      "tituloOriginal": "Securex waarschuwt klanten na cyberincident: mogelijk 13.000 bestanden gestolen - Gegevens duizenden Tadaam-klanten buitgemaakt"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-22-manha/00.jpg",
+    "cartoes/2026-12-22-manha/01.jpg",
+    "cartoes/2026-12-22-manha/02.jpg",
+    "cartoes/2026-12-22-manha/03.jpg",
+    "cartoes/2026-12-22-manha/04.jpg",
+    "cartoes/2026-12-22-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-22-manha-01.jpg",
+    "media/2026-12-22-manha-02.jpg",
+    "media/2026-12-22-manha-03.jpg",
+    "media/2026-12-22-manha-04.jpg",
+    "media/2026-12-22-manha-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da manhã na Bélgica · 22 de dezembro\n\n1. Bruxelas terá, pela primeira vez, militares em patrulha na noite de 31 de dezembro\nPela primeira vez, militares vão patrulhar Bruxelas na passagem de ano. Serão mobilizados 25 militares adicionais para apoiar a polícia nas estações ferroviárias e de metrô e nos arredores. O ministro da Defesa, Theo Francken, diz que famílias e grupos de amigos não podem ser vítimas de violência ou intimidação.\nFonte: HLN\n\n2. Poder de compra dos belgas tem em 2026 a maior queda em 30 anos\nO rendimento real das famílias belgas, ou seja, descontada a inflação, caiu 1,4% em 2026. É a maior queda do poder de compra em 30 anos. O recuo deve-se à forte subida dos preços da energia e às medidas do Governo federal, formado pela coligação conhecida como \"Arizona\".\nFonte: RTBF\n\n3. Farmácias vão entregar o número exato de comprimidos de antibiótico a partir de janeiro\nA partir de 1 de janeiro, as farmácias deixam de entregar a caixa inteira de antibióticos e dão apenas o número exato de comprimidos necessários. A medida visa reduzir o consumo e a resistência a estes medicamentos. Os farmacêuticos aprovam a intenção, mas alertam para muito trabalho extra.\nFonte: VRT NWS\n\n4. Um terço dos desempregados que perderam o subsídio em Bruxelas saiu do radar\nMais de 27 mil habitantes de Bruxelas perderam o subsídio de desemprego na primeira metade do ano. Desses, 34% saíram do radar, ou seja, deixou de haver informação sobre a sua situação. O caso já é descrito como uma \"bomba-relógio\".\nFonte: Bruzz\n\n5. Ciberataques: Securex avisa clientes de possível roubo de 13 mil arquivos\nA Securex, empresa de recursos humanos, alertou os clientes para um incidente informático em que podem ter sido roubados 13 mil arquivos. Foram ainda roubados dados de milhares de clientes da Tadaam. No fim de semana, uma onda de ciberataques atingiu o fisco, a Bpost, o Carrefour, a Eurostar e o banco Argenta.\nFonte: HLN\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-22T07:02:56.786Z"
+}
