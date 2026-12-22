@@ -35,13 +35,22 @@ function abrir() {
 
 async function pedirToken(params) {
   const { key, secret } = credenciais();
-  const r = await fetch(`${API}/v2/oauth/token/`, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded", "Cache-Control": "no-cache" },
-    body: new URLSearchParams({ client_key: key, client_secret: secret, ...params }),
-    signal: AbortSignal.timeout(30_000),
-  });
-  const j = await r.json();
+  // O TikTok às vezes responde com uma página HTML de erro: tenta até 5 vezes.
+  let j;
+  for (let t = 1; ; t++) {
+    const r = await fetch(`${API}/v2/oauth/token/`, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded", "Cache-Control": "no-cache" },
+      body: new URLSearchParams({ client_key: key, client_secret: secret, ...params }),
+      signal: AbortSignal.timeout(30_000),
+    });
+    const texto = await r.text();
+    try { j = JSON.parse(texto); break; } catch {
+      if (t >= 5) throw new Error(`TikTok (token) respondeu ${r.status}: ${texto.slice(0, 200)}`);
+      console.log(`TikTok (token) respondeu ${r.status} sem JSON; nova tentativa daqui a ${t * 20} s.`);
+      await new Promise((res) => setTimeout(res, t * 20_000));
+    }
+  }
   if (!j.access_token) throw new Error(`TikTok (token): ${j.error_description || j.error || JSON.stringify(j).slice(0, 300)}`);
   return j;
 }
