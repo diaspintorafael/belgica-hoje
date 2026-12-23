@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-23-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Rei Filipe reescreve discurso de Natal após a queda do Governo",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "discurso-natal-rei",
+      "texto": "O rei Filipe teve de reescrever o discurso de Natal por causa da queda do Governo de Bart De Wever. O primeiro-ministro releu e aprovou o texto. A mensagem será transmitida na televisão na tarde de quinta-feira e é vista como a mais importante do rei em vários anos.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/monarchies/le-discours-de-noel-du-roi-chamboule-par-la-chute-de-larizona-de-wever-a-relu-et-approuve-le-texte~ac72ebea/",
+      "tituloOriginal": "Le discours de Noël du Roi chamboulé par la chute de l’Arizona: “De Wever a relu et approuvé le texte”"
+    },
+    {
+      "titulo": "Fuga de dados atinge também dois comerciantes de ouro belgas",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "ciberataques-comerciantes-ouro",
+      "texto": "Dois comerciantes de ouro belgas também sofreram fugas de dados, e os clientes são aconselhados a não deixar entrar visitantes inesperados. A onda de ciberataques do fim de semana atingiu ainda, entre outros, o fisco, a empresa postal bpost, os supermercados Carrefour, a Eurostar e o banco Argenta.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/ook-datalekken-bij-twee-belgische-goudhandelaars-klanten-krijgen-de-raad-geen-onverwachte-bezoekers-binnen-te-laten~a2c440ea/",
+      "tituloOriginal": "Ook datalekken bij twee Belgische goudhandelaars: klanten krijgen de raad geen onverwachte bezoekers binnen te laten"
+    },
+    {
+      "titulo": "Dois produtos de pimenta retirados da venda por possíveis sementes tóxicas",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": false,
+      "assunto": "retirada-pimenta-sementes-toxicas",
+      "texto": "A empresa Partner Spirits retirou da venda uma pimenta-rosa da marca Regional, que pode conter sementes tóxicas da planta Abrus precatorius, não autorizada. Na terça-feira, já tinha sido retirado, pelo mesmo motivo, o produto “Cinco pimientas grand moulin”, da marca Dani. Há risco de convulsões.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/des-convulsions-possibles-deux-produits-retires-de-la-vente-en-raison-de-graines-toxiques~afe6706e/",
+      "tituloOriginal": "“Des convulsions possibles” : deux produits retirés de la vente en raison de graines toxiques"
+    },
+    {
+      "titulo": "Bruxelas aprova licença para a nova linha 15 do tram",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "tram-15-bruxelas",
+      "texto": "A futura linha 15 do tram de Bruxelas já tem licença urbanística, anunciou nesta quarta-feira a secretária de Estado do Urbanismo da região, Audrey Henry. O percurso vai ligar Belgica à estação Gare du Nord, com passagem por Tour & Taxis. As primeiras ideias para esta ligação surgiram em 2008.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/un-permis-durbanisme-delivre-pour-une-nouvelle-ligne-de-tram-a-bruxelles~aa713aa0/",
+      "tituloOriginal": "Un permis d’urbanisme délivré pour une nouvelle ligne de tram à Bruxelles"
+    },
+    {
+      "titulo": "Governo prolonga por um ano o contrato de gestão da bpost",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "contrato-gestao-bpost",
+      "texto": "O contrato de gestão da empresa postal bpost, que terminava a 31 de dezembro, foi prolongado por um ano e vai vigorar em 2027. A decisão saiu do Conselho de Ministros desta quarta-feira. As negociações para um novo contrato não foram concluídas porque o Governo está limitado aos assuntos correntes.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/politique-belge/2026/12/23/affaires-courantes-le-contrat-de-gestion-de-bpost-prolonge-en-2027-CKFED3XPSJCCFM47VXJ6LJP7PM/",
+      "tituloOriginal": "Affaires courantes: le contrat de gestion de bpost prolongé en 2027"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-23-noite/00.jpg",
+    "cartoes/2026-12-23-noite/01.jpg",
+    "cartoes/2026-12-23-noite/02.jpg",
+    "cartoes/2026-12-23-noite/03.jpg",
+    "cartoes/2026-12-23-noite/04.jpg",
+    "cartoes/2026-12-23-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-23-noite-01.jpg",
+    "media/2026-12-23-noite-02.jpg",
+    "media/2026-12-23-noite-03.jpg",
+    "media/2026-12-23-noite-04.jpg",
+    "media/2026-12-23-noite-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da noite na Bélgica · 23 de dezembro\n\n1. Rei Filipe reescreve discurso de Natal após a queda do Governo\nO rei Filipe teve de reescrever o discurso de Natal por causa da queda do Governo de Bart De Wever. O primeiro-ministro releu e aprovou o texto. A mensagem será transmitida na televisão na tarde de quinta-feira e é vista como a mais importante do rei em vários anos.\nFonte: 7sur7\n\n2. Fuga de dados atinge também dois comerciantes de ouro belgas\nDois comerciantes de ouro belgas também sofreram fugas de dados, e os clientes são aconselhados a não deixar entrar visitantes inesperados. A onda de ciberataques do fim de semana atingiu ainda, entre outros, o fisco, a empresa postal bpost, os supermercados Carrefour, a Eurostar e o banco Argenta.\nFonte: HLN\n\n3. Dois produtos de pimenta retirados da venda por possíveis sementes tóxicas\nA empresa Partner Spirits retirou da venda uma pimenta-rosa da marca Regional, que pode conter sementes tóxicas da planta Abrus precatorius, não autorizada. Na terça-feira, já tinha sido retirado, pelo mesmo motivo, o produto “Cinco pimientas grand moulin”, da marca Dani. Há risco de convulsões.\nFonte: 7sur7\n\n4. Bruxelas aprova licença para a nova linha 15 do tram\nA futura linha 15 do tram de Bruxelas já tem licença urbanística, anunciou nesta quarta-feira a secretária de Estado do Urbanismo da região, Audrey Henry. O percurso vai ligar Belgica à estação Gare du Nord, com passagem por Tour & Taxis. As primeiras ideias para esta ligação surgiram em 2008.\nFonte: 7sur7\n\n5. Governo prolonga por um ano o contrato de gestão da bpost\nO contrato de gestão da empresa postal bpost, que terminava a 31 de dezembro, foi prolongado por um ano e vai vigorar em 2027. A decisão saiu do Conselho de Ministros desta quarta-feira. As negociações para um novo contrato não foram concluídas porque o Governo está limitado aos assuntos correntes.\nFonte: La Libre\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-23T18:32:52.693Z"
+}
