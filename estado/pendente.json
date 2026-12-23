@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-23-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Inflação sobe para 5,15% e salários de empregados de escritório aumentam 4,35% em janeiro",
+      "categoria": "Preços",
+      "crime": false,
+      "quente": true,
+      "assunto": "inflacao-indexacao-salarios-dezembro",
+      "texto": "Mais de um milhão de trabalhadores do setor privado terão aumento automático em 1 de janeiro, com percentagens que variam conforme o setor. A inflação de dezembro também ultrapassou o limiar que faz subir os salários da função pública e os benefícios sociais, que aumentarão 2% em março de 2027.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/mijn-geld/inflatie-stijgt-in-december-naar-5-15-procent-lonen-bedienden-stijgen-in-januari-met-4-35-procent~a16a6724/",
+      "tituloOriginal": "Inflatie stijgt in december naar 5,15 procent: lonen bedienden stijgen in januari met 4,35 procent"
+    },
+    {
+      "titulo": "Pais de recém-nascidos devem ter mais cinco dias de licença por filho a partir de abril",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "credito-familiar-cinco-dias",
+      "texto": "O Conselho de Ministros aprovou em segunda leitura um crédito familiar de cinco dias de licença por filho. Os dias extras poderão ser usados no primeiro ano após o nascimento e somam-se às licenças que já existem. A medida deverá estar disponível a partir de abril de 2027.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/bientot-cinq-jours-de-conge-supplementaires-pour-les-jeunes-parents-ce-quil-faut-savoir~a79469b3/",
+      "tituloOriginal": "Bientôt cinq jours de congé supplémentaires pour les jeunes parents: ce qu’il faut savoir"
+    },
+    {
+      "titulo": "Bancos arriscam multa de até 250 mil euros se faltarem caixas automáticos",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "caixas-multibanco-multas-bancos",
+      "texto": "Uma nova lei protege o acesso a dinheiro vivo em toda a Bélgica. Nas cidades, deve haver um caixa automático a uma distância máxima de 2 km; nas zonas rurais, de 5 km. Os bancos que não cumprirem as regras podem ser multados em até 250 mil euros.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/23/nieuwe-wet-voor-beschermt-toegang-tot-cash.rss.xml",
+      "tituloOriginal": "Niet genoeg geldautomaten in de buurt? Banken riskeren boete tot 250.000 euro"
+    },
+    {
+      "titulo": "Sindicatos pedem a anulação da lei que generaliza os flexi-jobs",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "flexi-jobs-recurso-tribunal-constitucional",
+      "texto": "Os sindicatos CSC, FGTB e Synova pediram nesta quarta-feira ao Tribunal Constitucional a anulação da lei que generaliza os flexi-jobs (empregos flexíveis). Dizem que a medida vai desestabilizar o mercado de trabalho, agravar as desigualdades entre trabalhadores e fragilizar o financiamento da segurança social.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/pourquoi-les-syndicats-veulent-faire-annuler-la-loi-generalisant-les-flexi-jobs~af3a379c/",
+      "tituloOriginal": "Pourquoi les syndicats veulent faire annuler la loi généralisant les flexi-jobs"
+    },
+    {
+      "titulo": "Linha ferroviária Arlon-Luxemburgo ficará fechada durante cinco semanas em 2027",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "obras-linha-arlon-luxemburgo-2027",
+      "texto": "As viagens ferroviárias entre a Bélgica e o Luxemburgo serão muito afetadas por obras em 2027. A ligação entre Arlon e Luxemburgo ficará totalmente interrompida durante cinco semanas e parcialmente fechada durante outras oito.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/luxembourg/2026/12/24/ligne-arlon-luxembourg-2027-lannee-de-tous-les-chantiers-QGVKVR4MPRHXDGJY7NI64JBKBM/",
+      "tituloOriginal": "Ligne Arlon-Luxembourg : 2027, l’année de tous les chantiers"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-23-meio-dia/00.jpg",
+    "cartoes/2026-12-23-meio-dia/01.jpg",
+    "cartoes/2026-12-23-meio-dia/02.jpg",
+    "cartoes/2026-12-23-meio-dia/03.jpg",
+    "cartoes/2026-12-23-meio-dia/04.jpg",
+    "cartoes/2026-12-23-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-23-meio-dia-01.jpg",
+    "media/2026-12-23-meio-dia-02.jpg",
+    "media/2026-12-23-meio-dia-03.jpg",
+    "media/2026-12-23-meio-dia-04.jpg",
+    "media/2026-12-23-meio-dia-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias do meio-dia na Bélgica · 23 de dezembro\n\n1. Inflação sobe para 5,15% e salários de empregados de escritório aumentam 4,35% em janeiro\nMais de um milhão de trabalhadores do setor privado terão aumento automático em 1 de janeiro, com percentagens que variam conforme o setor. A inflação de dezembro também ultrapassou o limiar que faz subir os salários da função pública e os benefícios sociais, que aumentarão 2% em março de 2027.\nFonte: HLN\n\n2. Pais de recém-nascidos devem ter mais cinco dias de licença por filho a partir de abril\nO Conselho de Ministros aprovou em segunda leitura um crédito familiar de cinco dias de licença por filho. Os dias extras poderão ser usados no primeiro ano após o nascimento e somam-se às licenças que já existem. A medida deverá estar disponível a partir de abril de 2027.\nFonte: 7sur7\n\n3. Bancos arriscam multa de até 250 mil euros se faltarem caixas automáticos\nUma nova lei protege o acesso a dinheiro vivo em toda a Bélgica. Nas cidades, deve haver um caixa automático a uma distância máxima de 2 km; nas zonas rurais, de 5 km. Os bancos que não cumprirem as regras podem ser multados em até 250 mil euros.\nFonte: VRT NWS\n\n4. Sindicatos pedem a anulação da lei que generaliza os flexi-jobs\nOs sindicatos CSC, FGTB e Synova pediram nesta quarta-feira ao Tribunal Constitucional a anulação da lei que generaliza os flexi-jobs (empregos flexíveis). Dizem que a medida vai desestabilizar o mercado de trabalho, agravar as desigualdades entre trabalhadores e fragilizar o financiamento da segurança social.\nFonte: 7sur7\n\n5. Linha ferroviária Arlon-Luxemburgo ficará fechada durante cinco semanas em 2027\nAs viagens ferroviárias entre a Bélgica e o Luxemburgo serão muito afetadas por obras em 2027. A ligação entre Arlon e Luxemburgo ficará totalmente interrompida durante cinco semanas e parcialmente fechada durante outras oito.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-23T11:33:01.818Z"
+}
