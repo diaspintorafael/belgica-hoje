@@ -1,0 +1,82 @@
+{
+  "lote": "2026-12-24-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Empresas belgas de defesa avisadas de ameaça iminente; nível de alerta sobe",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "ameaca-empresas-defesa",
+      "texto": "Os serviços secretos militares avisaram as empresas belgas do setor da defesa de uma ameaça iminente. A informação consta de um comunicado enviado a 153 empresas pela associação empresarial Agoria. O OCAM, órgão belga que avalia o nível de ameaça, elevou o alerta para alguns locais industriais.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/menace-imminente-sur-le-secteur-de-la-defense-le-niveau-dalerte-releve~a34aa579/",
+      "tituloOriginal": "Menace imminente sur le secteur de la défense: le niveau d’alerte relevé"
+    },
+    {
+      "titulo": "Proximus pede atenção aos clientes após incidente de segurança no site",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "incidente-seguranca-proximus",
+      "texto": "O site da Proximus sofreu na terça-feira um incidente de cibersegurança, identificado e resolvido no mesmo dia, informou a empresa nesta quinta-feira. A operadora de telecomunicações publicou um aviso nas suas páginas na internet para alertar o público e apela à vigilância.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/economie/proximus-appelle-a-la-vigilance-apres-un-incident-de-securite-sur-son-site-internet~af0d5b3f/",
+      "tituloOriginal": "Proximus appelle à la vigilance après un incident de sécurité sur son site internet"
+    },
+    {
+      "titulo": "EUA querem usar a Bélgica como porta de entrada para vender gás à Europa",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "gas-americano-belgica",
+      "texto": "Os Estados Unidos querem vender à Europa 42 mil milhões de euros (42 bilhões) de gás natural liquefeito nos próximos 13 anos, com entrada pela Bélgica. O plano foi noticiado pelo Financial Times, com base numa entrevista com o embaixador americano no país, Bill White. Por enquanto, não há acordo fechado.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/42-milliards-deuros-la-belgique-au-coeur-du-plan-americain-pour-fournir-du-gaz-a-leurope~acb0a23b/",
+      "tituloOriginal": "42 milliards d’euros: la Belgique au cœur du plan américain pour fournir du gaz à l’Europe"
+    },
+    {
+      "titulo": "Campanha solidária \"De Warmste Week\" arrecada mais de 8,7 milhões de euros",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "de-warmste-week-2026",
+      "texto": "A campanha solidária flamenga \"De Warmste Week\" (\"A Semana Mais Calorosa\") arrecadou este ano 8.743.360 euros. O dinheiro vai apoiar 216 projetos ligados ao tema desta edição, um lar acolhedor para todos. Durante a semana, aumentou também muito o interesse pelo acolhimento familiar.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/mechelen/een-warme-thuis-voor-iedereen-de-warmste-week-brengt-dit-jaar-8-743-360-euro-op~vaa5a65ef/",
+      "tituloOriginal": "Een warme thuis voor iedereen: ‘De Warmste Week’ brengt dit jaar 8.743.360 euro op"
+    },
+    {
+      "titulo": "Suspeito de duplo homicídio em Rotterdam é detido em Turnhout",
+      "categoria": "Justiça",
+      "crime": true,
+      "quente": false,
+      "assunto": "detencao-turnhout-duplo-homicidio-roterda",
+      "texto": "A polícia belga deteve na tarde desta quinta-feira, em Turnhout, um homem de 29 anos suspeito de envolvimento no recente duplo homicídio em Rotterdam, nos Países Baixos. A detenção foi feita a pedido da polícia daquela cidade, informou a polícia neerlandesa.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/nieuws/politie-pakt-in-turnhout-man-29-op-vanwege-dubbele-moord-in-nederland~a7310a6a/",
+      "tituloOriginal": "Politie pakt in Turnhout man (29) op vanwege dubbele moord in Nederland"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-24-noite/00.jpg",
+    "cartoes/2026-12-24-noite/01.jpg",
+    "cartoes/2026-12-24-noite/02.jpg",
+    "cartoes/2026-12-24-noite/03.jpg",
+    "cartoes/2026-12-24-noite/04.jpg",
+    "cartoes/2026-12-24-noite/05.jpg",
+    "cartoes/2026-12-24-noite/06.jpg"
+  ],
+  "stories": [
+    "media/2026-12-24-noite-01.jpg",
+    "media/2026-12-24-noite-02.jpg",
+    "media/2026-12-24-noite-03.jpg",
+    "media/2026-12-24-noite-04.jpg",
+    "media/2026-12-24-noite-05.jpg",
+    "media/2026-12-24-noite-06.jpg"
+  ],
+  "promo": true,
+  "legenda": "As notícias da noite na Bélgica · 24 de dezembro\n\n1. Empresas belgas de defesa avisadas de ameaça iminente; nível de alerta sobe\nOs serviços secretos militares avisaram as empresas belgas do setor da defesa de uma ameaça iminente. A informação consta de um comunicado enviado a 153 empresas pela associação empresarial Agoria. O OCAM, órgão belga que avalia o nível de ameaça, elevou o alerta para alguns locais industriais.\nFonte: 7sur7\n\n2. Proximus pede atenção aos clientes após incidente de segurança no site\nO site da Proximus sofreu na terça-feira um incidente de cibersegurança, identificado e resolvido no mesmo dia, informou a empresa nesta quinta-feira. A operadora de telecomunicações publicou um aviso nas suas páginas na internet para alertar o público e apela à vigilância.\nFonte: 7sur7\n\n3. EUA querem usar a Bélgica como porta de entrada para vender gás à Europa\nOs Estados Unidos querem vender à Europa 42 mil milhões de euros (42 bilhões) de gás natural liquefeito nos próximos 13 anos, com entrada pela Bélgica. O plano foi noticiado pelo Financial Times, com base numa entrevista com o embaixador americano no país, Bill White. Por enquanto, não há acordo fechado.\nFonte: 7sur7\n\n4. Campanha solidária \"De Warmste Week\" arrecada mais de 8,7 milhões de euros\nA campanha solidária flamenga \"De Warmste Week\" (\"A Semana Mais Calorosa\") arrecadou este ano 8.743.360 euros. O dinheiro vai apoiar 216 projetos ligados ao tema desta edição, um lar acolhedor para todos. Durante a semana, aumentou também muito o interesse pelo acolhimento familiar.\nFonte: HLN\n\n5. Suspeito de duplo homicídio em Rotterdam é detido em Turnhout\nA polícia belga deteve na tarde desta quinta-feira, em Turnhout, um homem de 29 anos suspeito de envolvimento no recente duplo homicídio em Rotterdam, nos Países Baixos. A detenção foi feita a pedido da polícia daquela cidade, informou a polícia neerlandesa.\nFonte: HLN\n\nEm breve haverá uma app para portugueses na Bélgica: portugueses.be\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-24T18:32:46.768Z"
+}
