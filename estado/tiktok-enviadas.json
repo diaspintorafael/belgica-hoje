@@ -274,7 +274,12 @@
     "2026-12-24-meio-dia-2",
     "2026-12-24-meio-dia-3",
     "2026-12-24-meio-dia-4",
-    "2026-12-24-meio-dia-5"
+    "2026-12-24-meio-dia-5",
+    "2026-12-24-noite-1",
+    "2026-12-24-noite-2",
+    "2026-12-24-noite-3",
+    "2026-12-24-noite-4",
+    "2026-12-24-noite-5"
   ],
   "lotes": [
     {
@@ -648,6 +653,13 @@
       "publish_id": "v_inbox_url~v2.7722832761576359958",
       "estado": "SEND_TO_USER_INBOX",
       "data": "2026-12-24T11:36:11.588Z"
+    },
+    {
+      "lote": "2026-12-24-noite",
+      "noticias": 5,
+      "publish_id": "v_inbox_url~v2.7722940786531764246",
+      "estado": "SEND_TO_USER_INBOX",
+      "data": "2026-12-24T18:35:59.729Z"
     }
   ]
 }
