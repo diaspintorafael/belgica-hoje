@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-24-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Eurostar anuncia por engano a 1.800 clientes o cancelamento da viagem",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": true,
+      "assunto": "eurostar-emails-cancelamento",
+      "texto": "Cerca de 1.800 clientes da Eurostar com viagens marcadas até novembro do próximo ano receberam por engano um e-mail que anunciava o cancelamento do bilhete. A operadora ferroviária de alta velocidade atribui o erro a um \"problema técnico\". Nesta quinta-feira, há 27 reservas afetadas.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/societe/2026/12/24/pourquoi-ce-message-dannulation-de-voyage-recu-par-de-nombreux-clients-eurostar-ce-jeudi-3YKGNMRHHRG5JEODAIVS6WXN2M/",
+      "tituloOriginal": "Pourquoi ce message d'annulation de voyage reçu par de nombreux clients Eurostar ce jeudi ?"
+    },
+    {
+      "titulo": "Bruxelas proíbe trotinetes elétricas na noite de 31 de dezembro",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "trotinetes-proibidas-31-dezembro-bruxelas",
+      "texto": "As trotinetes (ou patinetes) elétricas particulares ficam proibidas de circular em toda a Região de Bruxelas-Capital na noite da passagem de ano. O ministro-presidente da Região, Boris Dilliès, assinou a proibição nesta quinta-feira, segundo a safe.brussels, organismo regional de prevenção e segurança.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/les-trottinettes-electriques-interdites-a-bruxelles-pour-le-reveillon-du-nouvel-an~a6f032925/",
+      "tituloOriginal": "Les trottinettes électriques interdites à Bruxelles pour le réveillon du Nouvel An"
+    },
+    {
+      "titulo": "Ciberataque a fornecedor do Europabank atinge dados de 20 mil clientes",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "ciberataque-europabank",
+      "texto": "O Europabank, banco do grupo Crelan, anunciou nesta quinta-feira que a Basware, empresa externa que trata das suas faturas, sofreu um incidente de segurança. No ciberataque, foram consultados dados de 20 mil clientes do banco.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/europabank-victime-a-son-tour-dune-cyberattaque-les-donnees-de-20-000-clients-consultees~a2e78ff4/",
+      "tituloOriginal": "Europabank victime à son tour d’une cyberattaque: les données de 20.000 clients consultées"
+    },
+    {
+      "titulo": "Zeebrugge recebe os últimos navios com gás natural liquefeito da Rússia",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "fim-gas-russo-zeebrugge",
+      "texto": "Os dois últimos navios com gás natural liquefeito russo descarregam nesta quinta-feira no porto de Zeebrugge. A partir de 1 de janeiro, a Europa proíbe a importação deste gás, o que retira ao presidente Putin uma fonte muito importante de receitas para financiar a guerra contra a Ucrânia.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/22/laatste-russisch-gas-in-zeebrugge-europa-stopt-met-invoer-van-r.rss.xml",
+      "tituloOriginal": "Laatste schepen met gas uit Rusland meren aan in Zeebrugge: Europa stopt met invoer van Russisch LNG"
+    },
+    {
+      "titulo": "Aceitação de dinheiro vivo motiva 14 inspeções por dia no comércio belga",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "controlos-pagamento-dinheiro-lojas",
+      "texto": "Os inspetores do Ministério da Economia belga verificam, em média, 14 vezes por dia se o comércio aceita pagamentos em dinheiro vivo. A Unizo, organização de empresários, pede mais flexibilidade e chama o Estado de \"hipócrita\". Já a associação de consumidores Testachats considera as inspeções justificadas.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/unizo-noemt-overheid-hypocriet-over-cashcontroles-testaankoop-verdedigt-strenge-aanpak~a89ba2b8/",
+      "tituloOriginal": "Unizo noemt overheid “hypocriet” over cashcontroles, Testaankoop verdedigt strenge aanpak"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-24-meio-dia/00.jpg",
+    "cartoes/2026-12-24-meio-dia/01.jpg",
+    "cartoes/2026-12-24-meio-dia/02.jpg",
+    "cartoes/2026-12-24-meio-dia/03.jpg",
+    "cartoes/2026-12-24-meio-dia/04.jpg",
+    "cartoes/2026-12-24-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-24-meio-dia-01.jpg",
+    "media/2026-12-24-meio-dia-02.jpg",
+    "media/2026-12-24-meio-dia-03.jpg",
+    "media/2026-12-24-meio-dia-04.jpg",
+    "media/2026-12-24-meio-dia-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias do meio-dia na Bélgica · 24 de dezembro\n\n1. Eurostar anuncia por engano a 1.800 clientes o cancelamento da viagem\nCerca de 1.800 clientes da Eurostar com viagens marcadas até novembro do próximo ano receberam por engano um e-mail que anunciava o cancelamento do bilhete. A operadora ferroviária de alta velocidade atribui o erro a um \"problema técnico\". Nesta quinta-feira, há 27 reservas afetadas.\nFonte: DH\n\n2. Bruxelas proíbe trotinetes elétricas na noite de 31 de dezembro\nAs trotinetes (ou patinetes) elétricas particulares ficam proibidas de circular em toda a Região de Bruxelas-Capital na noite da passagem de ano. O ministro-presidente da Região, Boris Dilliès, assinou a proibição nesta quinta-feira, segundo a safe.brussels, organismo regional de prevenção e segurança.\nFonte: 7sur7\n\n3. Ciberataque a fornecedor do Europabank atinge dados de 20 mil clientes\nO Europabank, banco do grupo Crelan, anunciou nesta quinta-feira que a Basware, empresa externa que trata das suas faturas, sofreu um incidente de segurança. No ciberataque, foram consultados dados de 20 mil clientes do banco.\nFonte: 7sur7\n\n4. Zeebrugge recebe os últimos navios com gás natural liquefeito da Rússia\nOs dois últimos navios com gás natural liquefeito russo descarregam nesta quinta-feira no porto de Zeebrugge. A partir de 1 de janeiro, a Europa proíbe a importação deste gás, o que retira ao presidente Putin uma fonte muito importante de receitas para financiar a guerra contra a Ucrânia.\nFonte: VRT NWS\n\n5. Aceitação de dinheiro vivo motiva 14 inspeções por dia no comércio belga\nOs inspetores do Ministério da Economia belga verificam, em média, 14 vezes por dia se o comércio aceita pagamentos em dinheiro vivo. A Unizo, organização de empresários, pede mais flexibilidade e chama o Estado de \"hipócrita\". Já a associação de consumidores Testachats considera as inspeções justificadas.\nFonte: HLN\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-24T11:32:50.269Z"
+}
