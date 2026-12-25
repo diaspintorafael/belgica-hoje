@@ -1,0 +1,67 @@
+{
+  "lote": "2026-12-25-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Ameaça às empresas de defesa vai agravar-se em 2027, avisa ministro Francken",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "ameaca-empresas-defesa",
+      "texto": "O ministro da Defesa, Theo Francken, afirma que a ameaça de sabotagem contra empresas belgas do setor não é um caso isolado e vai agravar-se nos próximos meses. Segundo o ministro, faz parte de uma estratégia russa para desestabilizar a Europa. O alerta tinha sido lançado pelos serviços secretos militares.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/francken-revient-sur-les-menaces-contre-les-entreprises-de-defense-la-situation-ne-fera-que-sintensifier-en-2027~a8aab98f/",
+      "tituloOriginal": "Francken revient sur les menaces contre les entreprises de défense: “La situation ne fera que s’intensifier en 2027”"
+    },
+    {
+      "titulo": "Francken confirma ligação entre contrato de mísseis e compra de mais 11 caças F-35",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "f-35-misseis-amraam",
+      "texto": "O ministro da Defesa, Theo Francken, confirmou esta sexta-feira que o contrato dos mísseis AMRAAM está ligado à compra de mais 11 caças F-35. A empresa belga de armamento FN arrisca-se a perder um grande negócio: numa mensagem no X, o ministro avisou que há empresas de países aliados prontas para aproveitar a oportunidade.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/pression-sur-la-belgique-pour-lachat-de-f-35-la-fn-risque-de-voir-un-gros-marche-lui-passer-sous-le-nez~aac652e9/",
+      "tituloOriginal": "Pression sur la Belgique pour l’achat de F-35: la FN risque de voir un gros marché lui passer sous le nez"
+    },
+    {
+      "titulo": "Colisão em passagem de nível faz um morto e interrompe linha entre Gante e Lokeren",
+      "categoria": "Transportes",
+      "crime": true,
+      "quente": false,
+      "assunto": "acidente-comboio-destelbergen",
+      "texto": "Uma pessoa morreu esta sexta-feira, pouco antes das 19h, numa colisão entre um carro e uma composição ferroviária numa passagem de nível em Destelbergen, na Flandres Oriental. A morte foi confirmada pela polícia local. A circulação ferroviária entre Gent-Dampoort e Lokeren ficou totalmente interrompida.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/destelbergen/persoon-overleden-na-aanrijding-tussen-trein-en-auto-aan-overweg-in-destelbergen-treinverkeer-tussen-gent-en-lokeren-onderbroken~a492a1c9/",
+      "tituloOriginal": "Persoon overleden na aanrijding tussen trein en auto aan overweg in Destelbergen: treinverkeer tussen Gent en Lokeren onderbroken"
+    },
+    {
+      "titulo": "Bouchez diz ter provas para identificar os hackers que atacaram o MR",
+      "categoria": "Política",
+      "crime": true,
+      "quente": true,
+      "assunto": "ciberataque-mr",
+      "texto": "O presidente do MR, Georges-Louis Bouchez, garante ter provas suficientes para identificar os autores do ciberataque ao partido e assegura que eles vão responder na justiça. Na manhã de sexta-feira, os hackers usaram um e-mail oficial do partido liberal francófono para anunciar a divulgação de dados roubados.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/mr-voorzitter-georges-louis-bouchez-beweert-de-hackers-te-kunnen-identificeren-en-verzekert-dat-ze-zullen-worden-vervolgd-ik-heb-genoeg-bewijs~aa69e000/",
+      "tituloOriginal": "MR-voorzitter Georges-Louis Bouchez beweert de hackers te kunnen identificeren en verzekert dat ze zullen worden vervolgd: “Ik heb genoeg bewijs”"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-25-noite/00.jpg",
+    "cartoes/2026-12-25-noite/01.jpg",
+    "cartoes/2026-12-25-noite/02.jpg",
+    "cartoes/2026-12-25-noite/03.jpg",
+    "cartoes/2026-12-25-noite/04.jpg"
+  ],
+  "stories": [
+    "media/2026-12-25-noite-01.jpg",
+    "media/2026-12-25-noite-02.jpg",
+    "media/2026-12-25-noite-03.jpg",
+    "media/2026-12-25-noite-04.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da noite na Bélgica · 25 de dezembro\n\n1. Ameaça às empresas de defesa vai agravar-se em 2027, avisa ministro Francken\nO ministro da Defesa, Theo Francken, afirma que a ameaça de sabotagem contra empresas belgas do setor não é um caso isolado e vai agravar-se nos próximos meses. Segundo o ministro, faz parte de uma estratégia russa para desestabilizar a Europa. O alerta tinha sido lançado pelos serviços secretos militares.\nFonte: 7sur7\n\n2. Francken confirma ligação entre contrato de mísseis e compra de mais 11 caças F-35\nO ministro da Defesa, Theo Francken, confirmou esta sexta-feira que o contrato dos mísseis AMRAAM está ligado à compra de mais 11 caças F-35. A empresa belga de armamento FN arrisca-se a perder um grande negócio: numa mensagem no X, o ministro avisou que há empresas de países aliados prontas para aproveitar a oportunidade.\nFonte: 7sur7\n\n3. Colisão em passagem de nível faz um morto e interrompe linha entre Gante e Lokeren\nUma pessoa morreu esta sexta-feira, pouco antes das 19h, numa colisão entre um carro e uma composição ferroviária numa passagem de nível em Destelbergen, na Flandres Oriental. A morte foi confirmada pela polícia local. A circulação ferroviária entre Gent-Dampoort e Lokeren ficou totalmente interrompida.\nFonte: HLN\n\n4. Bouchez diz ter provas para identificar os hackers que atacaram o MR\nO presidente do MR, Georges-Louis Bouchez, garante ter provas suficientes para identificar os autores do ciberataque ao partido e assegura que eles vão responder na justiça. Na manhã de sexta-feira, os hackers usaram um e-mail oficial do partido liberal francófono para anunciar a divulgação de dados roubados.\nFonte: HLN\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-25T18:32:44.494Z"
+}
