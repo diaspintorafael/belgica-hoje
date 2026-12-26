@@ -42,7 +42,10 @@ jobs:
     runs-on: ubuntu-latest
     concurrency: noticias
     steps:
+      # Estado mais recente do main (outra execução pode ter publicado enquanto esta esperava a vez).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22

@@ -53,6 +53,12 @@ if (modo === "preparar") {
   const novas = (await lerTudo({ horas })).filter((n) => !vistos.has(n.link)).slice(0, 100);
   if (!novas.length) { console.log("Sem notícias novas."); process.exit(0); }
 
+  // Execuções automáticas: se outra execução já publicou o carrossel desta hora, não repetir.
+  const agora = slotAtual();
+  if (process.env.MANUAL !== "true" && (!agora || feito(publicadas, agora.lote))) {
+    console.log("O carrossel desta hora já saiu (ou ainda não é hora): nada a fazer.");
+    process.exit(0);
+  }
   const slot = loteAtual(publicadas);
   let noticias = await escolherEEscrever(novas, publicadas.slice(-60).map((p) => p.titulo), { periodo: slot.nome });
 
