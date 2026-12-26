@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-26-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Universidades flamengas sem plataforma de estudo em plena preparação para os exames",
+      "categoria": "Educação",
+      "crime": false,
+      "quente": true,
+      "assunto": "falha-blackboard-universidades",
+      "texto": "As plataformas digitais de ensino da KU Leuven, da UAntwerpen, da UHasselt e de várias escolas superiores estão indisponíveis. A empresa americana Blackboard desativou-as por precaução, após um “incidente de segurança”. Os estudantes ficam sem acesso aos materiais em pleno período de estudo para os exames.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/26/het-toledo-platform-van-ku-leuven-ondervindt-een-technische-stor.rss.xml",
+      "tituloOriginal": "Blackboard plat tijdens blokperiode: studenten KU Leuven, UAntwerpen en UHasselt kunnen niet aan cursusmateriaal"
+    },
+    {
+      "titulo": "HelloFresh é alvo de ciberataque feito com inteligência artificial",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "ciberataque-hellofresh",
+      "texto": "A HelloFresh, empresa do setor alimentar, foi alvo de um ciberataque em que foi usada inteligência artificial. O grupo enviou uma comunicação sobre o caso na quinta-feira. A empresa junta-se assim a outras já atingidas por ataques informáticos.",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/hellofresh-a-son-tour-victime-d-une-cyberattaque-utilisant-l-intelligence-artificielle-11834847",
+      "tituloOriginal": "HelloFresh à son tour victime d'une cyberattaque utilisant l'intelligence artificielle"
+    },
+    {
+      "titulo": "Ministro explica por que recusou a central elétrica a gás em Manage e Seneffe",
+      "categoria": "Energia",
+      "crime": false,
+      "quente": false,
+      "assunto": "central-gas-manage-seneffe",
+      "texto": "O ministro Desquesnes detalhou os motivos que o levaram a recusar o projeto de uma central elétrica a gás em Manage e Seneffe. Três questões pesaram na decisão: a captação de água, a biodiversidade e as emissões de CO₂.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/centre/2026/12/26/centrale-tgv-a-manage-et-seneffe-le-ministre-desquesnes-detaille-les-raisons-de-son-refus-XAPRCAYTU5GANH25ICOTSLIH2E/",
+      "tituloOriginal": "Centrale TGV à Manage et Seneffe : Le ministre Desquesnes détaille les raisons de son refus"
+    },
+    {
+      "titulo": "Bruxelas pagou subsídios a empresas em falência",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "subsidios-empresas-falidas-bruxelas",
+      "texto": "Empresas em falência receberam subsídios públicos em Bruxelas. Uma pesquisa pouco aprofundada bastou para encontrar 1.200.000 euros em apoios desse tipo. O governo afirma que os processos são cada vez mais bem controlados, mas admite que nem sempre permitem prestar contas aos cidadãos de cada euro gasto.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/2026/12/26/bruxelles-verse-des-subventions-a-des-entreprises-en-faillite-sans-pousser-mes-recherches-jai-trouve-pour-12-million-deuros-de-subventions-7NE44GWCG5AMZK7MNGZCK57HPY/",
+      "tituloOriginal": "Bruxelles verse des subventions à des entreprises… en faillite : “Sans pousser mes recherches, j’ai trouvé pour 1,2 million d’euros de subventions”"
+    },
+    {
+      "titulo": "Sprimont tem novos caixas automáticos e Blegny terá os seus a partir de 29 de dezembro",
+      "categoria": "Serviços",
+      "crime": false,
+      "quente": false,
+      "assunto": "novos-caixas-sprimont-blegny",
+      "texto": "Sprimont já conta com um novo ponto CASH, com caixas automáticos, e o de Blegny estará disponível a partir de 29 de dezembro. O objetivo é que todas as pessoas na Bélgica possam continuar a retirar ou depositar dinheiro vivo.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/liege/2026/12/26/de-nouveaux-distributeurs-de-billets-a-sprimont-et-bientot-a-blegny-tout-le-monde-en-belgique-doit-pouvoir-continuer-a-retirer-ou-deposer-du-cash-M5FXFDCLLRCW5DDACENZ2DDZXY/",
+      "tituloOriginal": "De nouveaux distributeurs de billets à Sprimont et bientôt à Blegny : “Tout le monde en Belgique doit pouvoir continuer à retirer ou déposer du cash”"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-26-meio-dia/00.jpg",
+    "cartoes/2026-12-26-meio-dia/01.jpg",
+    "cartoes/2026-12-26-meio-dia/02.jpg",
+    "cartoes/2026-12-26-meio-dia/03.jpg",
+    "cartoes/2026-12-26-meio-dia/04.jpg",
+    "cartoes/2026-12-26-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-26-meio-dia-01.jpg",
+    "media/2026-12-26-meio-dia-02.jpg",
+    "media/2026-12-26-meio-dia-03.jpg",
+    "media/2026-12-26-meio-dia-04.jpg",
+    "media/2026-12-26-meio-dia-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias do meio-dia na Bélgica · 26 de dezembro\n\n1. Universidades flamengas sem plataforma de estudo em plena preparação para os exames\nAs plataformas digitais de ensino da KU Leuven, da UAntwerpen, da UHasselt e de várias escolas superiores estão indisponíveis. A empresa americana Blackboard desativou-as por precaução, após um “incidente de segurança”. Os estudantes ficam sem acesso aos materiais em pleno período de estudo para os exames.\nFonte: VRT NWS\n\n2. HelloFresh é alvo de ciberataque feito com inteligência artificial\nA HelloFresh, empresa do setor alimentar, foi alvo de um ciberataque em que foi usada inteligência artificial. O grupo enviou uma comunicação sobre o caso na quinta-feira. A empresa junta-se assim a outras já atingidas por ataques informáticos.\nFonte: RTBF\n\n3. Ministro explica por que recusou a central elétrica a gás em Manage e Seneffe\nO ministro Desquesnes detalhou os motivos que o levaram a recusar o projeto de uma central elétrica a gás em Manage e Seneffe. Três questões pesaram na decisão: a captação de água, a biodiversidade e as emissões de CO₂.\nFonte: DH\n\n4. Bruxelas pagou subsídios a empresas em falência\nEmpresas em falência receberam subsídios públicos em Bruxelas. Uma pesquisa pouco aprofundada bastou para encontrar 1.200.000 euros em apoios desse tipo. O governo afirma que os processos são cada vez mais bem controlados, mas admite que nem sempre permitem prestar contas aos cidadãos de cada euro gasto.\nFonte: DH\n\n5. Sprimont tem novos caixas automáticos e Blegny terá os seus a partir de 29 de dezembro\nSprimont já conta com um novo ponto CASH, com caixas automáticos, e o de Blegny estará disponível a partir de 29 de dezembro. O objetivo é que todas as pessoas na Bélgica possam continuar a retirar ou depositar dinheiro vivo.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-26T11:32:47.405Z"
+}
