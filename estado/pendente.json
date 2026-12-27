@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-27-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Universidade de Antuérpia volta a disponibilizar gravações das aulas após ciberataque",
+      "categoria": "Educação",
+      "crime": false,
+      "quente": true,
+      "assunto": "ciberataque-blackboard-universidades",
+      "texto": "Os estudantes da Universidade de Antuérpia voltaram a ter acesso à maioria das gravações das aulas, graças a uma ferramenta própria da instituição. Continuam sem a plataforma Blackboard, alvo de um ciberataque, e a universidade ainda procura uma solução para os outros materiais de estudo.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/cyberattaque-contre-blackboard-luantwerpen-remet-les-enregistrements-de-cours-en-ligne~a5e7cba8/",
+      "tituloOriginal": "Cyberattaque contre Blackboard: l’UAntwerpen remet les enregistrements de cours en ligne"
+    },
+    {
+      "titulo": "Quem paga pensão de alimentos vai poder deduzir menos nos impostos a partir de janeiro",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "deducao-fiscal-pensao-alimentos",
+      "texto": "A partir de 1 de janeiro, quem paga pensão de alimentos aos filhos ou a um ex-companheiro após uma separação só poderá deduzir metade desse valor do rendimento tributável. A redução do benefício fiscal aplica-se a todas as pensões de alimentos e afeta 175 mil belgas.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/mijn-geld/al-jaren-gescheiden-vanaf-volgend-jaar-krijgen-175-000-belgen-minder-belastingvoordeel-de-afbouw-van-de-aftrek-geldt-voor-alle-onderhoudsverplichtingen~ac035802/",
+      "tituloOriginal": "Al jaren gescheiden? Vanaf volgend jaar krijgen 175.000 Belgen minder belastingvoordeel: “De afbouw van de aftrek geldt voor alle onderhoudsverplichtingen”"
+    },
+    {
+      "titulo": "Menina de 12 anos está desaparecida há três dias em Jette, na região de Bruxelas",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": false,
+      "assunto": "menina-desaparecida-jette",
+      "texto": "Uma menina de 12 anos, de Jette, na Região de Bruxelas-Capital, está desaparecida há três dias. Saiu da casa da mãe na quarta-feira, 23 de dezembro, e, desde então, a família e as pessoas próximas não têm notícias dela.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/une-fillette-de-12-ans-portee-disparue-depuis-trois-jours-a-jette~a00c5b22/",
+      "tituloOriginal": "Une fillette de 12 ans portée disparue depuis trois jours à Jette"
+    },
+    {
+      "titulo": "Flandres proíbe coleiras de choque para cães a partir de 1 de janeiro",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "proibicao-coleiras-choque-flandres",
+      "texto": "As coleiras que dão choques elétricos aos cães passam a ser proibidas na Flandres a partir de 1 de janeiro de 2027. A medida abrange os modelos com comando à distância e os que castigam o animal quando ladra. O ministro flamengo do Bem-Estar Animal, Ben Weyts, diz tratar-se de uma prática ultrapassada.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/stroomhalsbanden-voortaan-verboden-een-achterhaalde-praktijk~a9275900/",
+      "tituloOriginal": "Stroomhalsbanden voortaan verboden: “Een achterhaalde praktijk”"
+    },
+    {
+      "titulo": "Serviço social de Enghien pede mais 500 mil euros ao município",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "cpas-enghien-financiamento",
+      "texto": "O \"CPAS\" de Enghien, o centro público de ação social local, pede ao município mais 500 mil euros. O partido ecologista Ecolo alerta para o empobrecimento da população e para os efeitos das políticas regionais. A situação é descrita como uma espiral impossível de sustentar.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/tournai-ath-mouscron/2026/12/26/le-cpas-denghien-reclame-500-000-euros-de-plus-a-la-ville-on-est-quand-meme-dans-une-spirale-quon-ne-pourra-pas-tenir-LC43C4PM75C47PM65GHPZGNB2I/",
+      "tituloOriginal": "Le CPAS d'Enghien réclame 500 000 euros de plus à la ville: \"On est quand même dans une spirale qu’on ne pourra pas tenir\""
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-27-manha/00.jpg",
+    "cartoes/2026-12-27-manha/01.jpg",
+    "cartoes/2026-12-27-manha/02.jpg",
+    "cartoes/2026-12-27-manha/03.jpg",
+    "cartoes/2026-12-27-manha/04.jpg",
+    "cartoes/2026-12-27-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-27-manha-01.jpg",
+    "media/2026-12-27-manha-02.jpg",
+    "media/2026-12-27-manha-03.jpg",
+    "media/2026-12-27-manha-04.jpg",
+    "media/2026-12-27-manha-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da manhã na Bélgica · 27 de dezembro\n\n1. Universidade de Antuérpia volta a disponibilizar gravações das aulas após ciberataque\nOs estudantes da Universidade de Antuérpia voltaram a ter acesso à maioria das gravações das aulas, graças a uma ferramenta própria da instituição. Continuam sem a plataforma Blackboard, alvo de um ciberataque, e a universidade ainda procura uma solução para os outros materiais de estudo.\nFonte: 7sur7\n\n2. Quem paga pensão de alimentos vai poder deduzir menos nos impostos a partir de janeiro\nA partir de 1 de janeiro, quem paga pensão de alimentos aos filhos ou a um ex-companheiro após uma separação só poderá deduzir metade desse valor do rendimento tributável. A redução do benefício fiscal aplica-se a todas as pensões de alimentos e afeta 175 mil belgas.\nFonte: HLN\n\n3. Menina de 12 anos está desaparecida há três dias em Jette, na região de Bruxelas\nUma menina de 12 anos, de Jette, na Região de Bruxelas-Capital, está desaparecida há três dias. Saiu da casa da mãe na quarta-feira, 23 de dezembro, e, desde então, a família e as pessoas próximas não têm notícias dela.\nFonte: 7sur7\n\n4. Flandres proíbe coleiras de choque para cães a partir de 1 de janeiro\nAs coleiras que dão choques elétricos aos cães passam a ser proibidas na Flandres a partir de 1 de janeiro de 2027. A medida abrange os modelos com comando à distância e os que castigam o animal quando ladra. O ministro flamengo do Bem-Estar Animal, Ben Weyts, diz tratar-se de uma prática ultrapassada.\nFonte: HLN\n\n5. Serviço social de Enghien pede mais 500 mil euros ao município\nO \"CPAS\" de Enghien, o centro público de ação social local, pede ao município mais 500 mil euros. O partido ecologista Ecolo alerta para o empobrecimento da população e para os efeitos das políticas regionais. A situação é descrita como uma espiral impossível de sustentar.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-27T07:02:35.724Z"
+}
