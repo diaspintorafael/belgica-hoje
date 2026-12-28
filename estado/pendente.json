@@ -1,0 +1,82 @@
+{
+  "lote": "2026-12-28-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Vários bancos belgas suspendem acesso online devido à ameaça de ciberataques",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "ciberataques-bancos",
+      "texto": "Perante a onda de ciberataques, os bancos da Bélgica reforçam os seus sistemas de segurança. Alguns decidiram mesmo suspender temporariamente o acesso dos clientes aos serviços online, em resposta à ameaça de ataques informáticos.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/entreprises-startup/2026/12/28/les-banques-face-aux-cyberattaques-cest-une-menace-serieuse-2O6I2YE66NEHZLPKOPG5OBVQ5A/",
+      "tituloOriginal": "Plusieurs banques belges coupent leurs accès en ligne face aux menaces de cyberattaques"
+    },
+    {
+      "titulo": "Transporte público na Flandres fica mais caro a partir de 1 de fevereiro",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": true,
+      "assunto": "tarifas-de-lijn-2027",
+      "texto": "Os preços da De Lijn, a empresa de transporte público da Flandres, sobem em média 4,4% a partir de 1 de fevereiro. Os bilhetes e também os passes para maiores de 65 anos ficam mais caros; os passes mensais não aumentam. A empresa justifica a subida com o aumento dos custos e a necessidade de investir na rede.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/28/tarieven-de-lijn.rss.xml",
+      "tituloOriginal": "Bus en tram duurder vanaf 1 februari: prijzen tickets en abonnementen voor 65+ stijgen, maandabonnementen niet"
+    },
+    {
+      "titulo": "Valônia recusa licença para nova prisão em Vresse-sur-Semois",
+      "categoria": "Justiça",
+      "crime": false,
+      "quente": false,
+      "assunto": "prisao-vresse-sur-semois",
+      "texto": "A Valônia recusou a licença para a nova prisão de Vresse-sur-Semois, o que trava o avanço do projeto. Pensado como uma \"aldeia penitenciária\", o estabelecimento teria capacidade para 312 presos e deveria entrar em funcionamento em 2029.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/judiciaire/2026/12/28/coup-darret-pour-le-projet-de-prison-de-vresse-sur-semois-voici-pourquoi-la-wallonie-refuse-de-delivrer-le-permis-6MF6U7USW5HXBLCNYSOM7DXN7E/",
+      "tituloOriginal": "Coup d'arrêt pour le projet de prison de Vresse-sur-Semois : voici pourquoi la Wallonie refuse de délivrer le permis"
+    },
+    {
+      "titulo": "Burgomestre de Steenokkerzeel quer multar comerciantes que não falem neerlandês",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "multas-neerlandes-steenokkerzeel",
+      "texto": "Kurt Ryon, burgomestre (chefe do governo municipal) de Steenokkerzeel, na periferia de Bruxelas, quer multar os comerciantes que não sejam capazes de usar o neerlandês. Para isso, escreveu a Bart De Wever e a Ben Weyts, pedindo que os municípios sejam autorizados a aplicar essas sanções.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/2026/12/28/en-peripherie-bruxelloise-un-bourgmestre-n-va-veut-verbaliser-les-commercants-qui-ne-parlent-pas-neerlandais-la-recreation-est-terminee-WEEMQPP7MNHIJFPDRG3O5HU5CA/",
+      "tituloOriginal": "En périphérie bruxelloise, un bourgmestre veut verbaliser les commerçants qui ne parlent pas néerlandais : “La récréation est terminée”"
+    },
+    {
+      "titulo": "Região de Charleroi reforça proibições de fogo de artifício na passagem de ano",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": false,
+      "assunto": "fogo-artificio-charleroi-passagem-ano",
+      "texto": "A região de Charleroi terá vigilância reforçada na passagem de ano e regras mais rígidas para o fogo de artifício. Pela primeira vez na província de Hainaut, é proibido transportar, possuir ou até exibir artigos de pirotecnia no espaço público.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/charleroi/2026/12/28/saint-sylvestre-sous-haute-surveillance-en-region-de-charleroi-les-interdictions-de-feux-dartifice-se-renforcent-TBIP5N4Z5ZAJLINTEHH2DYQSW4/",
+      "tituloOriginal": "Saint-Sylvestre sous haute surveillance en région de Charleroi : les interdictions de feux d’artifice se renforcent"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-28-noite/00.jpg",
+    "cartoes/2026-12-28-noite/01.jpg",
+    "cartoes/2026-12-28-noite/02.jpg",
+    "cartoes/2026-12-28-noite/03.jpg",
+    "cartoes/2026-12-28-noite/04.jpg",
+    "cartoes/2026-12-28-noite/05.jpg",
+    "cartoes/2026-12-28-noite/06.jpg"
+  ],
+  "stories": [
+    "media/2026-12-28-noite-01.jpg",
+    "media/2026-12-28-noite-02.jpg",
+    "media/2026-12-28-noite-03.jpg",
+    "media/2026-12-28-noite-04.jpg",
+    "media/2026-12-28-noite-05.jpg",
+    "media/2026-12-28-noite-06.jpg"
+  ],
+  "promo": true,
+  "legenda": "As notícias da noite na Bélgica · 28 de dezembro\n\n1. Vários bancos belgas suspendem acesso online devido à ameaça de ciberataques\nPerante a onda de ciberataques, os bancos da Bélgica reforçam os seus sistemas de segurança. Alguns decidiram mesmo suspender temporariamente o acesso dos clientes aos serviços online, em resposta à ameaça de ataques informáticos.\nFonte: La Libre\n\n2. Transporte público na Flandres fica mais caro a partir de 1 de fevereiro\nOs preços da De Lijn, a empresa de transporte público da Flandres, sobem em média 4,4% a partir de 1 de fevereiro. Os bilhetes e também os passes para maiores de 65 anos ficam mais caros; os passes mensais não aumentam. A empresa justifica a subida com o aumento dos custos e a necessidade de investir na rede.\nFonte: VRT NWS\n\n3. Valônia recusa licença para nova prisão em Vresse-sur-Semois\nA Valônia recusou a licença para a nova prisão de Vresse-sur-Semois, o que trava o avanço do projeto. Pensado como uma \"aldeia penitenciária\", o estabelecimento teria capacidade para 312 presos e deveria entrar em funcionamento em 2029.\nFonte: La Libre\n\n4. Burgomestre de Steenokkerzeel quer multar comerciantes que não falem neerlandês\nKurt Ryon, burgomestre (chefe do governo municipal) de Steenokkerzeel, na periferia de Bruxelas, quer multar os comerciantes que não sejam capazes de usar o neerlandês. Para isso, escreveu a Bart De Wever e a Ben Weyts, pedindo que os municípios sejam autorizados a aplicar essas sanções.\nFonte: DH\n\n5. Região de Charleroi reforça proibições de fogo de artifício na passagem de ano\nA região de Charleroi terá vigilância reforçada na passagem de ano e regras mais rígidas para o fogo de artifício. Pela primeira vez na província de Hainaut, é proibido transportar, possuir ou até exibir artigos de pirotecnia no espaço público.\nFonte: DH\n\nEm breve haverá uma app para portugueses na Bélgica: portugueses.be\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-28T18:32:47.731Z"
+}
