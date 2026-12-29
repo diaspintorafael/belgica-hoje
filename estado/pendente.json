@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-29-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Vooruit rejeita nova proposta de orçamento de Bart De Wever",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "crise-governo-orcamento",
+      "texto": "Os socialistas flamengos do Vooruit rejeitaram também a mais recente proposta de orçamento do primeiro-ministro demissionário, Bart De Wever (N-VA). Com este plano, De Wever queria sobretudo aproximar-se dos socialistas, numa tentativa de relançar a coligação de governo conhecida como Arizona.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/29/begroting-voorstel-de-wever-vooruit-doorstart-regering.rss.xml",
+      "tituloOriginal": "Vooruit wijst nieuw begrotingsvoorstel De Wever af"
+    },
+    {
+      "titulo": "Inundações de maio: vítimas de nove municípios de Liège podem pedir compensação",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "inundacoes-maio-2026-liege",
+      "texto": "As inundações de maio de 2026 foram reconhecidas como calamidade natural em nove municípios da província de Liège: Amay, Engis, Flémalle, Huy, Marchin, Modave, Nandrin, Tinlot e Wanze. Quem sofreu danos pode pedir ajuda para a reparação até 28 de fevereiro de 2027.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/liege/2026/12/29/inondations-de-mai-2026-neuf-communes-liegeoises-reconnues-comme-calamite-naturelle-les-sinistres-peuvent-demander-une-indemnisation-ICIYD2MW3NCZXDCDA22KW3TPTU/",
+      "tituloOriginal": "Inondations de mai 2026 : neuf communes liégeoises reconnues comme calamité naturelle, les sinistrés peuvent demander une indemnisation"
+    },
+    {
+      "titulo": "Comité P investiga tiroteio mortal durante intervenção policial em Dour",
+      "categoria": "Justiça",
+      "crime": true,
+      "quente": false,
+      "assunto": "homem-morto-policia-dour",
+      "texto": "O Comité P, órgão que fiscaliza a polícia belga, vai investigar as circunstâncias do tiroteio mortal ocorrido durante uma intervenção policial na manhã de domingo, em Dour. A investigação foi pedida pelo juiz de instrução, informou o Ministério Público de Mons-Tournai.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/comite-p-onderzoekt-dodelijke-schietpartij-bij-politie-interventie-in-dour~ab14e577/",
+      "tituloOriginal": "Comité P onderzoekt dodelijke schietpartij bij politie-interventie in Dour"
+    },
+    {
+      "titulo": "Edegem é o município da Flandres onde as casas se vendem mais depressa",
+      "categoria": "Habitação",
+      "crime": false,
+      "quente": false,
+      "assunto": "venda-rapida-casas-edegem",
+      "texto": "Em Edegem, na província de Antuérpia, o anúncio de uma casa à venda fica, em média, apenas 19 dias na internet. Os dados são da plataforma imobiliária Immoscoop e colocam Edegem no primeiro lugar da lista de municípios flamengos onde as casas se vendem mais depressa.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/edegem/edegem-is-de-gemeente-waar-huizen-het-snelst-verkocht-raken-zoekertje-gemiddeld-na-19-dagen-offline~ac41902e3/",
+      "tituloOriginal": "Edegem is dé gemeente waar huizen het snelst verkocht raken: zoekertje gemiddeld na 19 dagen offline"
+    },
+    {
+      "titulo": "Número de jovens surpreendidos com gás hilariante quadruplica num ano",
+      "categoria": "Sociedade",
+      "crime": true,
+      "quente": false,
+      "assunto": "gas-hilariante-jovens",
+      "texto": "O número de jovens surpreendidos com gás hilariante quadruplicou num ano: passou de 311 em 2024 para 1.245 em 2025. Os dados são da polícia e foram pedidos pelo Vooruit, o partido socialista flamengo, que quer restringir ainda mais a venda deste produto.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/29/lachgas-cijfers-jongeren-vooruit.rss.xml",
+      "tituloOriginal": "Aantal jongeren dat betrapt werd met lachgas in jaar tijd verviervoudigd"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-29-meio-dia/00.jpg",
+    "cartoes/2026-12-29-meio-dia/01.jpg",
+    "cartoes/2026-12-29-meio-dia/02.jpg",
+    "cartoes/2026-12-29-meio-dia/03.jpg",
+    "cartoes/2026-12-29-meio-dia/04.jpg",
+    "cartoes/2026-12-29-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-29-meio-dia-01.jpg",
+    "media/2026-12-29-meio-dia-02.jpg",
+    "media/2026-12-29-meio-dia-03.jpg",
+    "media/2026-12-29-meio-dia-04.jpg",
+    "media/2026-12-29-meio-dia-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias do meio-dia na Bélgica · 29 de dezembro\n\n1. Vooruit rejeita nova proposta de orçamento de Bart De Wever\nOs socialistas flamengos do Vooruit rejeitaram também a mais recente proposta de orçamento do primeiro-ministro demissionário, Bart De Wever (N-VA). Com este plano, De Wever queria sobretudo aproximar-se dos socialistas, numa tentativa de relançar a coligação de governo conhecida como Arizona.\nFonte: VRT NWS\n\n2. Inundações de maio: vítimas de nove municípios de Liège podem pedir compensação\nAs inundações de maio de 2026 foram reconhecidas como calamidade natural em nove municípios da província de Liège: Amay, Engis, Flémalle, Huy, Marchin, Modave, Nandrin, Tinlot e Wanze. Quem sofreu danos pode pedir ajuda para a reparação até 28 de fevereiro de 2027.\nFonte: DH\n\n3. Comité P investiga tiroteio mortal durante intervenção policial em Dour\nO Comité P, órgão que fiscaliza a polícia belga, vai investigar as circunstâncias do tiroteio mortal ocorrido durante uma intervenção policial na manhã de domingo, em Dour. A investigação foi pedida pelo juiz de instrução, informou o Ministério Público de Mons-Tournai.\nFonte: HLN\n\n4. Edegem é o município da Flandres onde as casas se vendem mais depressa\nEm Edegem, na província de Antuérpia, o anúncio de uma casa à venda fica, em média, apenas 19 dias na internet. Os dados são da plataforma imobiliária Immoscoop e colocam Edegem no primeiro lugar da lista de municípios flamengos onde as casas se vendem mais depressa.\nFonte: HLN\n\n5. Número de jovens surpreendidos com gás hilariante quadruplica num ano\nO número de jovens surpreendidos com gás hilariante quadruplicou num ano: passou de 311 em 2024 para 1.245 em 2025. Os dados são da polícia e foram pedidos pelo Vooruit, o partido socialista flamengo, que quer restringir ainda mais a venda deste produto.\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-29T11:32:32.539Z"
+}
