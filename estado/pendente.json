@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-29-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Bruxelas acaba com as trotinetes partilhadas",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "fim-trotinetes-partilhadas-bruxelas",
+      "texto": "As trotinetes (patinetes) partilhadas vão desaparecer das ruas de Bruxelas. A Bolt e a Dott, as duas operadoras ativas na região, têm até quarta-feira para retirar toda a frota da via pública. \"O governo tinha de agir\" é a justificação apresentada para a medida.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/regions/bruxelles/2026/12/29/les-trottinettes-partagees-a-bruxelles-cest-fini-le-gouvernement-devait-agir-TPVZAXGGLBFMRDELRJAW5EEWRI/",
+      "tituloOriginal": "Les trottinettes partagées à Bruxelles, c'est fini : \"Le gouvernement devait agir\""
+    },
+    {
+      "titulo": "Urgências sob pressão nos hospitais da Flandres neste fim de ano",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": false,
+      "assunto": "urgencias-hospitais-flandres",
+      "texto": "As urgências dos hospitais da Flandres estão muito movimentadas, devido aos vírus de inverno e à dificuldade em conseguir consulta com o médico de família ou um especialista. A situação está controlada na maioria dos grandes hospitais consultados, mas alguns serviços já começam a sentir a pressão.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/regio/van-nijpend-beddenprobleem-tot-onder-controle-zo-druk-is-het-tijdens-de-eindejaarsperiode-in-de-vlaamse-ziekenhuizen~a3966a8f/",
+      "tituloOriginal": "Van “nijpend beddenprobleem” tot “onder controle”: zo druk is het tijdens de eindejaarsperiode in de Vlaamse ziekenhuizen"
+    },
+    {
+      "titulo": "Restaurantes alertam para fraude nas reservas da passagem de ano",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": false,
+      "assunto": "burla-reservas-restaurantes",
+      "texto": "Vários restaurantes alertam para links de pagamento fraudulentos enviados por WhatsApp ou e-mail. Os autores fazem-se passar pelo restaurante e pedem centenas de euros para confirmar a reserva. Quem paga perde o dinheiro. Na origem da fraude está um incidente de segurança numa ferramenta de reservas.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/29/valse-berichten-restaurants-voorschot.rss.xml",
+      "tituloOriginal": "Oplichters viseren restaurantreservaties voor oudjaar: \"300 euro betalen om uw boeking te bevestigen\""
+    },
+    {
+      "titulo": "Estacionar em Etterbeek fica mais caro a partir de 1 de janeiro",
+      "categoria": "Preços",
+      "crime": false,
+      "quente": false,
+      "assunto": "estacionamento-etterbeek",
+      "texto": "O município de Etterbeek, na região de Bruxelas, aumenta as tarifas de estacionamento a partir de 1 de janeiro. Na zona vermelha, o preço de duas horas mais do que duplica: passa de 4,40 para 9,20 euros.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/29/le-prix-du-stationnement-augmente-a-etterbeek-voici-les-details-OUPNJLUF3JEXBHLLUMN4KTGZ5Q/",
+      "tituloOriginal": "Le prix du stationnement augmente à Etterbeek : voici les détails"
+    },
+    {
+      "titulo": "Colruyt e Delhaize retiram feijão-verde da venda por falta de aviso sobre soja",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": false,
+      "assunto": "retirada-feijao-verde-soja",
+      "texto": "Os supermercados Colruyt e Delhaize retiraram da venda embalagens de feijão-verde (vagem) porque o rótulo não indica a presença de soja, um ingrediente que pode provocar reações alérgicas. As duas cadeias já avisaram os consumidores.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/actu/belgique/2026/12/29/colruyt-et-delhaize-retirent-un-aliment-de-la-vente-le-soja-nest-pas-mentionne-sur-lemballage-3MZQ5UTLMVCRDMJEUODMSOGPC4/",
+      "tituloOriginal": "Colruyt et Delhaize retirent un aliment de la vente: le soja n'est pas mentionné sur l'emballage"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-29-noite/00.jpg",
+    "cartoes/2026-12-29-noite/01.jpg",
+    "cartoes/2026-12-29-noite/02.jpg",
+    "cartoes/2026-12-29-noite/03.jpg",
+    "cartoes/2026-12-29-noite/04.jpg",
+    "cartoes/2026-12-29-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-29-noite-01.jpg",
+    "media/2026-12-29-noite-02.jpg",
+    "media/2026-12-29-noite-03.jpg",
+    "media/2026-12-29-noite-04.jpg",
+    "media/2026-12-29-noite-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da noite na Bélgica · 29 de dezembro\n\n1. Bruxelas acaba com as trotinetes partilhadas\nAs trotinetes (patinetes) partilhadas vão desaparecer das ruas de Bruxelas. A Bolt e a Dott, as duas operadoras ativas na região, têm até quarta-feira para retirar toda a frota da via pública. \"O governo tinha de agir\" é a justificação apresentada para a medida.\nFonte: La Libre\n\n2. Urgências sob pressão nos hospitais da Flandres neste fim de ano\nAs urgências dos hospitais da Flandres estão muito movimentadas, devido aos vírus de inverno e à dificuldade em conseguir consulta com o médico de família ou um especialista. A situação está controlada na maioria dos grandes hospitais consultados, mas alguns serviços já começam a sentir a pressão.\nFonte: HLN\n\n3. Restaurantes alertam para fraude nas reservas da passagem de ano\nVários restaurantes alertam para links de pagamento fraudulentos enviados por WhatsApp ou e-mail. Os autores fazem-se passar pelo restaurante e pedem centenas de euros para confirmar a reserva. Quem paga perde o dinheiro. Na origem da fraude está um incidente de segurança numa ferramenta de reservas.\nFonte: VRT NWS\n\n4. Estacionar em Etterbeek fica mais caro a partir de 1 de janeiro\nO município de Etterbeek, na região de Bruxelas, aumenta as tarifas de estacionamento a partir de 1 de janeiro. Na zona vermelha, o preço de duas horas mais do que duplica: passa de 4,40 para 9,20 euros.\nFonte: DH\n\n5. Colruyt e Delhaize retiram feijão-verde da venda por falta de aviso sobre soja\nOs supermercados Colruyt e Delhaize retiraram da venda embalagens de feijão-verde (vagem) porque o rótulo não indica a presença de soja, um ingrediente que pode provocar reações alérgicas. As duas cadeias já avisaram os consumidores.\nFonte: DH\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-29T18:32:58.101Z"
+}
