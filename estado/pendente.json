@@ -1,0 +1,67 @@
+{
+  "lote": "2026-12-30-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Preço médio das casas na Flandres ultrapassa 400 mil euros pela primeira vez",
+      "categoria": "Habitação",
+      "crime": false,
+      "quente": true,
+      "assunto": "precos-casas-notarios-2026",
+      "texto": "O mercado imobiliário perdeu força: nos últimos três meses do ano, venderam-se quase 8% menos casas e apartamentos do que no mesmo período do ano passado. Ainda assim, os preços continuam a subir. Na Flandres, uma casa custa, pela primeira vez, mais de 400 mil euros em média, segundo os dados mais recentes do setor.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/29/vastgoedbarometer-afkoeling.rss.xml",
+      "tituloOriginal": "Woningmarkt koelt fors af, maar huis kost voor het eerst meer dan 400.000 euro"
+    },
+    {
+      "titulo": "Eleições mais próximas após falhar a última tentativa de salvar o Governo De Wever",
+      "categoria": "Política",
+      "crime": false,
+      "quente": true,
+      "assunto": "crise-governo-federal",
+      "texto": "Depois de o partido socialista flamengo Vooruit ter rejeitado a última tentativa de Bart De Wever para salvar o Governo, desapareceu a esperança de relançar a coligação federal, conhecida como Arizona. Os outros partidos culpam os socialistas pelo fracasso. Sem outra saída à vista, resta o caminho das eleições.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/onbereikbaar-behalve-om-vanuit-bali-nee-te-zeggen-hoe-het-kalf-nu-echt-verdronken-is-voor-regering-de-wever~ae750837/",
+      "tituloOriginal": "“Onbereikbaar, behalve om vanuit Bali ‘nee’ te zeggen”: hoe het kalf nu echt verdronken is voor regering-De Wever"
+    },
+    {
+      "titulo": "Cartões-presente de marcas conhecidas continuam sem funcionar após ciberataque",
+      "categoria": "Consumo",
+      "crime": false,
+      "quente": false,
+      "assunto": "cartoes-presente-intersolve",
+      "texto": "Quase um mês depois do ciberataque à empresa neerlandesa Intersolve, continua a não ser possível comprar nem usar cartões-presente de marcas como Hema, Coolblue, Bol.com e Rituals. Entre as empresas afetadas, fala-se de um impacto considerável nas vendas, e a Bol.com lamenta que a solução esteja a demorar mais.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/29/cadeaubon.rss.xml",
+      "tituloOriginal": "Cadeaubonnen van bekende merken maand na aanval nog altijd onbruikbaar : \"Aanzienlijke impact op onze verkoop\""
+    },
+    {
+      "titulo": "Telenet recusa fatura em papel a cliente com baixa visão e ministro envia inspeção",
+      "categoria": "Consumo",
+      "crime": false,
+      "quente": false,
+      "assunto": "telenet-faturas-papel",
+      "texto": "A operadora Telenet recusou enviar faturas em papel a um cliente de 76 anos que tem apenas cerca de 5% da visão, apesar de ele ter apresentado um atestado médico. A empresa prometeu exceções, mas a confusão e as queixas continuam. O ministro demissionário Rob Beenders decidiu agora enviar a Inspeção Económica.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/telenet-weigert-slechtziende-ben-76-papieren-factuur-ondanks-medisch-attest-minister-stuurt-economische-inspectie-geduld-is-op~a2eea995/",
+      "tituloOriginal": "Telenet weigert slechtziende Ben (76) papieren factuur ondanks medisch attest: minister stuurt Economische Inspectie. “Geduld is op”"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-30-manha/00.jpg",
+    "cartoes/2026-12-30-manha/01.jpg",
+    "cartoes/2026-12-30-manha/02.jpg",
+    "cartoes/2026-12-30-manha/03.jpg",
+    "cartoes/2026-12-30-manha/04.jpg"
+  ],
+  "stories": [
+    "media/2026-12-30-manha-01.jpg",
+    "media/2026-12-30-manha-02.jpg",
+    "media/2026-12-30-manha-03.jpg",
+    "media/2026-12-30-manha-04.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da manhã na Bélgica · 30 de dezembro\n\n1. Preço médio das casas na Flandres ultrapassa 400 mil euros pela primeira vez\nO mercado imobiliário perdeu força: nos últimos três meses do ano, venderam-se quase 8% menos casas e apartamentos do que no mesmo período do ano passado. Ainda assim, os preços continuam a subir. Na Flandres, uma casa custa, pela primeira vez, mais de 400 mil euros em média, segundo os dados mais recentes do setor.\nFonte: VRT NWS\n\n2. Eleições mais próximas após falhar a última tentativa de salvar o Governo De Wever\nDepois de o partido socialista flamengo Vooruit ter rejeitado a última tentativa de Bart De Wever para salvar o Governo, desapareceu a esperança de relançar a coligação federal, conhecida como Arizona. Os outros partidos culpam os socialistas pelo fracasso. Sem outra saída à vista, resta o caminho das eleições.\nFonte: HLN\n\n3. Cartões-presente de marcas conhecidas continuam sem funcionar após ciberataque\nQuase um mês depois do ciberataque à empresa neerlandesa Intersolve, continua a não ser possível comprar nem usar cartões-presente de marcas como Hema, Coolblue, Bol.com e Rituals. Entre as empresas afetadas, fala-se de um impacto considerável nas vendas, e a Bol.com lamenta que a solução esteja a demorar mais.\nFonte: VRT NWS\n\n4. Telenet recusa fatura em papel a cliente com baixa visão e ministro envia inspeção\nA operadora Telenet recusou enviar faturas em papel a um cliente de 76 anos que tem apenas cerca de 5% da visão, apesar de ele ter apresentado um atestado médico. A empresa prometeu exceções, mas a confusão e as queixas continuam. O ministro demissionário Rob Beenders decidiu agora enviar a Inspeção Económica.\nFonte: HLN\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-30T07:02:53.076Z"
+}
