@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-31-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Até 10 cm de neve: Valônia reforça vigilância nas estradas a partir de sexta-feira",
+      "categoria": "Tempo",
+      "crime": false,
+      "quente": true,
+      "assunto": "neve-tempestade-eric",
+      "texto": "A Região da Valônia entra em fase de vigilância reforçada nas estradas na sexta-feira, a partir das 10h, por causa da neve prevista para as Ardenas e para as províncias belgas de Liège e do Luxemburgo. São esperados até 10 centímetros de neve.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/jusqua-10-cm-de-neige-attendus-vigilance-renforcee-sur-les-routes-wallonnes~a676b7e3/",
+      "tituloOriginal": "Jusqu’à 10 cm de neige attendus: vigilance renforcée sur les routes wallonnes"
+    },
+    {
+      "titulo": "Vento forte cancela fogo de artifício em várias cidades belgas, mas não em Antuérpia",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": true,
+      "assunto": "passagem-de-ano-fogo-artificio-vento",
+      "texto": "Várias cidades belgas cancelaram o fogo de artifício da passagem de ano por causa do vento forte. Em Antuérpia, pelo contrário, o espetáculo mantém-se. Em Bruxelas, 1.500 agentes da polícia estão mobilizados para a noite de transição de 2026 para 2027.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/nieuws/meerdere-steden-schrappen-vuurwerk-door-harde-wind-in-antwerpen-gaat-het-wel-door-1-500-agenten-in-brussel~a520b337/",
+      "tituloOriginal": "Meerdere steden schrappen vuurwerk door harde wind, in Antwerpen gaat het wél door - 1.500 agenten in Brussel"
+    },
+    {
+      "titulo": "Incêndio em prédio de habitação social em Angleur, Liège, deixa um ferido grave",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "incendio-angleur-liege",
+      "texto": "Um incêndio num prédio de habitação social em Angleur, Liège, feriu gravemente uma pessoa no início da tarde de quinta-feira. No total, 14 pessoas foram levadas para o hospital, segundo o burgomestre, Willy Demeyer. Os bombeiros impediram duas crianças de saltar de uma varanda. Foi aberta uma investigação.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/faits-divers/incendie-dans-des-logements-sociaux-a-angleur-une-fillette-saccroche-a-une-fenetre-pour-echapper-a-la-fumee~afff5ea5/",
+      "tituloOriginal": "Incendie dans des logements sociaux à Angleur: une fillette s’accroche à une fenêtre pour échapper à la fumée"
+    },
+    {
+      "titulo": "Embaixador americano quer Bélgica em programa que facilita a entrada nos EUA",
+      "categoria": "Política",
+      "crime": false,
+      "quente": false,
+      "assunto": "global-entry-belgica-eua",
+      "texto": "O embaixador dos Estados Unidos, Bill White, quer que a Bélgica adira ao Global Entry, programa que facilita a entrada em território americano. O chefe da diplomacia belga, Maxime Prévot, saúda a proposta, mas impõe condições em matéria de segurança e de proteção de dados pessoais.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/31/vs-ambassadeur-bereid-om-toegang-voor-belgen-tot-de-vs-te-versoe.rss.xml",
+      "tituloOriginal": "VS-ambassadeur Bill White bereid om toegang voor Belgen tot de VS te versoepelen"
+    },
+    {
+      "titulo": "Ciberataque à Federação Valônia-Bruxelas: não há provas de dados comprometidos",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": false,
+      "assunto": "ciberataque-federacao-valonia-bruxelas",
+      "texto": "O incidente de cibersegurança que afeta desde o fim de semana passado a Federação Valônia-Bruxelas, instituição dos belgas francófonos, não comprometeu dados, segundo as informações mais recentes. A indicação foi dada na quinta-feira, em comunicado, pela ministra-presidente, Elisabeth Degryse.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/digital/2026/12/31/cyberattaques-pas-de-preuve-de-donnees-compromises-a-la-suite-de-la-cyberattaque-contre-la-fwb-DITZTKE7GNANVBNJGUXAN2M5XQ/",
+      "tituloOriginal": "Cyberattaques : pas de preuve de données compromises à la suite de la cyberattaque contre la FWB"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-31-noite/00.jpg",
+    "cartoes/2026-12-31-noite/01.jpg",
+    "cartoes/2026-12-31-noite/02.jpg",
+    "cartoes/2026-12-31-noite/03.jpg",
+    "cartoes/2026-12-31-noite/04.jpg",
+    "cartoes/2026-12-31-noite/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-31-noite-01.jpg",
+    "media/2026-12-31-noite-02.jpg",
+    "media/2026-12-31-noite-03.jpg",
+    "media/2026-12-31-noite-04.jpg",
+    "media/2026-12-31-noite-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da noite na Bélgica · 31 de dezembro\n\n1. Até 10 cm de neve: Valônia reforça vigilância nas estradas a partir de sexta-feira\nA Região da Valônia entra em fase de vigilância reforçada nas estradas na sexta-feira, a partir das 10h, por causa da neve prevista para as Ardenas e para as províncias belgas de Liège e do Luxemburgo. São esperados até 10 centímetros de neve.\nFonte: 7sur7\n\n2. Vento forte cancela fogo de artifício em várias cidades belgas, mas não em Antuérpia\nVárias cidades belgas cancelaram o fogo de artifício da passagem de ano por causa do vento forte. Em Antuérpia, pelo contrário, o espetáculo mantém-se. Em Bruxelas, 1.500 agentes da polícia estão mobilizados para a noite de transição de 2026 para 2027.\nFonte: HLN\n\n3. Incêndio em prédio de habitação social em Angleur, Liège, deixa um ferido grave\nUm incêndio num prédio de habitação social em Angleur, Liège, feriu gravemente uma pessoa no início da tarde de quinta-feira. No total, 14 pessoas foram levadas para o hospital, segundo o burgomestre, Willy Demeyer. Os bombeiros impediram duas crianças de saltar de uma varanda. Foi aberta uma investigação.\nFonte: 7sur7\n\n4. Embaixador americano quer Bélgica em programa que facilita a entrada nos EUA\nO embaixador dos Estados Unidos, Bill White, quer que a Bélgica adira ao Global Entry, programa que facilita a entrada em território americano. O chefe da diplomacia belga, Maxime Prévot, saúda a proposta, mas impõe condições em matéria de segurança e de proteção de dados pessoais.\nFonte: VRT NWS\n\n5. Ciberataque à Federação Valônia-Bruxelas: não há provas de dados comprometidos\nO incidente de cibersegurança que afeta desde o fim de semana passado a Federação Valônia-Bruxelas, instituição dos belgas francófonos, não comprometeu dados, segundo as informações mais recentes. A indicação foi dada na quinta-feira, em comunicado, pela ministra-presidente, Elisabeth Degryse.\nFonte: La Libre\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-31T18:33:01.516Z"
+}
