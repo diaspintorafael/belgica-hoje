@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-31-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Combustíveis ficam mais baratos na sexta-feira na Bélgica, sobretudo o diesel",
+      "categoria": "Preços",
+      "crime": false,
+      "quente": true,
+      "assunto": "preco-combustiveis-janeiro",
+      "texto": "Os preços máximos dos combustíveis descem na Bélgica a partir desta sexta-feira, anunciou o Ministério federal da Economia. Os condutores de veículos a diesel serão os principais beneficiados. O ano de 2027 começa, assim, com uma boa notícia para quem vai abastecer.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/conjoncture/2026/12/31/prix-des-carburants-en-belgique-lannee-2027-commence-par-une-bonne-nouvelle-a-la-pompe-GSYLU7WYDVCRXATUY63WPCWYNQ/",
+      "tituloOriginal": "Prix des carburants en Belgique : l'année 2027 commence par une bonne nouvelle à la pompe"
+    },
+    {
+      "titulo": "Voluntários levam para casa, de graça, quem não puder conduzir na passagem de ano",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "responsible-young-drivers-passagem-ano",
+      "texto": "Os voluntários da associação \"Responsible Young Drivers\" voltam à estrada na noite de passagem de ano para levar para casa quem já não estiver em condições de conduzir. O serviço é gratuito, funciona entre a meia-noite e as 4h e deve ser pedido apenas em último recurso.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/besoin-dun-bob-pour-le-nouvel-an-les-responsible-young-drivers-reprennent-du-service~a82e80f5/",
+      "tituloOriginal": "Besoin d’un BOB pour le Nouvel An? Les Responsible Young Drivers reprennent du service"
+    },
+    {
+      "titulo": "Bruges tem transporte público gratuito na passagem de ano, das 20h às 7h",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "transporte-publico-bruges-ostende-passagem-ano",
+      "texto": "Os transportes públicos da De Lijn, a empresa flamenga do setor, circulam durante toda a noite de passagem de ano em Bruges e Ostende. Em Bruges, as viagens são gratuitas entre as 20h e as 7h. Como todos os anos, a linha costeira \"kusttram\", entre De Panne, Ostende e Knokke-Heist, funciona a noite inteira.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/31/de-lijn-oostende-brugge-gratis-bussen-kusttram-de-panne-knokke-h.rss.xml",
+      "tituloOriginal": "Gratis bussen op oudejaarsnacht in Brugge, ook in Oostende hele nacht door openbaar vervoer"
+    },
+    {
+      "titulo": "Bruxelas recolhe árvores de Natal de 4 a 29 de janeiro",
+      "categoria": "Sociedade",
+      "crime": false,
+      "quente": false,
+      "assunto": "recolha-arvores-natal-bruxelas",
+      "texto": "A agência regional de limpeza \"Bruxelles-Propreté\" vai recolher as árvores de Natal entre 4 e 29 de janeiro nos 19 municípios da Região de Bruxelas-Capital. Os pinheiros serão levados nas rondas destinadas aos resíduos de jardim e depois transformados em composto orgânico.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/que-deviendront-les-sapins-de-noel-bruxellois~a0e36218/",
+      "tituloOriginal": "Que deviendront les sapins de Noël bruxellois?"
+    },
+    {
+      "titulo": "Hospital Brugmann, em Bruxelas, facilita queixas por agressões a funcionários",
+      "categoria": "Saúde",
+      "crime": true,
+      "quente": false,
+      "assunto": "agressoes-hospital-brugmann",
+      "texto": "Os funcionários do hospital universitário Brugmann, em Laeken, podem desde 1 de dezembro apresentar queixa mais depressa quando sofrem agressões no trabalho. O hospital participa num projeto-piloto criado pela polícia e pelo Ministério Público. Segundo um testemunho, por vezes há famílias inteiras agressivas.",
+      "fonte": "Bruzz",
+      "link": "https://www.bruzz.be/en/node/220084",
+      "tituloOriginal": "Agressie aangeven nu makkelijker voor ziekenhuispersoneel: 'Soms hele families agressief'"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-31-meio-dia/00.jpg",
+    "cartoes/2026-12-31-meio-dia/01.jpg",
+    "cartoes/2026-12-31-meio-dia/02.jpg",
+    "cartoes/2026-12-31-meio-dia/03.jpg",
+    "cartoes/2026-12-31-meio-dia/04.jpg",
+    "cartoes/2026-12-31-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-31-meio-dia-01.jpg",
+    "media/2026-12-31-meio-dia-02.jpg",
+    "media/2026-12-31-meio-dia-03.jpg",
+    "media/2026-12-31-meio-dia-04.jpg",
+    "media/2026-12-31-meio-dia-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias do meio-dia na Bélgica · 31 de dezembro\n\n1. Combustíveis ficam mais baratos na sexta-feira na Bélgica, sobretudo o diesel\nOs preços máximos dos combustíveis descem na Bélgica a partir desta sexta-feira, anunciou o Ministério federal da Economia. Os condutores de veículos a diesel serão os principais beneficiados. O ano de 2027 começa, assim, com uma boa notícia para quem vai abastecer.\nFonte: La Libre\n\n2. Voluntários levam para casa, de graça, quem não puder conduzir na passagem de ano\nOs voluntários da associação \"Responsible Young Drivers\" voltam à estrada na noite de passagem de ano para levar para casa quem já não estiver em condições de conduzir. O serviço é gratuito, funciona entre a meia-noite e as 4h e deve ser pedido apenas em último recurso.\nFonte: 7sur7\n\n3. Bruges tem transporte público gratuito na passagem de ano, das 20h às 7h\nOs transportes públicos da De Lijn, a empresa flamenga do setor, circulam durante toda a noite de passagem de ano em Bruges e Ostende. Em Bruges, as viagens são gratuitas entre as 20h e as 7h. Como todos os anos, a linha costeira \"kusttram\", entre De Panne, Ostende e Knokke-Heist, funciona a noite inteira.\nFonte: VRT NWS\n\n4. Bruxelas recolhe árvores de Natal de 4 a 29 de janeiro\nA agência regional de limpeza \"Bruxelles-Propreté\" vai recolher as árvores de Natal entre 4 e 29 de janeiro nos 19 municípios da Região de Bruxelas-Capital. Os pinheiros serão levados nas rondas destinadas aos resíduos de jardim e depois transformados em composto orgânico.\nFonte: 7sur7\n\n5. Hospital Brugmann, em Bruxelas, facilita queixas por agressões a funcionários\nOs funcionários do hospital universitário Brugmann, em Laeken, podem desde 1 de dezembro apresentar queixa mais depressa quando sofrem agressões no trabalho. O hospital participa num projeto-piloto criado pela polícia e pelo Ministério Público. Segundo um testemunho, por vezes há famílias inteiras agressivas.\nFonte: Bruzz\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-31T11:32:50.133Z"
+}
