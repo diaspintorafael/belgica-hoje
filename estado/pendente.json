@@ -1,0 +1,80 @@
+{
+  "lote": "2026-12-31-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Ministra da Justiça estuda usar quartéis vazios como prisões temporárias",
+      "categoria": "Justiça",
+      "crime": false,
+      "quente": true,
+      "assunto": "prisoes-em-quarteis",
+      "texto": "A ministra da Justiça, Annelies Verlinden, quer transformar partes desocupadas de quartéis militares em prisões temporárias. O objetivo é aliviar a curto prazo a grave falta de espaço nas prisões belgas, onde 600 presos dormem em colchões no chão.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/verlinden-bekijkt-of-ze-leegstaande-legerkazernes-kan-ombouwen-tot-gevangenissen-om-overbevolking-op-te-lossen~a531b4a8/",
+      "tituloOriginal": "Verlinden bekijkt of ze leegstaande legerkazernes kan ombouwen tot gevangenissen om overbevolking op te lossen"
+    },
+    {
+      "titulo": "Cidades belgas reforçam a segurança para evitar distúrbios na passagem de ano",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "seguranca-passagem-de-ano",
+      "texto": "Várias cidades belgas reforçam as medidas para evitar distúrbios esta noite. Além da habitual proibição de fogo de artifício, há ordens preventivas de permanência em casa e proibição de aglomerações. Em Bruxelas, a polícia volta a acompanhar os serviços de emergência.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/brussel/geen-pepperballgeweer-wel-huisarresten-en-extra-politiebegeleiding-zo-willen-onze-steden-rellen-tijdens-oudejaarsnacht-voorkomen~a86ff376/",
+      "tituloOriginal": "Geen pepperballgeweer, wel huisarresten en extra politiebegeleiding: zo willen onze steden rellen tijdens oudejaarsnacht voorkomen"
+    },
+    {
+      "titulo": "Mais de 500 mil empregados de escritório têm aumento de 4,35% a partir de 1 de janeiro",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": true,
+      "assunto": "aumento-salarios-janeiro-2027",
+      "texto": "Os salários de mais de 500 mil empregados de escritório sobem 4,35% a partir desta sexta-feira, 1 de janeiro. No mesmo dia, ficam mais caros os \"títulos-serviço\", usados para pagar limpezas e outras tarefas domésticas, e entra em vigor um novo imposto sobre veículos na Flandres.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/binnenland/dit-verandert-vanaf-1-januari-loonsstijging-met-4-35-procent-duurdere-dienstencheques-en-nieuwe-vlaamse-verkeersbelasting~af3769ca/",
+      "tituloOriginal": "Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting"
+    },
+    {
+      "titulo": "Venda de parte do banco público Belfius é adiada para 2027",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": true,
+      "assunto": "privatizacao-belfius",
+      "texto": "O Estado belga adiou para 2027 a privatização parcial do banco público Belfius. O objetivo era vender 20% do banco em 2026, mas as propostas recebidas aparentemente ficaram abaixo das expectativas.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/economie/entreprises-startup/2026/12/31/la-privatisation-de-belfius-reportee-a-2027-les-raisons-de-ce-contretemps-56FYIZPYLVBOFHJBZPYHNP5N7I/",
+      "tituloOriginal": "La privatisation de Belfius reportée à 2027: les raisons de ce contretemps"
+    },
+    {
+      "titulo": "Linhas da De Lijn em Gante terão mais viagens e novos horários a partir de 1 de janeiro",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "linhas-de-lijn-gent",
+      "texto": "A empresa flamenga de transporte público De Lijn altera, a partir de 1 de janeiro, as linhas 70, 71, 76, 77 e 78 em Gante (Gent) e arredores. Haverá mais viagens em vários trajetos, também à noite, e horários mais bem distribuídos na movimentada ligação entre Gent-Sint-Pieters, Gent Zuid e Gent Dampoort.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/30/buslijnen-gent-70-71-76-77-en-78-1-januari-gent-sint-pieters.rss.xml",
+      "tituloOriginal": "Aangepaste buslijnen in en rond Gent vanaf 1 januari: ritten tussen stations en Gent Zuid beter gespreid"
+    }
+  ],
+  "imagens": [
+    "cartoes/2026-12-31-manha/00.jpg",
+    "cartoes/2026-12-31-manha/01.jpg",
+    "cartoes/2026-12-31-manha/02.jpg",
+    "cartoes/2026-12-31-manha/03.jpg",
+    "cartoes/2026-12-31-manha/04.jpg",
+    "cartoes/2026-12-31-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2026-12-31-manha-01.jpg",
+    "media/2026-12-31-manha-02.jpg",
+    "media/2026-12-31-manha-03.jpg",
+    "media/2026-12-31-manha-04.jpg",
+    "media/2026-12-31-manha-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da manhã na Bélgica · 31 de dezembro\n\n1. Ministra da Justiça estuda usar quartéis vazios como prisões temporárias\nA ministra da Justiça, Annelies Verlinden, quer transformar partes desocupadas de quartéis militares em prisões temporárias. O objetivo é aliviar a curto prazo a grave falta de espaço nas prisões belgas, onde 600 presos dormem em colchões no chão.\nFonte: HLN\n\n2. Cidades belgas reforçam a segurança para evitar distúrbios na passagem de ano\nVárias cidades belgas reforçam as medidas para evitar distúrbios esta noite. Além da habitual proibição de fogo de artifício, há ordens preventivas de permanência em casa e proibição de aglomerações. Em Bruxelas, a polícia volta a acompanhar os serviços de emergência.\nFonte: HLN\n\n3. Mais de 500 mil empregados de escritório têm aumento de 4,35% a partir de 1 de janeiro\nOs salários de mais de 500 mil empregados de escritório sobem 4,35% a partir desta sexta-feira, 1 de janeiro. No mesmo dia, ficam mais caros os \"títulos-serviço\", usados para pagar limpezas e outras tarefas domésticas, e entra em vigor um novo imposto sobre veículos na Flandres.\nFonte: HLN\n\n4. Venda de parte do banco público Belfius é adiada para 2027\nO Estado belga adiou para 2027 a privatização parcial do banco público Belfius. O objetivo era vender 20% do banco em 2026, mas as propostas recebidas aparentemente ficaram abaixo das expectativas.\nFonte: La Libre\n\n5. Linhas da De Lijn em Gante terão mais viagens e novos horários a partir de 1 de janeiro\nA empresa flamenga de transporte público De Lijn altera, a partir de 1 de janeiro, as linhas 70, 71, 76, 77 e 78 em Gante (Gent) e arredores. Haverá mais viagens em vários trajetos, também à noite, e horários mais bem distribuídos na movimentada ligação entre Gent-Sint-Pieters, Gent Zuid e Gent Dampoort.\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2026-12-31T07:11:32.899Z"
+}
