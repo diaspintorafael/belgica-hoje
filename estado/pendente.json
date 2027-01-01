@@ -1,0 +1,80 @@
+{
+  "lote": "2027-01-01-manha",
+  "periodo": "manhã",
+  "capa": "As notícias da manhã na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Passagem de ano em Bruxelas com poucos incidentes, mas fogo de artifício fez feridos",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": true,
+      "assunto": "passagem-de-ano-balanco",
+      "texto": "As festas da passagem de ano atraíram multidões em Bruxelas, com 50 mil pessoas reunidas junto ao Atomium. Os incidentes foram limitados, mas o fogo de artifício voltou a fazer feridos na capital belga.",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/saint-sylvestre-a-bruxelles-les-incidents-sont-restes-limites-mais-les-feux-d-artifice-ont-encore-fait-des-blesses-11836302",
+      "tituloOriginal": "Saint-Sylvestre à Bruxelles : les incidents sont restés limités, mais les feux d’artifice ont encore fait des blessés"
+    },
+    {
+      "titulo": "Saúde: novas regras entram em vigor e grandes supermercados podem voltar a vender tabaco",
+      "categoria": "Saúde",
+      "crime": false,
+      "quente": false,
+      "assunto": "saude-mudancas-2027",
+      "texto": "Os supermercados com mais de 400 metros quadrados podem voltar a vender cigarros e charutos na Bélgica a partir de hoje, 1 de janeiro. A medida faz parte de um conjunto de mudanças na saúde que chegam com o novo ano e que abrangem também os reembolsos, os hospitais e os exames do sono.",
+      "fonte": "RTBF",
+      "link": "https://www.rtbf.be/article/remboursements-hopitaux-test-du-sommeil-tabac-tout-ce-qui-change-au-1er-janvier-pour-votre-sante-en-2027-11835060",
+      "tituloOriginal": "Remboursements, hôpitaux, test du sommeil, tabac : tout ce qui change au 1er janvier pour votre santé en 2027"
+    },
+    {
+      "titulo": "Incêndios em casas causaram pelo menos 76 mortes na Bélgica em 2026",
+      "categoria": "Sociedade",
+      "crime": true,
+      "quente": false,
+      "assunto": "mortes-incendios-habitacoes-2026",
+      "texto": "Pelo menos 76 pessoas morreram em incêndios em habitações na Bélgica no ano passado, o número mais alto desde 2022, quando houve 77 mortes. Em 2025 tinham sido 56. Os dados são do Oscare, um centro de investigação e de acompanhamento de pessoas com queimaduras e cicatrizes.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2027/01/01/woningbranden-slachtoffers-2026.rss.xml",
+      "tituloOriginal": "Minstens 76 doden bij woningbranden vorig jaar, hoogste aantal sinds 2022"
+    },
+    {
+      "titulo": "Vynova Advanced Organics também pede falência e 80 empregos ficam em risco",
+      "categoria": "Trabalho",
+      "crime": false,
+      "quente": false,
+      "assunto": "falencia-vynova",
+      "texto": "A Vynova Advanced Organics, empresa química de Tessenderlo-Ham, na província de Limburgo, vai pedir falência na segunda-feira, 4 de janeiro. Cerca de 80 pessoas ainda trabalham na empresa e podem perder o emprego. O pedido surge depois da falência da Vynova Belgium.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/tessenderlo-ham/ook-vynova-advanced-organics-vraagt-faillissement-aan-80-banen-op-de-tocht~ad2d4a57/",
+      "tituloOriginal": "Ook Vynova Advanced Organics vraagt faillissement aan: 80 banen op de tocht"
+    },
+    {
+      "titulo": "Livraria e editora Acco, de Lovaina, vai à falência",
+      "categoria": "Educação",
+      "crime": false,
+      "quente": false,
+      "assunto": "falencia-acco-lovaina",
+      "texto": "A Acco, livraria e editora de Lovaina, foi declarada falida. O grupo editorial Lannoo vai assumir a atividade de edição e diz que a prioridade é garantir que os livros e os materiais de estudo para o segundo semestre letivo fiquem disponíveis a tempo.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2026/12/31/leuvense-boekhandel-acco-failliet.rss.xml",
+      "tituloOriginal": "Leuvense boekhandel Acco is failliet: Lannoo neemt uitgeefactiviteiten over"
+    }
+  ],
+  "imagens": [
+    "cartoes/2027-01-01-manha/00.jpg",
+    "cartoes/2027-01-01-manha/01.jpg",
+    "cartoes/2027-01-01-manha/02.jpg",
+    "cartoes/2027-01-01-manha/03.jpg",
+    "cartoes/2027-01-01-manha/04.jpg",
+    "cartoes/2027-01-01-manha/05.jpg"
+  ],
+  "stories": [
+    "media/2027-01-01-manha-01.jpg",
+    "media/2027-01-01-manha-02.jpg",
+    "media/2027-01-01-manha-03.jpg",
+    "media/2027-01-01-manha-04.jpg",
+    "media/2027-01-01-manha-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias da manhã na Bélgica · 1 de janeiro\n\n1. Passagem de ano em Bruxelas com poucos incidentes, mas fogo de artifício fez feridos\nAs festas da passagem de ano atraíram multidões em Bruxelas, com 50 mil pessoas reunidas junto ao Atomium. Os incidentes foram limitados, mas o fogo de artifício voltou a fazer feridos na capital belga.\nFonte: RTBF\n\n2. Saúde: novas regras entram em vigor e grandes supermercados podem voltar a vender tabaco\nOs supermercados com mais de 400 metros quadrados podem voltar a vender cigarros e charutos na Bélgica a partir de hoje, 1 de janeiro. A medida faz parte de um conjunto de mudanças na saúde que chegam com o novo ano e que abrangem também os reembolsos, os hospitais e os exames do sono.\nFonte: RTBF\n\n3. Incêndios em casas causaram pelo menos 76 mortes na Bélgica em 2026\nPelo menos 76 pessoas morreram em incêndios em habitações na Bélgica no ano passado, o número mais alto desde 2022, quando houve 77 mortes. Em 2025 tinham sido 56. Os dados são do Oscare, um centro de investigação e de acompanhamento de pessoas com queimaduras e cicatrizes.\nFonte: VRT NWS\n\n4. Vynova Advanced Organics também pede falência e 80 empregos ficam em risco\nA Vynova Advanced Organics, empresa química de Tessenderlo-Ham, na província de Limburgo, vai pedir falência na segunda-feira, 4 de janeiro. Cerca de 80 pessoas ainda trabalham na empresa e podem perder o emprego. O pedido surge depois da falência da Vynova Belgium.\nFonte: HLN\n\n5. Livraria e editora Acco, de Lovaina, vai à falência\nA Acco, livraria e editora de Lovaina, foi declarada falida. O grupo editorial Lannoo vai assumir a atividade de edição e diz que a prioridade é garantir que os livros e os materiais de estudo para o segundo semestre letivo fiquem disponíveis a tempo.\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2027-01-01T07:02:39.278Z"
+}
