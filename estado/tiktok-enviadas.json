@@ -1,10 +1,5 @@
 {
   "ids": [
-    "2026-12-13-meio-dia-1",
-    "2026-12-13-meio-dia-2",
-    "2026-12-13-meio-dia-3",
-    "2026-12-13-meio-dia-4",
-    "2026-12-13-meio-dia-5",
     "2026-12-13-noite-1",
     "2026-12-13-noite-2",
     "2026-12-13-noite-3",
@@ -299,16 +294,14 @@
     "2027-01-01-manha-2",
     "2027-01-01-manha-3",
     "2027-01-01-manha-4",
-    "2027-01-01-manha-5"
+    "2027-01-01-manha-5",
+    "2027-01-01-meio-dia-1",
+    "2027-01-01-meio-dia-2",
+    "2027-01-01-meio-dia-3",
+    "2027-01-01-meio-dia-4",
+    "2027-01-01-meio-dia-5"
   ],
   "lotes": [
-    {
-      "lote": "2026-12-14-manha",
-      "noticias": 4,
-      "publish_id": "p_inbox_url~v2.7719052239847376918",
-      "estado": "SEND_TO_USER_INBOX",
-      "data": "2026-12-14T07:06:02.995Z"
-    },
     {
       "lote": "2026-12-14-meio-dia",
       "noticias": 5,
@@ -721,6 +714,13 @@
       "publish_id": "v_inbox_url~v2.7725731633248094230",
       "estado": "SEND_TO_USER_INBOX",
       "data": "2027-01-01T07:05:24.213Z"
+    },
+    {
+      "lote": "2027-01-01-meio-dia",
+      "noticias": 5,
+      "publish_id": "v_inbox_url~v2.7725801188972775446",
+      "estado": "SEND_TO_USER_INBOX",
+      "data": "2027-01-01T11:35:50.565Z"
     }
   ]
 }
