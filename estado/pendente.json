@@ -1,0 +1,82 @@
+{
+  "lote": "2027-01-01-noite",
+  "periodo": "noite",
+  "capa": "As notícias da noite na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Neve já chegou a parte da Bélgica e deve voltar a cair esta noite",
+      "categoria": "Tempo",
+      "crime": false,
+      "quente": true,
+      "assunto": "tempestade-eric-neve",
+      "texto": "A neve já chegou a uma parte da Bélgica e a previsão aponta para um segundo episódio esta noite. Na Região Valã, no sul do país, está em vigor desde a manhã desta sexta-feira uma fase de vigilância reforçada nas estradas.",
+      "fonte": "La Libre",
+      "link": "https://www.lalibre.be/belgique/societe/2027/01/01/meteo-la-neige-est-arrivee-sur-une-partie-du-pays-une-deuxieme-offensive-attendue-ce-soir-EN63FA2WYNEQLP4W4O7QTFLNSA/",
+      "tituloOriginal": "Météo : la neige est arrivée sur une partie du pays, une deuxième offensive attendue ce soir"
+    },
+    {
+      "titulo": "Ciberataques: menor banco da Bélgica também fica offline por precaução",
+      "categoria": "Segurança",
+      "crime": false,
+      "quente": true,
+      "assunto": "ciberataques-bancos",
+      "texto": "O menor banco da Bélgica também decidiu ficar offline, por precaução, devido à ameaça de ciberataques. A lista de ataques informáticos no país e no estrangeiro continua a crescer e, na Bélgica, já inclui a empresa de correios Bpost, supermercados, universidades e bancos.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/buitenland/ook-kleinste-bank-van-belgie-gaat-uit-voorzorg-offline-door-cyberdreiging~a2c440ea/",
+      "tituloOriginal": "Ook kleinste bank van België gaat uit voorzorg offline door cyberdreiging"
+    },
+    {
+      "titulo": "Ministro da Energia quer baixar faturas de gás e eletricidade com nova reforma",
+      "categoria": "Preços",
+      "crime": false,
+      "quente": false,
+      "assunto": "reforma-contratos-energia",
+      "texto": "O ministro federal da Energia, Mathieu Bihet, apresentou uma reforma que, segundo ele, permitirá poupar “algumas centenas de euros por ano” nas faturas de gás e eletricidade. Bihet afirma que uma em cada duas famílias tem um dos dez contratos de eletricidade mais caros do mercado.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/conso/prixenergie/2027/01/01/energie-mathieu-bihet-presente-sa-reforme-qui-permettra-deconomiser-quelques-centaines-deuros-par-an-sur-votre-facture-de-gaz-et-delectricite-45QBI77ABJBITB2PWI6EOXDGQY/",
+      "tituloOriginal": "Énergie : Mathieu Bihet présente sa réforme qui permettra d’économiser “quelques centaines d’euros par an” sur votre facture de gaz et d’électricité"
+    },
+    {
+      "titulo": "Futura linha de tram 15 preocupa comerciantes do bairro Belgica, em Bruxelas",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "tram-15-belgica",
+      "texto": "O anúncio de que a linha de tram 15 vai mesmo avançar preocupa comerciantes do bairro Belgica, em Bruxelas. Em causa está a eliminação de muitos lugares de estacionamento, tal como na rua Picard. Há quem considere o projeto “inútil” e quem diga que perder esses lugares seria “uma catástrofe”.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2027/01/01/a-belgica-larrivee-du-tram-15-et-de-son-grand-chantier-inquiete-cest-inutile-supprimer-du-parking-serait-une-catastrophe-LOEJVOORN5B2HKO6YM5GUS5NRE/",
+      "tituloOriginal": "À Belgica, l’arrivée du tram 15 et de son grand chantier inquiète : “c’est inutile”, “supprimer du parking serait une catastrophe”"
+    },
+    {
+      "titulo": "Homem de 35 anos é encontrado morto em Deurne e suspeito é detido",
+      "categoria": "Justiça",
+      "crime": true,
+      "quente": false,
+      "assunto": "homicidio-deurne",
+      "texto": "Um homem de 35 anos foi encontrado morto no último dia do ano num apartamento em Deurne, Antuérpia, num caso de presumível homicídio. Foi o pai da vítima quem descobriu o corpo, no imóvel situado por cima de uma loja de batatas fritas. Um homem de 40 anos, que ainda estava no local, foi detido.",
+      "fonte": "HLN",
+      "link": "https://www.hln.be/deurne/vader-vindt-lichaam-van-zoon-35-in-plastic-gewikkeld-verdachte-nog-in-appartement-dit-weten-we-al-over-oudejaarsmoord-in-deurne~a5123947/",
+      "tituloOriginal": "Vader vindt lichaam van zoon (35) in plastic gewikkeld, verdachte nog in appartement: dit weten we al over ‘oudejaarsmoord’ in Deurne"
+    }
+  ],
+  "imagens": [
+    "cartoes/2027-01-01-noite/00.jpg",
+    "cartoes/2027-01-01-noite/01.jpg",
+    "cartoes/2027-01-01-noite/02.jpg",
+    "cartoes/2027-01-01-noite/03.jpg",
+    "cartoes/2027-01-01-noite/04.jpg",
+    "cartoes/2027-01-01-noite/05.jpg",
+    "cartoes/2027-01-01-noite/06.jpg"
+  ],
+  "stories": [
+    "media/2027-01-01-noite-01.jpg",
+    "media/2027-01-01-noite-02.jpg",
+    "media/2027-01-01-noite-03.jpg",
+    "media/2027-01-01-noite-04.jpg",
+    "media/2027-01-01-noite-05.jpg",
+    "media/2027-01-01-noite-06.jpg"
+  ],
+  "promo": true,
+  "legenda": "As notícias da noite na Bélgica · 1 de janeiro\n\n1. Neve já chegou a parte da Bélgica e deve voltar a cair esta noite\nA neve já chegou a uma parte da Bélgica e a previsão aponta para um segundo episódio esta noite. Na Região Valã, no sul do país, está em vigor desde a manhã desta sexta-feira uma fase de vigilância reforçada nas estradas.\nFonte: La Libre\n\n2. Ciberataques: menor banco da Bélgica também fica offline por precaução\nO menor banco da Bélgica também decidiu ficar offline, por precaução, devido à ameaça de ciberataques. A lista de ataques informáticos no país e no estrangeiro continua a crescer e, na Bélgica, já inclui a empresa de correios Bpost, supermercados, universidades e bancos.\nFonte: HLN\n\n3. Ministro da Energia quer baixar faturas de gás e eletricidade com nova reforma\nO ministro federal da Energia, Mathieu Bihet, apresentou uma reforma que, segundo ele, permitirá poupar “algumas centenas de euros por ano” nas faturas de gás e eletricidade. Bihet afirma que uma em cada duas famílias tem um dos dez contratos de eletricidade mais caros do mercado.\nFonte: DH\n\n4. Futura linha de tram 15 preocupa comerciantes do bairro Belgica, em Bruxelas\nO anúncio de que a linha de tram 15 vai mesmo avançar preocupa comerciantes do bairro Belgica, em Bruxelas. Em causa está a eliminação de muitos lugares de estacionamento, tal como na rua Picard. Há quem considere o projeto “inútil” e quem diga que perder esses lugares seria “uma catástrofe”.\nFonte: DH\n\n5. Homem de 35 anos é encontrado morto em Deurne e suspeito é detido\nUm homem de 35 anos foi encontrado morto no último dia do ano num apartamento em Deurne, Antuérpia, num caso de presumível homicídio. Foi o pai da vítima quem descobriu o corpo, no imóvel situado por cima de uma loja de batatas fritas. Um homem de 40 anos, que ainda estava no local, foi detido.\nFonte: HLN\n\nEm breve haverá uma app para portugueses na Bélgica: portugueses.be\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2027-01-01T18:32:48.256Z"
+}
