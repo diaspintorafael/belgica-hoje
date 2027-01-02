@@ -1,0 +1,80 @@
+{
+  "lote": "2027-01-02-meio-dia",
+  "periodo": "meio-dia",
+  "capa": "As notícias do meio-dia na Bélgica",
+  "noticias": [
+    {
+      "titulo": "Brussels Airlines suspende todos os voos para Tel Aviv",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": true,
+      "assunto": "brussels-airlines-voos-tel-aviv",
+      "texto": "A Brussels Airlines cancelou, por enquanto, todos os voos para Tel Aviv, em Israel. A decisão da companhia aérea belga é consequência dos ataques dos Estados Unidos e de Israel contra alvos iranianos e das ações de retaliação que se seguiram por parte do regime iraniano.",
+      "fonte": "Bruzz",
+      "link": "https://www.bruzz.be/en/node/220127",
+      "tituloOriginal": "Oorlog Midden-Oosten: Brussels Airlines schrapt vluchten naar Tel Aviv"
+    },
+    {
+      "titulo": "Vários rios do sul da Bélgica em pré-alerta de cheia",
+      "categoria": "Tempo",
+      "crime": false,
+      "quente": false,
+      "assunto": "pre-alerta-cheias-valonia",
+      "texto": "Alguns cursos de água do sul da Bélgica estavam em fase de pré-alerta de cheia na manhã de sábado, segundo as medições mais recentes dos serviços da região valona que acompanham o nível dos rios.",
+      "fonte": "7sur7",
+      "link": "https://www.7sur7.be/belgique/plusieurs-cours-deau-wallons-en-phase-de-prealerte-de-crue~ad83665c/",
+      "tituloOriginal": "Plusieurs cours d’eau wallons en phase de préalerte de crue"
+    },
+    {
+      "titulo": "Halle muda as regras de estacionamento e passa a ter só duas zonas",
+      "categoria": "Transportes",
+      "crime": false,
+      "quente": false,
+      "assunto": "estacionamento-halle",
+      "texto": "As regras de estacionamento em Halle (Hal, em francês) mudaram no dia 1 de janeiro. A cidade passa a ter apenas dois tipos de zona: a zona azul, onde se usa o disco de estacionamento, e a zona paga. No centro histórico, estacionar custa 1 euro por hora.",
+      "fonte": "DH",
+      "link": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2027/01/02/les-regles-de-stationnement-ont-change-a-hal-des-ce-1er-janvier-voici-le-prix-du-parking-6GUQM7XBZBCI3FLCJS5QBJBIJM/",
+      "tituloOriginal": "Les règles de stationnement ont changé à Hal dès ce 1er janvier : voici le prix du parking"
+    },
+    {
+      "titulo": "Época de descontos de inverno começa bem na Flandres",
+      "categoria": "Economia",
+      "crime": false,
+      "quente": false,
+      "assunto": "saldos-de-inverno",
+      "texto": "A época de descontos de inverno começou bem na Flandres, segundo a \"Mode Unie\", a federação das lojas de moda independentes da região. O bom tempo em quase todo o território ajudou a levar clientes às lojas, sobretudo os compradores que nunca perdem esta época. O setor está otimista.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2027/01/02/wintersolden-gaan-goed-van-start-vooral-echte-soldenshoppers-zi.rss.xml",
+      "tituloOriginal": "Wintersolden gaan goed van start, vooral echte soldenshoppers zijn al op pad"
+    },
+    {
+      "titulo": "Objeto em chamas obriga a fechar estação de metro Pannenhuis, em Bruxelas",
+      "categoria": "Segurança",
+      "crime": true,
+      "quente": false,
+      "assunto": "metro-pannenhuis-objeto-em-chamas",
+      "texto": "A estação de metro Pannenhuis, em Laeken, Bruxelas, esteve fechada durante meia hora na noite de sexta-feira, depois de alguém ter atirado um objeto em chamas para a entrada. A STIB/MIVB, empresa de transporte público da capital, vai apresentar queixa.",
+      "fonte": "VRT NWS",
+      "link": "https://www.vrt.be/vrtnws/nl/2027/01/02/brandend-voorwerp-naar-ingang-metrostation-pannenhuis-gegooid.rss.xml",
+      "tituloOriginal": "Brandend voorwerp gegooid naar ingang metrostation Pannenhuis in Laken"
+    }
+  ],
+  "imagens": [
+    "cartoes/2027-01-02-meio-dia/00.jpg",
+    "cartoes/2027-01-02-meio-dia/01.jpg",
+    "cartoes/2027-01-02-meio-dia/02.jpg",
+    "cartoes/2027-01-02-meio-dia/03.jpg",
+    "cartoes/2027-01-02-meio-dia/04.jpg",
+    "cartoes/2027-01-02-meio-dia/05.jpg"
+  ],
+  "stories": [
+    "media/2027-01-02-meio-dia-01.jpg",
+    "media/2027-01-02-meio-dia-02.jpg",
+    "media/2027-01-02-meio-dia-03.jpg",
+    "media/2027-01-02-meio-dia-04.jpg",
+    "media/2027-01-02-meio-dia-05.jpg"
+  ],
+  "promo": false,
+  "legenda": "As notícias do meio-dia na Bélgica · 2 de janeiro\n\n1. Brussels Airlines suspende todos os voos para Tel Aviv\nA Brussels Airlines cancelou, por enquanto, todos os voos para Tel Aviv, em Israel. A decisão da companhia aérea belga é consequência dos ataques dos Estados Unidos e de Israel contra alvos iranianos e das ações de retaliação que se seguiram por parte do regime iraniano.\nFonte: Bruzz\n\n2. Vários rios do sul da Bélgica em pré-alerta de cheia\nAlguns cursos de água do sul da Bélgica estavam em fase de pré-alerta de cheia na manhã de sábado, segundo as medições mais recentes dos serviços da região valona que acompanham o nível dos rios.\nFonte: 7sur7\n\n3. Halle muda as regras de estacionamento e passa a ter só duas zonas\nAs regras de estacionamento em Halle (Hal, em francês) mudaram no dia 1 de janeiro. A cidade passa a ter apenas dois tipos de zona: a zona azul, onde se usa o disco de estacionamento, e a zona paga. No centro histórico, estacionar custa 1 euro por hora.\nFonte: DH\n\n4. Época de descontos de inverno começa bem na Flandres\nA época de descontos de inverno começou bem na Flandres, segundo a \"Mode Unie\", a federação das lojas de moda independentes da região. O bom tempo em quase todo o território ajudou a levar clientes às lojas, sobretudo os compradores que nunca perdem esta época. O setor está otimista.\nFonte: VRT NWS\n\n5. Objeto em chamas obriga a fechar estação de metro Pannenhuis, em Bruxelas\nA estação de metro Pannenhuis, em Laeken, Bruxelas, esteve fechada durante meia hora na noite de sexta-feira, depois de alguém ter atirado um objeto em chamas para a entrada. A STIB/MIVB, empresa de transporte público da capital, vai apresentar queixa.\nFonte: VRT NWS\n\nNotícias da Bélgica e de Bruxelas em português, três vezes por dia: @belgicahoje\n\n#belgica #bruxelas #noticiasbelgica #portuguesesnabelgica #brasileirosnabelgica #comunidadeportuguesa #brasileirosnoexterior",
+  "preparadaEm": "2027-01-02T11:45:21.810Z"
+}
